@@ -69,7 +69,11 @@
     "leaf7684/windows-modern-media-player",
     "mist-8659/windows-mouse-keyboard-sharing-kvm",
     "flint63-code/gitdesk-windows",
-    "nocta1554/windows-video-downloader-gui"
+    "nocta1554/windows-video-downloader-gui",
+    "listicle:Riven-639/windows-dwm-blur-glass-customizer+peak85-sketch/stardew-valley-mod-manager+quartzdev666/windows-pdf-editor",
+    "Riven-639/windows-dwm-blur-glass-customizer",
+    "peak85-sketch/stardew-valley-mod-manager",
+    "quartzdev666/windows-pdf-editor"
   ],
   "videos": [
     {
@@ -294,6 +298,13 @@
       "source": "llm",
       "format": "single",
       "title": "Download Without Hassle"
+    },
+    {
+      "stamp": "20261129-2205",
+      "topic": "listicle:Riven-639/windows-dwm-blur-glass-customizer+peak85-sketch/stardew-valley-mod-manager+quartzdev666/windows-pdf-editor",
+      "source": "llm",
+      "format": "listicle",
+      "title": "Three Free Tools"
     }
   ]
 }
