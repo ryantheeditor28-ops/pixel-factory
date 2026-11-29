@@ -29,7 +29,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from llm import dump_json, load_json  # noqa: E402
 
-HF_VERSION = "0.9.56"
+HF_VERSION = "0.9.106"
 
 
 def _npx() -> str:

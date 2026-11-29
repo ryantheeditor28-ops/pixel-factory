@@ -52,7 +52,7 @@ python pipeline/make_video.py --from-script   # re-render the same script
 
 Inspect frames without a full render (inside `build/video`):
 ```
-npx --yes hyperframes@0.9.56 snapshot --at 1,5,10
+npx --yes hyperframes@0.9.106 snapshot --at 1,5,10
 ```
 
 ## GitHub Actions

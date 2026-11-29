@@ -84,7 +84,7 @@ jobs:
             ~/.npm
             ~/.cache/puppeteer
             ~/.cache/hyperframes
-          key: hf-${{ runner.os }}-0.9.56
+          key: hf-${{ runner.os }}-0.9.106
 
       - name: Backup-slot guard (scheduled runs only)
         id: gate
