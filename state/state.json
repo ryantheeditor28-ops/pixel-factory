@@ -73,7 +73,8 @@
     "listicle:Riven-639/windows-dwm-blur-glass-customizer+peak85-sketch/stardew-valley-mod-manager+quartzdev666/windows-pdf-editor",
     "Riven-639/windows-dwm-blur-glass-customizer",
     "peak85-sketch/stardew-valley-mod-manager",
-    "quartzdev666/windows-pdf-editor"
+    "quartzdev666/windows-pdf-editor",
+    "Codelab781/windows-clipboard-sync-manager"
   ],
   "videos": [
     {
@@ -305,6 +306,13 @@
       "source": "llm",
       "format": "listicle",
       "title": "Three Free Tools"
+    },
+    {
+      "stamp": "20261129-2340",
+      "topic": "Codelab781/windows-clipboard-sync-manager",
+      "source": "llm",
+      "format": "single",
+      "title": "Clipboard, Everywhere"
     }
   ]
 }
