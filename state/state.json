@@ -63,7 +63,8 @@
     "listicle:Red2076-arch/waifu2x-image-upscaler-windows+DeadInternetStudios/100x-engineer-skill+riveran0226/windows-explorer-blur-mica",
     "Red2076-arch/waifu2x-image-upscaler-windows",
     "DeadInternetStudios/100x-engineer-skill",
-    "riveran0226/windows-explorer-blur-mica"
+    "riveran0226/windows-explorer-blur-mica",
+    "hollow-445/windows-keyboard-manager"
   ],
   "videos": [
     {
@@ -267,6 +268,13 @@
       "source": "llm",
       "format": "listicle",
       "title": "3 FREE GITHUB TOOLS"
+    },
+    {
+      "stamp": "20261129-1005",
+      "topic": "hollow-445/windows-keyboard-manager",
+      "source": "llm",
+      "format": "single",
+      "title": "Remap Every Key"
     }
   ]
 }
