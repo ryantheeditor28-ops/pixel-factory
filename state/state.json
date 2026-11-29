@@ -68,7 +68,8 @@
     "listicle:leaf7684/windows-modern-media-player+mist-8659/windows-mouse-keyboard-sharing-kvm+flint63-code/gitdesk-windows",
     "leaf7684/windows-modern-media-player",
     "mist-8659/windows-mouse-keyboard-sharing-kvm",
-    "flint63-code/gitdesk-windows"
+    "flint63-code/gitdesk-windows",
+    "nocta1554/windows-video-downloader-gui"
   ],
   "videos": [
     {
@@ -286,6 +287,13 @@
       "source": "llm",
       "format": "listicle",
       "title": "Three Free GitHub Tools"
+    },
+    {
+      "stamp": "20261129-1603",
+      "topic": "nocta1554/windows-video-downloader-gui",
+      "source": "llm",
+      "format": "single",
+      "title": "Download Without Hassle"
     }
   ]
 }
