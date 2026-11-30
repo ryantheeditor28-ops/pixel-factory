@@ -74,7 +74,11 @@
     "Riven-639/windows-dwm-blur-glass-customizer",
     "peak85-sketch/stardew-valley-mod-manager",
     "quartzdev666/windows-pdf-editor",
-    "Codelab781/windows-clipboard-sync-manager"
+    "Codelab781/windows-clipboard-sync-manager",
+    "listicle:sol1560/Captae+ZiZc3/VI-Patch+ProjectLeonida/mandy",
+    "sol1560/Captae",
+    "ZiZc3/VI-Patch",
+    "ProjectLeonida/mandy"
   ],
   "videos": [
     {
@@ -313,6 +317,13 @@
       "source": "llm",
       "format": "single",
       "title": "Clipboard, Everywhere"
+    },
+    {
+      "stamp": "20261130-0404",
+      "topic": "listicle:sol1560/Captae+ZiZc3/VI-Patch+ProjectLeonida/mandy",
+      "source": "llm",
+      "format": "listicle",
+      "title": "Three Free GitHub Finds"
     }
   ]
 }
