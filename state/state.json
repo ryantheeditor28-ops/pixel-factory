@@ -79,7 +79,11 @@
     "sol1560/Captae",
     "ZiZc3/VI-Patch",
     "ProjectLeonida/mandy",
-    "gary23w/f-ck_data_brokers"
+    "gary23w/f-ck_data_brokers",
+    "listicle:linjiejim/ohmwork+Quill400/windows-image-viewer+Ash793318/windows-hardware-monitor",
+    "linjiejim/ohmwork",
+    "Quill400/windows-image-viewer",
+    "Ash793318/windows-hardware-monitor"
   ],
   "videos": [
     {
@@ -332,6 +336,13 @@
       "source": "llm",
       "format": "single",
       "title": "Ditch Data Brokers"
+    },
+    {
+      "stamp": "20261130-1600",
+      "topic": "listicle:linjiejim/ohmwork+Quill400/windows-image-viewer+Ash793318/windows-hardware-monitor",
+      "source": "llm",
+      "format": "listicle",
+      "title": "3 Free Windows Tools"
     }
   ]
 }
