@@ -83,7 +83,8 @@
     "listicle:linjiejim/ohmwork+Quill400/windows-image-viewer+Ash793318/windows-hardware-monitor",
     "linjiejim/ohmwork",
     "Quill400/windows-image-viewer",
-    "Ash793318/windows-hardware-monitor"
+    "Ash793318/windows-hardware-monitor",
+    "Loris-593/notebook-fan-control-windows"
   ],
   "videos": [
     {
@@ -343,6 +344,13 @@
       "source": "llm",
       "format": "listicle",
       "title": "3 Free Windows Tools"
+    },
+    {
+      "stamp": "20261130-2205",
+      "topic": "Loris-593/notebook-fan-control-windows",
+      "source": "llm",
+      "format": "single",
+      "title": "Cool Your Laptop"
     }
   ]
 }
