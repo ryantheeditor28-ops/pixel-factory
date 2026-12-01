@@ -94,7 +94,11 @@
     "Kite725/doom-engine-windows",
     "willowlab1083/roblox-enhanced-launcher",
     "QuixiAI/nvdriver",
-    "trustno1-coder/VIctory-NVIDIA"
+    "trustno1-coder/VIctory-NVIDIA",
+    "listicle:ProjectLeonidaL/leonida+Wangdev0/ebti+HSgod/ps5-fpsunlocker-gta6",
+    "ProjectLeonidaL/leonida",
+    "Wangdev0/ebti",
+    "HSgod/ps5-fpsunlocker-gta6"
   ],
   "videos": [
     {
@@ -389,6 +393,13 @@
       "source": "llm",
       "format": "single",
       "title": "Xbox on RTX"
+    },
+    {
+      "stamp": "20261201-2205",
+      "topic": "listicle:ProjectLeonidaL/leonida+Wangdev0/ebti+HSgod/ps5-fpsunlocker-gta6",
+      "source": "llm",
+      "format": "listicle",
+      "title": "Three Free GitHub Tools"
     }
   ]
 }
