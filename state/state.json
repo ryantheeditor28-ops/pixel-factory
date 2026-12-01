@@ -89,7 +89,11 @@
     "Willow-01409/windows-handheld-gaming-companion",
     "Wispbyte8777/unreal-engine-lua-modding-toolkit",
     "beautifulrem/tdl-next",
-    "readmet3xt-lab/foxhound"
+    "readmet3xt-lab/foxhound",
+    "listicle:Kite725/doom-engine-windows+willowlab1083/roblox-enhanced-launcher+QuixiAI/nvdriver",
+    "Kite725/doom-engine-windows",
+    "willowlab1083/roblox-enhanced-launcher",
+    "QuixiAI/nvdriver"
   ],
   "videos": [
     {
@@ -370,6 +374,13 @@
       "source": "llm",
       "format": "single",
       "title": "Xbox RTX Upgrade"
+    },
+    {
+      "stamp": "20261201-1003",
+      "topic": "listicle:Kite725/doom-engine-windows+willowlab1083/roblox-enhanced-launcher+QuixiAI/nvdriver",
+      "source": "llm",
+      "format": "listicle",
+      "title": "Three Free GitHub Tools"
     }
   ]
 }
