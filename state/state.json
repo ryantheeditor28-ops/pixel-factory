@@ -88,7 +88,8 @@
     "listicle:Willow-01409/windows-handheld-gaming-companion+Wispbyte8777/unreal-engine-lua-modding-toolkit+beautifulrem/tdl-next",
     "Willow-01409/windows-handheld-gaming-companion",
     "Wispbyte8777/unreal-engine-lua-modding-toolkit",
-    "beautifulrem/tdl-next"
+    "beautifulrem/tdl-next",
+    "readmet3xt-lab/foxhound"
   ],
   "videos": [
     {
@@ -362,6 +363,13 @@
       "source": "llm",
       "format": "listicle",
       "title": "Three Free GitHub Tools"
+    },
+    {
+      "stamp": "20261201-0713",
+      "topic": "readmet3xt-lab/foxhound",
+      "source": "llm",
+      "format": "single",
+      "title": "Xbox RTX Upgrade"
     }
   ]
 }
