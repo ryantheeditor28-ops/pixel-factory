@@ -84,7 +84,11 @@
     "linjiejim/ohmwork",
     "Quill400/windows-image-viewer",
     "Ash793318/windows-hardware-monitor",
-    "Loris-593/notebook-fan-control-windows"
+    "Loris-593/notebook-fan-control-windows",
+    "listicle:Willow-01409/windows-handheld-gaming-companion+Wispbyte8777/unreal-engine-lua-modding-toolkit+beautifulrem/tdl-next",
+    "Willow-01409/windows-handheld-gaming-companion",
+    "Wispbyte8777/unreal-engine-lua-modding-toolkit",
+    "beautifulrem/tdl-next"
   ],
   "videos": [
     {
@@ -351,6 +355,13 @@
       "source": "llm",
       "format": "single",
       "title": "Cool Your Laptop"
+    },
+    {
+      "stamp": "20261201-0405",
+      "topic": "listicle:Willow-01409/windows-handheld-gaming-companion+Wispbyte8777/unreal-engine-lua-modding-toolkit+beautifulrem/tdl-next",
+      "source": "llm",
+      "format": "listicle",
+      "title": "Three Free GitHub Tools"
     }
   ]
 }
