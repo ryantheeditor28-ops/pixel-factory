@@ -99,7 +99,11 @@
     "ProjectLeonidaL/leonida",
     "Wangdev0/ebti",
     "HSgod/ps5-fpsunlocker-gta6",
-    "stonemillkeystone33/nsp-box-emulator-x64"
+    "stonemillkeystone33/nsp-box-emulator-x64",
+    "listicle:0x1A6C1A9Y/focus-clock+statorwander4815/reaper-daw+eikkapine/jaxe",
+    "0x1A6C1A9Y/focus-clock",
+    "statorwander4815/reaper-daw",
+    "eikkapine/jaxe"
   ],
   "videos": [
     {
@@ -408,6 +412,13 @@
       "source": "llm",
       "format": "single",
       "title": "NSP Box Explained"
+    },
+    {
+      "stamp": "20261202-0812",
+      "topic": "listicle:0x1A6C1A9Y/focus-clock+statorwander4815/reaper-daw+eikkapine/jaxe",
+      "source": "llm",
+      "format": "listicle",
+      "title": "THREE FREE GITHUB TOOLS"
     }
   ]
 }
