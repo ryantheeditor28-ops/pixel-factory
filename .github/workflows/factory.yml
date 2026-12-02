@@ -8,14 +8,19 @@ name: factory
 
 on:
   schedule:
-    # BACKUP layer only: cron-job.org job "Pixel Guy loop" is the primary - it
-    # POSTs workflow_dispatch at 00:00/06:00/12:00/18:00 Asia/Manila
-    # (= 04:00/10:00/16:00/22:00 UTC). These slots sit 30 min behind it and are
-    # guarded: they render only if no factory run succeeded in the last 3h
-    # (GitHub cron skips slots - missed 4 hourly windows straight on 11/25 -
-    # and the same protection keeps the two layers from double-posting).
+    # 48-hour cadence (one upload every 2 days): four daily slots 6h apart so a
+    # GitHub cron skip can never delay a post much. The 48h cadence guard below
+    # decides which slot actually posts (the first one where 47.5h+ have passed
+    # since the last upload); the rest are no-ops. cron-job.org "Pixel Guy loop"
+    # keeps its 6h workflow_dispatches - they gate the same way, so the dashboard
+    # needs no change.
     - cron: "30 4,10,16,22 * * *"
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Post immediately (bypass the 48h cadence guard)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -86,23 +91,36 @@ jobs:
             ~/.cache/hyperframes
           key: hf-${{ runner.os }}-0.9.106
 
-      - name: Backup-slot guard (scheduled runs only)
+      - name: 48h cadence guard
         id: gate
-        if: github.event_name == 'schedule'
+        # Runs are cheap; posts are not. Everything gates except an explicit
+        # force=true dispatch. The window is read from the last state commit
+        # (only real uploads touch state/state.json), so guard no-ops never
+        # count as posts.
+        if: github.event.inputs.force != 'true'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          # Skip this scheduled run if another factory run within the last 3h
-          # already succeeded or is still working (manual dispatches always run).
-          SINCE=$(date -u -d '3 hours ago' +%Y-%m-%dT%H:%M:%SZ)
-          RECENT=$(gh api "repos/${{ github.repository }}/actions/runs?per_page=40" \
-            --jq "[.workflow_runs[] | select(.id != ${{ github.run_id }} and .name == \"factory\" and .created_at > \"${SINCE}\" and (.status == \"in_progress\" or .status == \"queued\" or .conclusion == \"success\"))] | length")
-          echo "recent factory runs inside the 3h window: ${RECENT}"
-          if [ "${RECENT}" -gt 0 ]; then
-            echo "skip=true" >> "$GITHUB_OUTPUT"
-          else
-            echo "skip=false" >> "$GITHUB_OUTPUT"
+          LAST=$(git log -1 --format=%cI -- state/state.json || true)
+          SKIP=0
+          if [ -n "$LAST" ]; then
+            AGE_H=$(( ($(date -u +%s) - $(date -u -d "$LAST" +%s)) / 3600 ))
+            echo "last upload logged ${AGE_H}h ago (${LAST})"
+            if [ "$AGE_H" -lt 47 ]; then
+              echo "48h cadence: next upload due in $((48 - AGE_H))h - skipping"
+              SKIP=1
+            fi
           fi
+          # safety: never start a second render while one is still working
+          if [ "$SKIP" -eq 0 ]; then
+            RUNNING=$(gh api "repos/${{ github.repository }}/actions/runs?per_page=20" \
+              --jq "[.workflow_runs[] | select(.id != ${{ github.run_id }} and .name == \"factory\" and .created_at > \"$(date -u -d '40 minutes ago' +%Y-%m-%dT%H:%M:%SZ)\" and (.status == \"in_progress\" or .status == \"queued\"))] | length")
+            if [ "${RUNNING}" -gt 0 ]; then
+              echo "another factory run is already working - skipping"
+              SKIP=1
+            fi
+          fi
+          echo "skip=$SKIP" >> "$GITHUB_OUTPUT"
 
       - name: Make one video
         if: steps.gate.outputs.skip != 'true'
