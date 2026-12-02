@@ -98,7 +98,8 @@
     "listicle:ProjectLeonidaL/leonida+Wangdev0/ebti+HSgod/ps5-fpsunlocker-gta6",
     "ProjectLeonidaL/leonida",
     "Wangdev0/ebti",
-    "HSgod/ps5-fpsunlocker-gta6"
+    "HSgod/ps5-fpsunlocker-gta6",
+    "stonemillkeystone33/nsp-box-emulator-x64"
   ],
   "videos": [
     {
@@ -400,6 +401,13 @@
       "source": "llm",
       "format": "listicle",
       "title": "Three Free GitHub Tools"
+    },
+    {
+      "stamp": "20261202-0405",
+      "topic": "stonemillkeystone33/nsp-box-emulator-x64",
+      "source": "llm",
+      "format": "single",
+      "title": "NSP Box Explained"
     }
   ]
 }
