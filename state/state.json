@@ -104,7 +104,11 @@
     "0x1A6C1A9Y/focus-clock",
     "statorwander4815/reaper-daw",
     "eikkapine/jaxe",
-    "dazacode/vilauncher"
+    "dazacode/vilauncher",
+    "listicle:oatraven/pro-tools-audio-x64+EchoStretch/kstuff-ng+lobomfz/VIctory-xmem",
+    "oatraven/pro-tools-audio-x64",
+    "EchoStretch/kstuff-ng",
+    "lobomfz/VIctory-xmem"
   ],
   "videos": [
     {
@@ -427,6 +431,13 @@
       "source": "llm",
       "format": "single",
       "title": "Bring Your Own Build"
+    },
+    {
+      "stamp": "20261202-2205",
+      "topic": "listicle:oatraven/pro-tools-audio-x64+EchoStretch/kstuff-ng+lobomfz/VIctory-xmem",
+      "source": "llm",
+      "format": "listicle",
+      "title": "Three GitHub Finds"
     }
   ]
 }
