@@ -103,7 +103,8 @@
     "listicle:0x1A6C1A9Y/focus-clock+statorwander4815/reaper-daw+eikkapine/jaxe",
     "0x1A6C1A9Y/focus-clock",
     "statorwander4815/reaper-daw",
-    "eikkapine/jaxe"
+    "eikkapine/jaxe",
+    "dazacode/vilauncher"
   ],
   "videos": [
     {
@@ -419,6 +420,13 @@
       "source": "llm",
       "format": "listicle",
       "title": "THREE FREE GITHUB TOOLS"
+    },
+    {
+      "stamp": "20261202-1004",
+      "topic": "dazacode/vilauncher",
+      "source": "llm",
+      "format": "single",
+      "title": "Bring Your Own Build"
     }
   ]
 }
