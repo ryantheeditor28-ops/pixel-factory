@@ -113,7 +113,8 @@
     "listicle:mocasus/unprompted+Lilpez/LPZ-Framegen+Nwflower/Reims-Go",
     "mocasus/unprompted",
     "Lilpez/LPZ-Framegen",
-    "Nwflower/Reims-Go"
+    "Nwflower/Reims-Go",
+    "wespreadjam/openaeo"
   ],
   "videos": [
     {
@@ -457,6 +458,13 @@
       "source": "llm",
       "format": "listicle",
       "title": "3 Free GitHub Tools"
+    },
+    {
+      "stamp": "20261203-1604",
+      "topic": "wespreadjam/openaeo",
+      "source": "llm",
+      "format": "single",
+      "title": "OpenAEO GitHub Surge"
     }
   ]
 }
