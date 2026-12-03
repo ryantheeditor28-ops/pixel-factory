@@ -622,5 +622,23 @@
     "platform": "youtube",
     "url": "https://www.youtube.com/watch?v=XfdGes_vxjw",
     "posted_at": "2026-12-02T22:06:39+00:00"
+  },
+  {
+    "video": "video-20261203-0404.mp4",
+    "platform": "facebook",
+    "url": "https://www.facebook.com/reel/1743173984069629",
+    "posted_at": "2026-12-03T04:04:46+00:00"
+  },
+  {
+    "video": "video-20261203-0404.mp4",
+    "platform": "instagram",
+    "url": "https://www.instagram.com/reel/DgeOsLXhUBb/",
+    "posted_at": "2026-12-03T04:05:28+00:00"
+  },
+  {
+    "video": "video-20261203-0404.mp4",
+    "platform": "youtube",
+    "url": "https://www.youtube.com/watch?v=Epj-aHd821Y",
+    "posted_at": "2026-12-03T04:05:29+00:00"
   }
 ]

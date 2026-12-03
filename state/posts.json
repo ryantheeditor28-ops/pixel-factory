@@ -1,43 +1,5 @@
 [
   {
-    "video": "video-20261125-1956.mp4",
-    "platform": "instagram",
-    "post_id": "18054482228621990",
-    "permalink": "https://www.instagram.com/reel/DgLVSo_OhqI",
-    "keyword": null,
-    "links": [
-      "https://github.com/sybil-solutions/skill-distill",
-      "https://github.com/ThreatDefence/agentic-attack-detections",
-      "https://github.com/fxceless/victory-fork"
-    ],
-    "title": "3 FREE TOOLS",
-    "posted_at": "2026-11-25T19:57:42+00:00"
-  },
-  {
-    "video": "video-20261125-2046.mp4",
-    "platform": "facebook",
-    "post_id": "2606519443154707",
-    "permalink": "https://www.facebook.com/reel/2606519443154707",
-    "keyword": "SHIP",
-    "links": [
-      "https://github.com/danielwh2/sprite-stacking"
-    ],
-    "title": "PIXEL MAGIC",
-    "posted_at": "2026-11-25T20:46:26+00:00"
-  },
-  {
-    "video": "video-20261125-2046.mp4",
-    "platform": "instagram",
-    "post_id": "18157164250527859",
-    "permalink": "https://www.instagram.com/reel/DgLa9gdS0Z9/",
-    "keyword": "SHIP",
-    "links": [
-      "https://github.com/danielwh2/sprite-stacking"
-    ],
-    "title": "PIXEL MAGIC",
-    "posted_at": "2026-11-25T20:47:06+00:00"
-  },
-  {
     "video": "video-20261125-2141.mp4",
     "platform": "facebook",
     "post_id": "1005833742074423",
@@ -1296,5 +1258,41 @@
     ],
     "title": "Three GitHub Finds",
     "posted_at": "2026-12-02T22:06:39+00:00"
+  },
+  {
+    "video": "video-20261203-0404.mp4",
+    "platform": "facebook",
+    "post_id": "1743173984069629",
+    "permalink": "https://www.facebook.com/reel/1743173984069629",
+    "keyword": "REPO",
+    "links": [
+      "https://github.com/Root0ne/gguf-radar"
+    ],
+    "title": "Scan GGUF Files",
+    "posted_at": "2026-12-03T04:04:46+00:00"
+  },
+  {
+    "video": "video-20261203-0404.mp4",
+    "platform": "instagram",
+    "post_id": "18130325470918070",
+    "permalink": "https://www.instagram.com/reel/DgeOsLXhUBb/",
+    "keyword": "REPO",
+    "links": [
+      "https://github.com/Root0ne/gguf-radar"
+    ],
+    "title": "Scan GGUF Files",
+    "posted_at": "2026-12-03T04:05:28+00:00"
+  },
+  {
+    "video": "video-20261203-0404.mp4",
+    "platform": "youtube",
+    "post_id": "Epj-aHd821Y",
+    "permalink": "https://www.youtube.com/watch?v=Epj-aHd821Y",
+    "keyword": "REPO",
+    "links": [
+      "https://github.com/Root0ne/gguf-radar"
+    ],
+    "title": "Scan GGUF Files",
+    "posted_at": "2026-12-03T04:05:29+00:00"
   }
 ]

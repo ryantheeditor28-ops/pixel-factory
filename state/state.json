@@ -108,7 +108,8 @@
     "listicle:oatraven/pro-tools-audio-x64+EchoStretch/kstuff-ng+lobomfz/VIctory-xmem",
     "oatraven/pro-tools-audio-x64",
     "EchoStretch/kstuff-ng",
-    "lobomfz/VIctory-xmem"
+    "lobomfz/VIctory-xmem",
+    "Root0ne/gguf-radar"
   ],
   "videos": [
     {
@@ -438,6 +439,13 @@
       "source": "llm",
       "format": "listicle",
       "title": "Three GitHub Finds"
+    },
+    {
+      "stamp": "20261203-0404",
+      "topic": "Root0ne/gguf-radar",
+      "source": "llm",
+      "format": "single",
+      "title": "Scan GGUF Files"
     }
   ]
 }
