@@ -109,7 +109,11 @@
     "oatraven/pro-tools-audio-x64",
     "EchoStretch/kstuff-ng",
     "lobomfz/VIctory-xmem",
-    "Root0ne/gguf-radar"
+    "Root0ne/gguf-radar",
+    "listicle:mocasus/unprompted+Lilpez/LPZ-Framegen+Nwflower/Reims-Go",
+    "mocasus/unprompted",
+    "Lilpez/LPZ-Framegen",
+    "Nwflower/Reims-Go"
   ],
   "videos": [
     {
@@ -446,6 +450,13 @@
       "source": "llm",
       "format": "single",
       "title": "Scan GGUF Files"
+    },
+    {
+      "stamp": "20261203-1251",
+      "topic": "listicle:mocasus/unprompted+Lilpez/LPZ-Framegen+Nwflower/Reims-Go",
+      "source": "llm",
+      "format": "listicle",
+      "title": "3 Free GitHub Tools"
     }
   ]
 }
