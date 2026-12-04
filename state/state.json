@@ -114,7 +114,11 @@
     "mocasus/unprompted",
     "Lilpez/LPZ-Framegen",
     "Nwflower/Reims-Go",
-    "wespreadjam/openaeo"
+    "wespreadjam/openaeo",
+    "listicle:DEEIX-AI/cpui+RParagon/Launcher-do-rafa+Kenzamn/lily",
+    "DEEIX-AI/cpui",
+    "RParagon/Launcher-do-rafa",
+    "Kenzamn/lily"
   ],
   "videos": [
     {
@@ -465,6 +469,13 @@
       "source": "llm",
       "format": "single",
       "title": "OpenAEO GitHub Surge"
+    },
+    {
+      "stamp": "20261204-0404",
+      "topic": "listicle:DEEIX-AI/cpui+RParagon/Launcher-do-rafa+Kenzamn/lily",
+      "source": "llm",
+      "format": "listicle",
+      "title": "Three GitHub Finds"
     }
   ]
 }
