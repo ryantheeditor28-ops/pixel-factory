@@ -118,7 +118,8 @@
     "listicle:DEEIX-AI/cpui+RParagon/Launcher-do-rafa+Kenzamn/lily",
     "DEEIX-AI/cpui",
     "RParagon/Launcher-do-rafa",
-    "Kenzamn/lily"
+    "Kenzamn/lily",
+    "MiniMax-AI/MiniMax-M4"
   ],
   "videos": [
     {
@@ -476,6 +477,13 @@
       "source": "llm",
       "format": "listicle",
       "title": "Three GitHub Finds"
+    },
+    {
+      "stamp": "20261204-0901",
+      "topic": "MiniMax-AI/MiniMax-M4",
+      "source": "llm",
+      "format": "single",
+      "title": "MINIMAX M4"
     }
   ]
 }

@@ -1,43 +1,5 @@
 [
   {
-    "video": "video-20261125-2307.mp4",
-    "platform": "instagram",
-    "post_id": "18124432291942399",
-    "permalink": "https://www.instagram.com/reel/DgLrNcmBZiF/",
-    "keyword": "REPO",
-    "links": [
-      "https://github.com/sous-labs/songe",
-      "https://github.com/olive527/steam-library-manager-windows",
-      "https://github.com/iamajmeena/neonclipping"
-    ],
-    "title": "FREE Tech Trio",
-    "posted_at": "2026-11-25T23:09:00+00:00"
-  },
-  {
-    "video": "video-20261126-0039.mp4",
-    "platform": "facebook",
-    "post_id": "1722632606133735",
-    "permalink": "https://www.facebook.com/reel/1722632606133735",
-    "keyword": "SHIP",
-    "links": [
-      "https://github.com/omonkeyz/xbox-emulator"
-    ],
-    "title": "Xbox on PC",
-    "posted_at": "2026-11-26T00:40:03+00:00"
-  },
-  {
-    "video": "video-20261126-0039.mp4",
-    "platform": "instagram",
-    "post_id": "18101384900411833",
-    "permalink": "https://www.instagram.com/reel/DgL1sZAhXje/",
-    "keyword": "SHIP",
-    "links": [
-      "https://github.com/omonkeyz/xbox-emulator"
-    ],
-    "title": "Xbox on PC",
-    "posted_at": "2026-11-26T00:40:41+00:00"
-  },
-  {
     "video": "video-20261126-0046.mp4",
     "platform": "facebook",
     "post_id": "1183275590907261",
@@ -1296,5 +1258,41 @@
     ],
     "title": "Three GitHub Finds",
     "posted_at": "2026-12-04T04:05:47+00:00"
+  },
+  {
+    "video": "video-20261204-0901.mp4",
+    "platform": "facebook",
+    "post_id": "1856643015483851",
+    "permalink": "https://www.facebook.com/reel/1856643015483851",
+    "keyword": "WRANGLE",
+    "links": [
+      "https://github.com/MiniMax-AI/MiniMax-M4"
+    ],
+    "title": "MINIMAX M4",
+    "posted_at": "2026-12-04T09:01:55+00:00"
+  },
+  {
+    "video": "video-20261204-0901.mp4",
+    "platform": "instagram",
+    "post_id": "18121357475095374",
+    "permalink": "https://www.instagram.com/reel/DghVffzzWru/",
+    "keyword": "WRANGLE",
+    "links": [
+      "https://github.com/MiniMax-AI/MiniMax-M4"
+    ],
+    "title": "MINIMAX M4",
+    "posted_at": "2026-12-04T09:02:34+00:00"
+  },
+  {
+    "video": "video-20261204-0901.mp4",
+    "platform": "youtube",
+    "post_id": "Tf8IzcGtOX4",
+    "permalink": "https://www.youtube.com/watch?v=Tf8IzcGtOX4",
+    "keyword": "WRANGLE",
+    "links": [
+      "https://github.com/MiniMax-AI/MiniMax-M4"
+    ],
+    "title": "MINIMAX M4",
+    "posted_at": "2026-12-04T09:02:36+00:00"
   }
 ]
