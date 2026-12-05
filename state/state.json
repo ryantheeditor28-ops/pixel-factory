@@ -129,7 +129,11 @@
     "Henglie/Evihcra",
     "JamesDimachkie/make-the-film",
     "okimesem1983/blender-ai-mcp-addon",
-    "antfu/img-auto-parallax"
+    "antfu/img-auto-parallax",
+    "listicle:Danil0v3s/ui-catalogue+openai/mcpfs+wrong-nebula/forma",
+    "Danil0v3s/ui-catalogue",
+    "openai/mcpfs",
+    "wrong-nebula/forma"
   ],
   "videos": [
     {
@@ -522,6 +526,13 @@
       "source": "llm",
       "format": "single",
       "title": "Photos With Depth"
+    },
+    {
+      "stamp": "20261205-1603",
+      "topic": "listicle:Danil0v3s/ui-catalogue+openai/mcpfs+wrong-nebula/forma",
+      "source": "llm",
+      "format": "listicle",
+      "title": "Three Free AI Tools"
     }
   ]
 }
