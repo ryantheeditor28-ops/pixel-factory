@@ -124,7 +124,11 @@
     "3kh0/portal-2",
     "tshadofr/Leila",
     "Futureppo/fuck_baidunetdisk",
-    "NebuSec/ArtexPot"
+    "NebuSec/ArtexPot",
+    "listicle:Henglie/Evihcra+JamesDimachkie/make-the-film+okimesem1983/blender-ai-mcp-addon",
+    "Henglie/Evihcra",
+    "JamesDimachkie/make-the-film",
+    "okimesem1983/blender-ai-mcp-addon"
   ],
   "videos": [
     {
@@ -503,6 +507,13 @@
       "source": "llm",
       "format": "single",
       "title": "Honeypots Hit Back"
+    },
+    {
+      "stamp": "20261205-0405",
+      "topic": "listicle:Henglie/Evihcra+JamesDimachkie/make-the-film+okimesem1983/blender-ai-mcp-addon",
+      "source": "llm",
+      "format": "listicle",
+      "title": "Three Free AI Tools"
     }
   ]
 }
