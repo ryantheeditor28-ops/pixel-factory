@@ -123,7 +123,8 @@
     "listicle:3kh0/portal-2+tshadofr/Leila+Futureppo/fuck_baidunetdisk",
     "3kh0/portal-2",
     "tshadofr/Leila",
-    "Futureppo/fuck_baidunetdisk"
+    "Futureppo/fuck_baidunetdisk",
+    "NebuSec/ArtexPot"
   ],
   "videos": [
     {
@@ -495,6 +496,13 @@
       "source": "llm",
       "format": "listicle",
       "title": "Three Free GitHub Finds"
+    },
+    {
+      "stamp": "20261205-0346",
+      "topic": "NebuSec/ArtexPot",
+      "source": "llm",
+      "format": "single",
+      "title": "Honeypots Hit Back"
     }
   ]
 }
