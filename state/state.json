@@ -128,7 +128,8 @@
     "listicle:Henglie/Evihcra+JamesDimachkie/make-the-film+okimesem1983/blender-ai-mcp-addon",
     "Henglie/Evihcra",
     "JamesDimachkie/make-the-film",
-    "okimesem1983/blender-ai-mcp-addon"
+    "okimesem1983/blender-ai-mcp-addon",
+    "antfu/img-auto-parallax"
   ],
   "videos": [
     {
@@ -514,6 +515,13 @@
       "source": "llm",
       "format": "listicle",
       "title": "Three Free AI Tools"
+    },
+    {
+      "stamp": "20261205-1339",
+      "topic": "antfu/img-auto-parallax",
+      "source": "llm",
+      "format": "single",
+      "title": "Photos With Depth"
     }
   ]
 }
