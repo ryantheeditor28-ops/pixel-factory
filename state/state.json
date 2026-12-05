@@ -133,7 +133,8 @@
     "listicle:Danil0v3s/ui-catalogue+openai/mcpfs+wrong-nebula/forma",
     "Danil0v3s/ui-catalogue",
     "openai/mcpfs",
-    "wrong-nebula/forma"
+    "wrong-nebula/forma",
+    "finiteloop/truss"
   ],
   "videos": [
     {
@@ -533,6 +534,13 @@
       "source": "llm",
       "format": "listicle",
       "title": "Three Free AI Tools"
+    },
+    {
+      "stamp": "20261205-2250",
+      "topic": "finiteloop/truss",
+      "source": "llm",
+      "format": "single",
+      "title": "Code Built For Agents"
     }
   ]
 }
