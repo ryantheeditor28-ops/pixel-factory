@@ -138,7 +138,8 @@
     "listicle:xuliang2024/wechat-notify-agent+LumineResearch/Lumine2+gamingwithhomie/larp",
     "xuliang2024/wechat-notify-agent",
     "LumineResearch/Lumine2",
-    "gamingwithhomie/larp"
+    "gamingwithhomie/larp",
+    "luka0x12/Lyra"
   ],
   "videos": [
     {
@@ -552,6 +553,13 @@
       "source": "llm",
       "format": "listicle",
       "title": "Three Free GitHub Tools"
+    },
+    {
+      "stamp": "20261206-1352",
+      "topic": "luka0x12/Lyra",
+      "source": "llm",
+      "format": "single",
+      "title": "One GPU, Six Billion"
     }
   ]
 }
