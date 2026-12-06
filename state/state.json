@@ -143,7 +143,8 @@
     "listicle:huladabang/luci-theme-maofan+vercel-labs/tui+DimitriFourny/vibeOS",
     "huladabang/luci-theme-maofan",
     "vercel-labs/tui",
-    "DimitriFourny/vibeOS"
+    "DimitriFourny/vibeOS",
+    "ibelick/skills"
   ],
   "videos": [
     {
@@ -571,6 +572,13 @@
       "source": "llm",
       "format": "listicle",
       "title": "Three Free Tech Tools"
+    },
+    {
+      "stamp": "20261206-2255",
+      "topic": "ibelick/skills",
+      "source": "llm",
+      "format": "single",
+      "title": "Build With Agents"
     }
   ]
 }
