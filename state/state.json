@@ -139,7 +139,11 @@
     "xuliang2024/wechat-notify-agent",
     "LumineResearch/Lumine2",
     "gamingwithhomie/larp",
-    "luka0x12/Lyra"
+    "luka0x12/Lyra",
+    "listicle:huladabang/luci-theme-maofan+vercel-labs/tui+DimitriFourny/vibeOS",
+    "huladabang/luci-theme-maofan",
+    "vercel-labs/tui",
+    "DimitriFourny/vibeOS"
   ],
   "videos": [
     {
@@ -560,6 +564,13 @@
       "source": "llm",
       "format": "single",
       "title": "One GPU, Six Billion"
+    },
+    {
+      "stamp": "20261206-1605",
+      "topic": "listicle:huladabang/luci-theme-maofan+vercel-labs/tui+DimitriFourny/vibeOS",
+      "source": "llm",
+      "format": "listicle",
+      "title": "Three Free Tech Tools"
     }
   ]
 }

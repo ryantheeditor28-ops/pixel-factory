@@ -1,41 +1,5 @@
 [
   {
-    "video": "video-20261127-1604.mp4",
-    "platform": "facebook",
-    "post_id": "1112774028188526",
-    "permalink": "https://www.facebook.com/reel/1112774028188526",
-    "keyword": "REBUILD",
-    "links": [
-      "https://github.com/ZigZagBoi1/ScarlettPort"
-    ],
-    "title": "Xbox Game, Native PC",
-    "posted_at": "2026-11-27T16:04:32+00:00"
-  },
-  {
-    "video": "video-20261127-1604.mp4",
-    "platform": "instagram",
-    "post_id": "18104788481663723",
-    "permalink": "https://www.instagram.com/reel/DgQEZ3iI_iF/",
-    "keyword": "REBUILD",
-    "links": [
-      "https://github.com/ZigZagBoi1/ScarlettPort"
-    ],
-    "title": "Xbox Game, Native PC",
-    "posted_at": "2026-11-27T16:06:12+00:00"
-  },
-  {
-    "video": "video-20261127-1604.mp4",
-    "platform": "youtube",
-    "post_id": "bgKAa6yUvZs",
-    "permalink": "https://www.youtube.com/watch?v=bgKAa6yUvZs",
-    "keyword": "REBUILD",
-    "links": [
-      "https://github.com/ZigZagBoi1/ScarlettPort"
-    ],
-    "title": "Xbox Game, Native PC",
-    "posted_at": "2026-11-27T16:06:14+00:00"
-  },
-  {
     "video": "video-20261128-0404.mp4",
     "platform": "facebook",
     "post_id": "1137412852512184",
@@ -1294,5 +1258,47 @@
     ],
     "title": "One GPU, Six Billion",
     "posted_at": "2026-12-06T13:53:08+00:00"
+  },
+  {
+    "video": "video-20261206-1605.mp4",
+    "platform": "facebook",
+    "post_id": "1823084905626206",
+    "permalink": "https://www.facebook.com/reel/1823084905626206",
+    "keyword": "REPO",
+    "links": [
+      "https://github.com/huladabang/luci-theme-maofan",
+      "https://github.com/vercel-labs/tui",
+      "https://github.com/DimitriFourny/vibeOS"
+    ],
+    "title": "Three Free Tech Tools",
+    "posted_at": "2026-12-06T16:05:45+00:00"
+  },
+  {
+    "video": "video-20261206-1605.mp4",
+    "platform": "instagram",
+    "post_id": "17987798060904062",
+    "permalink": "https://www.instagram.com/reel/DgnPlgkyJyc/",
+    "keyword": "REPO",
+    "links": [
+      "https://github.com/huladabang/luci-theme-maofan",
+      "https://github.com/vercel-labs/tui",
+      "https://github.com/DimitriFourny/vibeOS"
+    ],
+    "title": "Three Free Tech Tools",
+    "posted_at": "2026-12-06T16:06:39+00:00"
+  },
+  {
+    "video": "video-20261206-1605.mp4",
+    "platform": "youtube",
+    "post_id": "A85GvEgoJtc",
+    "permalink": "https://www.youtube.com/watch?v=A85GvEgoJtc",
+    "keyword": "REPO",
+    "links": [
+      "https://github.com/huladabang/luci-theme-maofan",
+      "https://github.com/vercel-labs/tui",
+      "https://github.com/DimitriFourny/vibeOS"
+    ],
+    "title": "Three Free Tech Tools",
+    "posted_at": "2026-12-06T16:06:40+00:00"
   }
 ]
