@@ -134,7 +134,11 @@
     "Danil0v3s/ui-catalogue",
     "openai/mcpfs",
     "wrong-nebula/forma",
-    "finiteloop/truss"
+    "finiteloop/truss",
+    "listicle:xuliang2024/wechat-notify-agent+LumineResearch/Lumine2+gamingwithhomie/larp",
+    "xuliang2024/wechat-notify-agent",
+    "LumineResearch/Lumine2",
+    "gamingwithhomie/larp"
   ],
   "videos": [
     {
@@ -541,6 +545,13 @@
       "source": "llm",
       "format": "single",
       "title": "Code Built For Agents"
+    },
+    {
+      "stamp": "20261206-0403",
+      "topic": "listicle:xuliang2024/wechat-notify-agent+LumineResearch/Lumine2+gamingwithhomie/larp",
+      "source": "llm",
+      "format": "listicle",
+      "title": "Three Free GitHub Tools"
     }
   ]
 }
