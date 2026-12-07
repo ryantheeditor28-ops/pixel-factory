@@ -144,7 +144,11 @@
     "huladabang/luci-theme-maofan",
     "vercel-labs/tui",
     "DimitriFourny/vibeOS",
-    "ibelick/skills"
+    "ibelick/skills",
+    "listicle:google-deepmind/formal-papers+coytx/gora+HappyFox001/CleanJepa",
+    "google-deepmind/formal-papers",
+    "coytx/gora",
+    "HappyFox001/CleanJepa"
   ],
   "videos": [
     {
@@ -579,6 +583,13 @@
       "source": "llm",
       "format": "single",
       "title": "Build With Agents"
+    },
+    {
+      "stamp": "20261207-0404",
+      "topic": "listicle:google-deepmind/formal-papers+coytx/gora+HappyFox001/CleanJepa",
+      "source": "llm",
+      "format": "listicle",
+      "title": "Three Free AI Tools"
     }
   ]
 }
