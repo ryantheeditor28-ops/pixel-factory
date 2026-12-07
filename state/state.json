@@ -148,7 +148,8 @@
     "listicle:google-deepmind/formal-papers+coytx/gora+HappyFox001/CleanJepa",
     "google-deepmind/formal-papers",
     "coytx/gora",
-    "HappyFox001/CleanJepa"
+    "HappyFox001/CleanJepa",
+    "paipiange/uncensored-nsfw-ai-zh"
   ],
   "videos": [
     {
@@ -590,6 +591,13 @@
       "source": "llm",
       "format": "listicle",
       "title": "Three Free AI Tools"
+    },
+    {
+      "stamp": "20261207-1559",
+      "topic": "paipiange/uncensored-nsfw-ai-zh",
+      "source": "llm",
+      "format": "single",
+      "title": "Uncensored AI Directory"
     }
   ]
 }
