@@ -154,7 +154,11 @@
     "RX-003/g1-multiline-research",
     "wrong-nebula/sculta",
     "TelegramMessenger/Dictator",
-    "MiniMax-AI/MFlashKV"
+    "MiniMax-AI/MFlashKV",
+    "listicle:sai2fast/zword+shengshu-ai/Vidu-S3+HKUDS/Game-Anything",
+    "sai2fast/zword",
+    "shengshu-ai/Vidu-S3",
+    "HKUDS/Game-Anything"
   ],
   "videos": [
     {
@@ -617,6 +621,13 @@
       "source": "llm",
       "format": "single",
       "title": "KV Cache, Faster"
+    },
+    {
+      "stamp": "20261208-1605",
+      "topic": "listicle:sai2fast/zword+shengshu-ai/Vidu-S3+HKUDS/Game-Anything",
+      "source": "llm",
+      "format": "listicle",
+      "title": "Three Free AI Tools"
     }
   ]
 }

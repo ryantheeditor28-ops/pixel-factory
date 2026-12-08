@@ -1,41 +1,5 @@
 [
   {
-    "video": "video-20261129-2340.mp4",
-    "platform": "facebook",
-    "post_id": "1492195973013512",
-    "permalink": "https://www.facebook.com/reel/1492195973013512",
-    "keyword": "REBUILD",
-    "links": [
-      "https://github.com/Codelab781/windows-clipboard-sync-manager"
-    ],
-    "title": "Clipboard, Everywhere",
-    "posted_at": "2026-11-29T23:40:15+00:00"
-  },
-  {
-    "video": "video-20261129-2340.mp4",
-    "platform": "instagram",
-    "post_id": "18120987797083914",
-    "permalink": "https://www.instagram.com/reel/DgWCCKkhDOB/",
-    "keyword": "REBUILD",
-    "links": [
-      "https://github.com/Codelab781/windows-clipboard-sync-manager"
-    ],
-    "title": "Clipboard, Everywhere",
-    "posted_at": "2026-11-29T23:40:55+00:00"
-  },
-  {
-    "video": "video-20261129-2340.mp4",
-    "platform": "youtube",
-    "post_id": "1hiwSK80AF4",
-    "permalink": "https://www.youtube.com/watch?v=1hiwSK80AF4",
-    "keyword": "REBUILD",
-    "links": [
-      "https://github.com/Codelab781/windows-clipboard-sync-manager"
-    ],
-    "title": "Clipboard, Everywhere",
-    "posted_at": "2026-11-29T23:40:56+00:00"
-  },
-  {
     "video": "video-20261130-0404.mp4",
     "platform": "facebook",
     "post_id": "2407012486802531",
@@ -1294,5 +1258,47 @@
     ],
     "title": "KV Cache, Faster",
     "posted_at": "2026-12-08T05:21:50+00:00"
+  },
+  {
+    "video": "video-20261208-1605.mp4",
+    "platform": "facebook",
+    "post_id": "1176721835333162",
+    "permalink": "https://www.facebook.com/reel/1176721835333162",
+    "keyword": "REPO",
+    "links": [
+      "https://github.com/sai2fast/zword",
+      "https://github.com/shengshu-ai/Vidu-S3",
+      "https://github.com/HKUDS/Game-Anything"
+    ],
+    "title": "Three Free AI Tools",
+    "posted_at": "2026-12-08T16:05:22+00:00"
+  },
+  {
+    "video": "video-20261208-1605.mp4",
+    "platform": "instagram",
+    "post_id": "18132741238926608",
+    "permalink": "https://www.instagram.com/reel/DgsZMWDzVVi/",
+    "keyword": "REPO",
+    "links": [
+      "https://github.com/sai2fast/zword",
+      "https://github.com/shengshu-ai/Vidu-S3",
+      "https://github.com/HKUDS/Game-Anything"
+    ],
+    "title": "Three Free AI Tools",
+    "posted_at": "2026-12-08T16:06:37+00:00"
+  },
+  {
+    "video": "video-20261208-1605.mp4",
+    "platform": "youtube",
+    "post_id": "XT6Rs6_CMgE",
+    "permalink": "https://www.youtube.com/watch?v=XT6Rs6_CMgE",
+    "keyword": "REPO",
+    "links": [
+      "https://github.com/sai2fast/zword",
+      "https://github.com/shengshu-ai/Vidu-S3",
+      "https://github.com/HKUDS/Game-Anything"
+    ],
+    "title": "Three Free AI Tools",
+    "posted_at": "2026-12-08T16:06:43+00:00"
   }
 ]
