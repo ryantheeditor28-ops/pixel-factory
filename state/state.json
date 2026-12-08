@@ -149,7 +149,11 @@
     "google-deepmind/formal-papers",
     "coytx/gora",
     "HappyFox001/CleanJepa",
-    "paipiange/uncensored-nsfw-ai-zh"
+    "paipiange/uncensored-nsfw-ai-zh",
+    "listicle:RX-003/g1-multiline-research+wrong-nebula/sculta+TelegramMessenger/Dictator",
+    "RX-003/g1-multiline-research",
+    "wrong-nebula/sculta",
+    "TelegramMessenger/Dictator"
   ],
   "videos": [
     {
@@ -598,6 +602,13 @@
       "source": "llm",
       "format": "single",
       "title": "Uncensored AI Directory"
+    },
+    {
+      "stamp": "20261208-0404",
+      "topic": "listicle:RX-003/g1-multiline-research+wrong-nebula/sculta+TelegramMessenger/Dictator",
+      "source": "llm",
+      "format": "listicle",
+      "title": "Three GitHub Power Tools"
     }
   ]
 }
