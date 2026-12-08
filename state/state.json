@@ -158,7 +158,8 @@
     "listicle:sai2fast/zword+shengshu-ai/Vidu-S3+HKUDS/Game-Anything",
     "sai2fast/zword",
     "shengshu-ai/Vidu-S3",
-    "HKUDS/Game-Anything"
+    "HKUDS/Game-Anything",
+    "larpcity/larp"
   ],
   "videos": [
     {
@@ -628,6 +629,13 @@
       "source": "llm",
       "format": "listicle",
       "title": "Three Free AI Tools"
+    },
+    {
+      "stamp": "20261208-2203",
+      "topic": "larpcity/larp",
+      "source": "llm",
+      "format": "single",
+      "title": "Xbox Games Meet Windows"
     }
   ]
 }
