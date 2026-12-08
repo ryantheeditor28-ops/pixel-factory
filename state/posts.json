@@ -1,47 +1,5 @@
 [
   {
-    "video": "video-20261129-2205.mp4",
-    "platform": "facebook",
-    "post_id": "1875819610260841",
-    "permalink": "https://www.facebook.com/reel/1875819610260841",
-    "keyword": "REPO",
-    "links": [
-      "https://github.com/Riven-639/windows-dwm-blur-glass-customizer",
-      "https://github.com/peak85-sketch/stardew-valley-mod-manager",
-      "https://github.com/quartzdev666/windows-pdf-editor"
-    ],
-    "title": "Three Free Tools",
-    "posted_at": "2026-11-29T22:05:40+00:00"
-  },
-  {
-    "video": "video-20261129-2205.mp4",
-    "platform": "instagram",
-    "post_id": "18182024149447746",
-    "permalink": "https://www.instagram.com/reel/DgV3QgyhxDh/",
-    "keyword": "REPO",
-    "links": [
-      "https://github.com/Riven-639/windows-dwm-blur-glass-customizer",
-      "https://github.com/peak85-sketch/stardew-valley-mod-manager",
-      "https://github.com/quartzdev666/windows-pdf-editor"
-    ],
-    "title": "Three Free Tools",
-    "posted_at": "2026-11-29T22:07:01+00:00"
-  },
-  {
-    "video": "video-20261129-2205.mp4",
-    "platform": "youtube",
-    "post_id": "WsAVsj9eg-o",
-    "permalink": "https://www.youtube.com/watch?v=WsAVsj9eg-o",
-    "keyword": "REPO",
-    "links": [
-      "https://github.com/Riven-639/windows-dwm-blur-glass-customizer",
-      "https://github.com/peak85-sketch/stardew-valley-mod-manager",
-      "https://github.com/quartzdev666/windows-pdf-editor"
-    ],
-    "title": "Three Free Tools",
-    "posted_at": "2026-11-29T22:07:03+00:00"
-  },
-  {
     "video": "video-20261129-2340.mp4",
     "platform": "facebook",
     "post_id": "1492195973013512",
@@ -1300,5 +1258,41 @@
     ],
     "title": "Three GitHub Power Tools",
     "posted_at": "2026-12-08T04:05:37+00:00"
+  },
+  {
+    "video": "video-20261208-0520.mp4",
+    "platform": "facebook",
+    "post_id": "1515954130426770",
+    "permalink": "https://www.facebook.com/reel/1515954130426770",
+    "keyword": "PIXEL",
+    "links": [
+      "https://github.com/MiniMax-AI/MFlashKV"
+    ],
+    "title": "KV Cache, Faster",
+    "posted_at": "2026-12-08T05:21:00+00:00"
+  },
+  {
+    "video": "video-20261208-0520.mp4",
+    "platform": "instagram",
+    "post_id": "18105169292545768",
+    "permalink": "https://www.instagram.com/reel/DgrPY39RYw2/",
+    "keyword": "PIXEL",
+    "links": [
+      "https://github.com/MiniMax-AI/MFlashKV"
+    ],
+    "title": "KV Cache, Faster",
+    "posted_at": "2026-12-08T05:21:48+00:00"
+  },
+  {
+    "video": "video-20261208-0520.mp4",
+    "platform": "youtube",
+    "post_id": "MBhfFVR03nM",
+    "permalink": "https://www.youtube.com/watch?v=MBhfFVR03nM",
+    "keyword": "PIXEL",
+    "links": [
+      "https://github.com/MiniMax-AI/MFlashKV"
+    ],
+    "title": "KV Cache, Faster",
+    "posted_at": "2026-12-08T05:21:50+00:00"
   }
 ]

@@ -153,7 +153,8 @@
     "listicle:RX-003/g1-multiline-research+wrong-nebula/sculta+TelegramMessenger/Dictator",
     "RX-003/g1-multiline-research",
     "wrong-nebula/sculta",
-    "TelegramMessenger/Dictator"
+    "TelegramMessenger/Dictator",
+    "MiniMax-AI/MFlashKV"
   ],
   "videos": [
     {
@@ -609,6 +610,13 @@
       "source": "llm",
       "format": "listicle",
       "title": "Three GitHub Power Tools"
+    },
+    {
+      "stamp": "20261208-0520",
+      "topic": "MiniMax-AI/MFlashKV",
+      "source": "llm",
+      "format": "single",
+      "title": "KV Cache, Faster"
     }
   ]
 }
