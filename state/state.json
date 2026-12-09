@@ -164,7 +164,11 @@
     "viante-ai/free-face-recognition",
     "datawhalechina/how-agentic",
     "RitOnchain/awesome-claude-trading",
-    "EL4CTEO/rust-blender-mcp"
+    "EL4CTEO/rust-blender-mcp",
+    "listicle:mxhm11cr/WSM+bigedpauprof1983/commonvault+aporiafox/AI-Xue",
+    "mxhm11cr/WSM",
+    "bigedpauprof1983/commonvault",
+    "aporiafox/AI-Xue"
   ],
   "videos": [
     {
@@ -655,6 +659,13 @@
       "source": "llm",
       "format": "single",
       "title": "Blender On Turbo"
+    },
+    {
+      "stamp": "20261209-1605",
+      "topic": "listicle:mxhm11cr/WSM+bigedpauprof1983/commonvault+aporiafox/AI-Xue",
+      "source": "llm",
+      "format": "listicle",
+      "title": "Three Free GitHub Finds"
     }
   ]
 }
