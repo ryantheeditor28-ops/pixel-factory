@@ -163,7 +163,8 @@
     "listicle:viante-ai/free-face-recognition+datawhalechina/how-agentic+RitOnchain/awesome-claude-trading",
     "viante-ai/free-face-recognition",
     "datawhalechina/how-agentic",
-    "RitOnchain/awesome-claude-trading"
+    "RitOnchain/awesome-claude-trading",
+    "EL4CTEO/rust-blender-mcp"
   ],
   "videos": [
     {
@@ -647,6 +648,13 @@
       "source": "llm",
       "format": "listicle",
       "title": "3 Free AI Tools"
+    },
+    {
+      "stamp": "20261209-0659",
+      "topic": "EL4CTEO/rust-blender-mcp",
+      "source": "llm",
+      "format": "single",
+      "title": "Blender On Turbo"
     }
   ]
 }
