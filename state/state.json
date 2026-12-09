@@ -159,7 +159,11 @@
     "sai2fast/zword",
     "shengshu-ai/Vidu-S3",
     "HKUDS/Game-Anything",
-    "larpcity/larp"
+    "larpcity/larp",
+    "listicle:viante-ai/free-face-recognition+datawhalechina/how-agentic+RitOnchain/awesome-claude-trading",
+    "viante-ai/free-face-recognition",
+    "datawhalechina/how-agentic",
+    "RitOnchain/awesome-claude-trading"
   ],
   "videos": [
     {
@@ -636,6 +640,13 @@
       "source": "llm",
       "format": "single",
       "title": "Xbox Games Meet Windows"
+    },
+    {
+      "stamp": "20261209-0404",
+      "topic": "listicle:viante-ai/free-face-recognition+datawhalechina/how-agentic+RitOnchain/awesome-claude-trading",
+      "source": "llm",
+      "format": "listicle",
+      "title": "3 Free AI Tools"
     }
   ]
 }
