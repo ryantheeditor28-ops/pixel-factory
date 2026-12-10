@@ -169,7 +169,11 @@
     "mxhm11cr/WSM",
     "bigedpauprof1983/commonvault",
     "aporiafox/AI-Xue",
-    "nvdriver/nvdriver-windows"
+    "nvdriver/nvdriver-windows",
+    "listicle:suyash-singh101/fast-dpdfnet+swarmbaserecord93/FreqtradeEnhanced+bruceblay/materia-ui",
+    "suyash-singh101/fast-dpdfnet",
+    "swarmbaserecord93/FreqtradeEnhanced",
+    "bruceblay/materia-ui"
   ],
   "videos": [
     {
@@ -674,6 +678,13 @@
       "source": "llm",
       "format": "single",
       "title": "NVIDIA Driver in Rust"
+    },
+    {
+      "stamp": "20261210-0403",
+      "topic": "listicle:suyash-singh101/fast-dpdfnet+swarmbaserecord93/FreqtradeEnhanced+bruceblay/materia-ui",
+      "source": "llm",
+      "format": "listicle",
+      "title": "Three Free GitHub Tools"
     }
   ]
 }

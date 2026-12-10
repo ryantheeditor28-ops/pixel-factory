@@ -1,41 +1,5 @@
 [
   {
-    "video": "video-20261201-0713.mp4",
-    "platform": "facebook",
-    "post_id": "1855045008981743",
-    "permalink": "https://www.facebook.com/reel/1855045008981743",
-    "keyword": "WRANGLE",
-    "links": [
-      "https://github.com/readmet3xt-lab/foxhound"
-    ],
-    "title": "Xbox RTX Upgrade",
-    "posted_at": "2026-12-01T07:13:37+00:00"
-  },
-  {
-    "video": "video-20261201-0713.mp4",
-    "platform": "instagram",
-    "post_id": "17988024687138348",
-    "permalink": "https://www.instagram.com/reel/DgZathuh3XQ/",
-    "keyword": "WRANGLE",
-    "links": [
-      "https://github.com/readmet3xt-lab/foxhound"
-    ],
-    "title": "Xbox RTX Upgrade",
-    "posted_at": "2026-12-01T07:14:16+00:00"
-  },
-  {
-    "video": "video-20261201-0713.mp4",
-    "platform": "youtube",
-    "post_id": "5EmoNVpsKNY",
-    "permalink": "https://www.youtube.com/watch?v=5EmoNVpsKNY",
-    "keyword": "WRANGLE",
-    "links": [
-      "https://github.com/readmet3xt-lab/foxhound"
-    ],
-    "title": "Xbox RTX Upgrade",
-    "posted_at": "2026-12-01T07:14:18+00:00"
-  },
-  {
     "video": "video-20261201-1003.mp4",
     "platform": "facebook",
     "post_id": "1178446161202195",
@@ -1294,5 +1258,47 @@
     ],
     "title": "NVIDIA Driver in Rust",
     "posted_at": "2026-12-10T01:04:52+00:00"
+  },
+  {
+    "video": "video-20261210-0403.mp4",
+    "platform": "facebook",
+    "post_id": "1706083694452430",
+    "permalink": "https://www.facebook.com/reel/1706083694452430",
+    "keyword": "REPO",
+    "links": [
+      "https://github.com/suyash-singh101/fast-dpdfnet",
+      "https://github.com/swarmbaserecord93/FreqtradeEnhanced",
+      "https://github.com/bruceblay/materia-ui"
+    ],
+    "title": "Three Free GitHub Tools",
+    "posted_at": "2026-12-10T04:04:02+00:00"
+  },
+  {
+    "video": "video-20261210-0403.mp4",
+    "platform": "instagram",
+    "post_id": "17971850124207657",
+    "permalink": "https://www.instagram.com/reel/DgwQK2eAwR9/",
+    "keyword": "REPO",
+    "links": [
+      "https://github.com/suyash-singh101/fast-dpdfnet",
+      "https://github.com/swarmbaserecord93/FreqtradeEnhanced",
+      "https://github.com/bruceblay/materia-ui"
+    ],
+    "title": "Three Free GitHub Tools",
+    "posted_at": "2026-12-10T04:04:47+00:00"
+  },
+  {
+    "video": "video-20261210-0403.mp4",
+    "platform": "youtube",
+    "post_id": "5I-7KkaNo8M",
+    "permalink": "https://www.youtube.com/watch?v=5I-7KkaNo8M",
+    "keyword": "REPO",
+    "links": [
+      "https://github.com/suyash-singh101/fast-dpdfnet",
+      "https://github.com/swarmbaserecord93/FreqtradeEnhanced",
+      "https://github.com/bruceblay/materia-ui"
+    ],
+    "title": "Three Free GitHub Tools",
+    "posted_at": "2026-12-10T04:04:49+00:00"
   }
 ]
