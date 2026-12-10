@@ -168,7 +168,8 @@
     "listicle:mxhm11cr/WSM+bigedpauprof1983/commonvault+aporiafox/AI-Xue",
     "mxhm11cr/WSM",
     "bigedpauprof1983/commonvault",
-    "aporiafox/AI-Xue"
+    "aporiafox/AI-Xue",
+    "nvdriver/nvdriver-windows"
   ],
   "videos": [
     {
@@ -666,6 +667,13 @@
       "source": "llm",
       "format": "listicle",
       "title": "Three Free GitHub Finds"
+    },
+    {
+      "stamp": "20261210-0103",
+      "topic": "nvdriver/nvdriver-windows",
+      "source": "llm",
+      "format": "single",
+      "title": "NVIDIA Driver in Rust"
     }
   ]
 }
