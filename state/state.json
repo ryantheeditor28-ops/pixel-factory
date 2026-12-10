@@ -174,7 +174,11 @@
     "suyash-singh101/fast-dpdfnet",
     "swarmbaserecord93/FreqtradeEnhanced",
     "bruceblay/materia-ui",
-    "Misakago/langcore-live2d-studio"
+    "Misakago/langcore-live2d-studio",
+    "listicle:xikhar/pixelcore+51bodila/quant-trading-math+BilibiliSponsorBlock/plugin",
+    "xikhar/pixelcore",
+    "51bodila/quant-trading-math",
+    "BilibiliSponsorBlock/plugin"
   ],
   "videos": [
     {
@@ -693,6 +697,13 @@
       "source": "llm",
       "format": "single",
       "title": "Live Avatar Studio"
+    },
+    {
+      "stamp": "20261210-2002",
+      "topic": "listicle:xikhar/pixelcore+51bodila/quant-trading-math+BilibiliSponsorBlock/plugin",
+      "source": "llm",
+      "format": "listicle",
+      "title": "Three Free GitHub Tools"
     }
   ]
 }
