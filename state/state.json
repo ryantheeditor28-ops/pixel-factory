@@ -173,7 +173,8 @@
     "listicle:suyash-singh101/fast-dpdfnet+swarmbaserecord93/FreqtradeEnhanced+bruceblay/materia-ui",
     "suyash-singh101/fast-dpdfnet",
     "swarmbaserecord93/FreqtradeEnhanced",
-    "bruceblay/materia-ui"
+    "bruceblay/materia-ui",
+    "Misakago/langcore-live2d-studio"
   ],
   "videos": [
     {
@@ -685,6 +686,13 @@
       "source": "llm",
       "format": "listicle",
       "title": "Three Free GitHub Tools"
+    },
+    {
+      "stamp": "20261210-1605",
+      "topic": "Misakago/langcore-live2d-studio",
+      "source": "llm",
+      "format": "single",
+      "title": "Live Avatar Studio"
     }
   ]
 }
