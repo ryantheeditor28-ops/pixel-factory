@@ -178,7 +178,8 @@
     "listicle:xikhar/pixelcore+51bodila/quant-trading-math+BilibiliSponsorBlock/plugin",
     "xikhar/pixelcore",
     "51bodila/quant-trading-math",
-    "BilibiliSponsorBlock/plugin"
+    "BilibiliSponsorBlock/plugin",
+    "QwenLM/Qwen-SVG"
   ],
   "videos": [
     {
@@ -704,6 +705,13 @@
       "source": "llm",
       "format": "listicle",
       "title": "Three Free GitHub Tools"
+    },
+    {
+      "stamp": "20261211-0404",
+      "topic": "QwenLM/Qwen-SVG",
+      "source": "llm",
+      "format": "single",
+      "title": "SVGs From Text"
     }
   ]
 }
