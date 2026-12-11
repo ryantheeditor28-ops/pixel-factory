@@ -183,7 +183,8 @@
     "listicle:tiann/iDroid+Aditya1404Sal/wasmdroid+atomsprout/vphone-windows",
     "tiann/iDroid",
     "Aditya1404Sal/wasmdroid",
-    "atomsprout/vphone-windows"
+    "atomsprout/vphone-windows",
+    "skuza-oss/vodka"
   ],
   "videos": [
     {
@@ -723,6 +724,13 @@
       "source": "llm",
       "format": "listicle",
       "title": "FREE PHONE TOOLS"
+    },
+    {
+      "stamp": "20261211-1604",
+      "topic": "skuza-oss/vodka",
+      "source": "llm",
+      "format": "single",
+      "title": "Xbox On Windows"
     }
   ]
 }
