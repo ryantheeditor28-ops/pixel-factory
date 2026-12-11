@@ -179,7 +179,11 @@
     "xikhar/pixelcore",
     "51bodila/quant-trading-math",
     "BilibiliSponsorBlock/plugin",
-    "QwenLM/Qwen-SVG"
+    "QwenLM/Qwen-SVG",
+    "listicle:tiann/iDroid+Aditya1404Sal/wasmdroid+atomsprout/vphone-windows",
+    "tiann/iDroid",
+    "Aditya1404Sal/wasmdroid",
+    "atomsprout/vphone-windows"
   ],
   "videos": [
     {
@@ -712,6 +716,13 @@
       "source": "llm",
       "format": "single",
       "title": "SVGs From Text"
+    },
+    {
+      "stamp": "20261211-1145",
+      "topic": "listicle:tiann/iDroid+Aditya1404Sal/wasmdroid+atomsprout/vphone-windows",
+      "source": "llm",
+      "format": "listicle",
+      "title": "FREE PHONE TOOLS"
     }
   ]
 }
