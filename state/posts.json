@@ -1,43 +1,5 @@
 [
   {
-    "video": "video-20261202-2205.mp4",
-    "platform": "youtube",
-    "post_id": "XfdGes_vxjw",
-    "permalink": "https://www.youtube.com/watch?v=XfdGes_vxjw",
-    "keyword": "REPO",
-    "links": [
-      "https://github.com/oatraven/pro-tools-audio-x64",
-      "https://github.com/EchoStretch/kstuff-ng",
-      "https://github.com/lobomfz/VIctory-xmem"
-    ],
-    "title": "Three GitHub Finds",
-    "posted_at": "2026-12-02T22:06:39+00:00"
-  },
-  {
-    "video": "video-20261203-0404.mp4",
-    "platform": "facebook",
-    "post_id": "1743173984069629",
-    "permalink": "https://www.facebook.com/reel/1743173984069629",
-    "keyword": "REPO",
-    "links": [
-      "https://github.com/Root0ne/gguf-radar"
-    ],
-    "title": "Scan GGUF Files",
-    "posted_at": "2026-12-03T04:04:46+00:00"
-  },
-  {
-    "video": "video-20261203-0404.mp4",
-    "platform": "instagram",
-    "post_id": "18130325470918070",
-    "permalink": "https://www.instagram.com/reel/DgeOsLXhUBb/",
-    "keyword": "REPO",
-    "links": [
-      "https://github.com/Root0ne/gguf-radar"
-    ],
-    "title": "Scan GGUF Files",
-    "posted_at": "2026-12-03T04:05:28+00:00"
-  },
-  {
     "video": "video-20261203-0404.mp4",
     "platform": "youtube",
     "post_id": "Epj-aHd821Y",
@@ -1296,5 +1258,47 @@
     ],
     "title": "Free AI API Factory",
     "posted_at": "2026-12-12T08:24:57+00:00"
+  },
+  {
+    "video": "video-20261212-1605.mp4",
+    "platform": "facebook",
+    "post_id": "1644017117472089",
+    "permalink": "https://www.facebook.com/reel/1644017117472089",
+    "keyword": "REPO",
+    "links": [
+      "https://github.com/huami1314/WCLab",
+      "https://github.com/anomalyco/blood",
+      "https://github.com/QwinkleTee/fastsh"
+    ],
+    "title": "Three Free GitHub Tools",
+    "posted_at": "2026-12-12T16:05:26+00:00"
+  },
+  {
+    "video": "video-20261212-1605.mp4",
+    "platform": "instagram",
+    "post_id": "18481437811139221",
+    "permalink": "https://www.instagram.com/reel/Dg2sZcGJbMN/",
+    "keyword": "REPO",
+    "links": [
+      "https://github.com/huami1314/WCLab",
+      "https://github.com/anomalyco/blood",
+      "https://github.com/QwinkleTee/fastsh"
+    ],
+    "title": "Three Free GitHub Tools",
+    "posted_at": "2026-12-12T16:06:48+00:00"
+  },
+  {
+    "video": "video-20261212-1605.mp4",
+    "platform": "youtube",
+    "post_id": "6gF4UlUN1xs",
+    "permalink": "https://www.youtube.com/watch?v=6gF4UlUN1xs",
+    "keyword": "REPO",
+    "links": [
+      "https://github.com/huami1314/WCLab",
+      "https://github.com/anomalyco/blood",
+      "https://github.com/QwinkleTee/fastsh"
+    ],
+    "title": "Three Free GitHub Tools",
+    "posted_at": "2026-12-12T16:06:50+00:00"
   }
 ]
