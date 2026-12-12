@@ -184,7 +184,11 @@
     "tiann/iDroid",
     "Aditya1404Sal/wasmdroid",
     "atomsprout/vphone-windows",
-    "skuza-oss/vodka"
+    "skuza-oss/vodka",
+    "listicle:PIE-xu/WCDuoGlass+Covex-Code/covex-neuron+maobao-ai/banana3-25d-parallax",
+    "PIE-xu/WCDuoGlass",
+    "Covex-Code/covex-neuron",
+    "maobao-ai/banana3-25d-parallax"
   ],
   "videos": [
     {
@@ -731,6 +735,13 @@
       "source": "llm",
       "format": "single",
       "title": "Xbox On Windows"
+    },
+    {
+      "stamp": "20261212-0406",
+      "topic": "listicle:PIE-xu/WCDuoGlass+Covex-Code/covex-neuron+maobao-ai/banana3-25d-parallax",
+      "source": "llm",
+      "format": "listicle",
+      "title": "Three Free GitHub Tools"
     }
   ]
 }
