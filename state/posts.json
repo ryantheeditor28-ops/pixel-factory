@@ -1,45 +1,5 @@
 [
   {
-    "video": "video-20261125-1719.mp4",
-    "platform": "facebook",
-    "post_id": "1418308918038174",
-    "permalink": "https://www.facebook.com/reel/1418308918038174",
-    "keyword": null,
-    "links": [
-      "https://github.com/kai415-debug/ffmpeg-video-audio-converter"
-    ],
-    "title": "Free FFmpeg GUI",
-    "posted_at": "2026-11-26T02:15:05+08:00"
-  },
-  {
-    "video": "video-20261202-2205.mp4",
-    "platform": "facebook",
-    "post_id": "4250341795258910",
-    "permalink": "https://www.facebook.com/reel/4250341795258910",
-    "keyword": "REPO",
-    "links": [
-      "https://github.com/oatraven/pro-tools-audio-x64",
-      "https://github.com/EchoStretch/kstuff-ng",
-      "https://github.com/lobomfz/VIctory-xmem"
-    ],
-    "title": "Three GitHub Finds",
-    "posted_at": "2026-12-02T22:05:46+00:00"
-  },
-  {
-    "video": "video-20261202-2205.mp4",
-    "platform": "instagram",
-    "post_id": "17968994391213907",
-    "permalink": "https://www.instagram.com/reel/Dgdlm3fMJJz/",
-    "keyword": "REPO",
-    "links": [
-      "https://github.com/oatraven/pro-tools-audio-x64",
-      "https://github.com/EchoStretch/kstuff-ng",
-      "https://github.com/lobomfz/VIctory-xmem"
-    ],
-    "title": "Three GitHub Finds",
-    "posted_at": "2026-12-02T22:06:37+00:00"
-  },
-  {
     "video": "video-20261202-2205.mp4",
     "platform": "youtube",
     "post_id": "XfdGes_vxjw",
@@ -1300,5 +1260,41 @@
     ],
     "title": "Three Free GitHub Tools",
     "posted_at": "2026-12-12T04:08:01+00:00"
+  },
+  {
+    "video": "video-20261212-0823.mp4",
+    "platform": "facebook",
+    "post_id": "1502513898654928",
+    "permalink": "https://www.facebook.com/reel/1502513898654928",
+    "keyword": "CLONE",
+    "links": [
+      "https://github.com/RitOnchain/awesome-free-ai-apis"
+    ],
+    "title": "Free AI API Factory",
+    "posted_at": "2026-12-12T08:24:12+00:00"
+  },
+  {
+    "video": "video-20261212-0823.mp4",
+    "platform": "instagram",
+    "post_id": "17918019528608051",
+    "permalink": "https://www.instagram.com/reel/Dg13iSkpPXa/",
+    "keyword": "CLONE",
+    "links": [
+      "https://github.com/RitOnchain/awesome-free-ai-apis"
+    ],
+    "title": "Free AI API Factory",
+    "posted_at": "2026-12-12T08:24:55+00:00"
+  },
+  {
+    "video": "video-20261212-0823.mp4",
+    "platform": "youtube",
+    "post_id": "9Mh9DGDWFQE",
+    "permalink": "https://www.youtube.com/watch?v=9Mh9DGDWFQE",
+    "keyword": "CLONE",
+    "links": [
+      "https://github.com/RitOnchain/awesome-free-ai-apis"
+    ],
+    "title": "Free AI API Factory",
+    "posted_at": "2026-12-12T08:24:57+00:00"
   }
 ]

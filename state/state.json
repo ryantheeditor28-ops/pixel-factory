@@ -188,7 +188,8 @@
     "listicle:PIE-xu/WCDuoGlass+Covex-Code/covex-neuron+maobao-ai/banana3-25d-parallax",
     "PIE-xu/WCDuoGlass",
     "Covex-Code/covex-neuron",
-    "maobao-ai/banana3-25d-parallax"
+    "maobao-ai/banana3-25d-parallax",
+    "RitOnchain/awesome-free-ai-apis"
   ],
   "videos": [
     {
@@ -742,6 +743,13 @@
       "source": "llm",
       "format": "listicle",
       "title": "Three Free GitHub Tools"
+    },
+    {
+      "stamp": "20261212-0823",
+      "topic": "RitOnchain/awesome-free-ai-apis",
+      "source": "llm",
+      "format": "single",
+      "title": "Free AI API Factory"
     }
   ]
 }
