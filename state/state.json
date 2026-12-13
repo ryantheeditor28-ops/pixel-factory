@@ -194,7 +194,11 @@
     "huami1314/WCLab",
     "anomalyco/blood",
     "QwinkleTee/fastsh",
-    "ACE-Music/ACE-Music-V1-Flash"
+    "ACE-Music/ACE-Music-V1-Flash",
+    "listicle:liebridunin1973/meshmuse+HamRadioDude/NanoVNA-DipStick+erkamyaman/sleepytoken",
+    "liebridunin1973/meshmuse",
+    "HamRadioDude/NanoVNA-DipStick",
+    "erkamyaman/sleepytoken"
   ],
   "videos": [
     {
@@ -769,6 +773,13 @@
       "source": "llm",
       "format": "single",
       "title": "Songs From Text"
+    },
+    {
+      "stamp": "20261213-0404",
+      "topic": "listicle:liebridunin1973/meshmuse+HamRadioDude/NanoVNA-DipStick+erkamyaman/sleepytoken",
+      "source": "llm",
+      "format": "listicle",
+      "title": "3 Free AI Tools"
     }
   ]
 }

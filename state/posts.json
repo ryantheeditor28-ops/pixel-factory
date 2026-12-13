@@ -1,43 +1,5 @@
 [
   {
-    "video": "video-20261203-1251.mp4",
-    "platform": "youtube",
-    "post_id": "dWbBWXZ9CFI",
-    "permalink": "https://www.youtube.com/watch?v=dWbBWXZ9CFI",
-    "keyword": "REPO",
-    "links": [
-      "https://github.com/mocasus/unprompted",
-      "https://github.com/Lilpez/LPZ-Framegen",
-      "https://github.com/Nwflower/Reims-Go"
-    ],
-    "title": "3 Free GitHub Tools",
-    "posted_at": "2026-12-03T12:53:39+00:00"
-  },
-  {
-    "video": "video-20261203-1604.mp4",
-    "platform": "facebook",
-    "post_id": "1546591404352823",
-    "permalink": "https://www.facebook.com/reel/1546591404352823",
-    "keyword": "WRANGLE",
-    "links": [
-      "https://github.com/wespreadjam/openaeo"
-    ],
-    "title": "OpenAEO GitHub Surge",
-    "posted_at": "2026-12-03T16:04:49+00:00"
-  },
-  {
-    "video": "video-20261203-1604.mp4",
-    "platform": "instagram",
-    "post_id": "18143242840649013",
-    "permalink": "https://www.instagram.com/reel/DgfhGx5BVjy/",
-    "keyword": "WRANGLE",
-    "links": [
-      "https://github.com/wespreadjam/openaeo"
-    ],
-    "title": "OpenAEO GitHub Surge",
-    "posted_at": "2026-12-03T16:05:32+00:00"
-  },
-  {
     "video": "video-20261203-1604.mp4",
     "platform": "youtube",
     "post_id": "XzBJklPKNmg",
@@ -1296,5 +1258,47 @@
     ],
     "title": "Songs From Text",
     "posted_at": "2026-12-13T02:14:36+00:00"
+  },
+  {
+    "video": "video-20261213-0404.mp4",
+    "platform": "facebook",
+    "post_id": "1923212502174914",
+    "permalink": "https://www.facebook.com/reel/1923212502174914",
+    "keyword": "REPO",
+    "links": [
+      "https://github.com/liebridunin1973/meshmuse",
+      "https://github.com/HamRadioDude/NanoVNA-DipStick",
+      "https://github.com/erkamyaman/sleepytoken"
+    ],
+    "title": "3 Free AI Tools",
+    "posted_at": "2026-12-13T04:04:56+00:00"
+  },
+  {
+    "video": "video-20261213-0404.mp4",
+    "platform": "instagram",
+    "post_id": "17895815910452988",
+    "permalink": "https://www.instagram.com/reel/Dg3-rh2gVEF/",
+    "keyword": "REPO",
+    "links": [
+      "https://github.com/liebridunin1973/meshmuse",
+      "https://github.com/HamRadioDude/NanoVNA-DipStick",
+      "https://github.com/erkamyaman/sleepytoken"
+    ],
+    "title": "3 Free AI Tools",
+    "posted_at": "2026-12-13T04:05:46+00:00"
+  },
+  {
+    "video": "video-20261213-0404.mp4",
+    "platform": "youtube",
+    "post_id": "YUGcJytN5QY",
+    "permalink": "https://www.youtube.com/watch?v=YUGcJytN5QY",
+    "keyword": "REPO",
+    "links": [
+      "https://github.com/liebridunin1973/meshmuse",
+      "https://github.com/HamRadioDude/NanoVNA-DipStick",
+      "https://github.com/erkamyaman/sleepytoken"
+    ],
+    "title": "3 Free AI Tools",
+    "posted_at": "2026-12-13T04:05:47+00:00"
   }
 ]
