@@ -1,45 +1,5 @@
 [
   {
-    "video": "video-20261203-0404.mp4",
-    "platform": "youtube",
-    "post_id": "Epj-aHd821Y",
-    "permalink": "https://www.youtube.com/watch?v=Epj-aHd821Y",
-    "keyword": "REPO",
-    "links": [
-      "https://github.com/Root0ne/gguf-radar"
-    ],
-    "title": "Scan GGUF Files",
-    "posted_at": "2026-12-03T04:05:29+00:00"
-  },
-  {
-    "video": "video-20261203-1251.mp4",
-    "platform": "facebook",
-    "post_id": "3509721715854886",
-    "permalink": "https://www.facebook.com/reel/3509721715854886",
-    "keyword": "REPO",
-    "links": [
-      "https://github.com/mocasus/unprompted",
-      "https://github.com/Lilpez/LPZ-Framegen",
-      "https://github.com/Nwflower/Reims-Go"
-    ],
-    "title": "3 Free GitHub Tools",
-    "posted_at": "2026-12-03T12:51:47+00:00"
-  },
-  {
-    "video": "video-20261203-1251.mp4",
-    "platform": "instagram",
-    "post_id": "18160120777474225",
-    "permalink": "https://www.instagram.com/reel/DgfLGvdu5Wc/",
-    "keyword": "REPO",
-    "links": [
-      "https://github.com/mocasus/unprompted",
-      "https://github.com/Lilpez/LPZ-Framegen",
-      "https://github.com/Nwflower/Reims-Go"
-    ],
-    "title": "3 Free GitHub Tools",
-    "posted_at": "2026-12-03T12:53:37+00:00"
-  },
-  {
     "video": "video-20261203-1251.mp4",
     "platform": "youtube",
     "post_id": "dWbBWXZ9CFI",
@@ -1300,5 +1260,41 @@
     ],
     "title": "Three Free GitHub Tools",
     "posted_at": "2026-12-12T16:06:50+00:00"
+  },
+  {
+    "video": "video-20261213-0213.mp4",
+    "platform": "facebook",
+    "post_id": "1202266318847103",
+    "permalink": "https://www.facebook.com/reel/1202266318847103",
+    "keyword": "PIXEL",
+    "links": [
+      "https://github.com/ACE-Music/ACE-Music-V1-Flash"
+    ],
+    "title": "Songs From Text",
+    "posted_at": "2026-12-13T02:13:53+00:00"
+  },
+  {
+    "video": "video-20261213-0213.mp4",
+    "platform": "instagram",
+    "post_id": "17892410439485806",
+    "permalink": "https://www.instagram.com/reel/Dg3x8wRMMSn/",
+    "keyword": "PIXEL",
+    "links": [
+      "https://github.com/ACE-Music/ACE-Music-V1-Flash"
+    ],
+    "title": "Songs From Text",
+    "posted_at": "2026-12-13T02:14:34+00:00"
+  },
+  {
+    "video": "video-20261213-0213.mp4",
+    "platform": "youtube",
+    "post_id": "LxvZOeNK2Go",
+    "permalink": "https://www.youtube.com/watch?v=LxvZOeNK2Go",
+    "keyword": "PIXEL",
+    "links": [
+      "https://github.com/ACE-Music/ACE-Music-V1-Flash"
+    ],
+    "title": "Songs From Text",
+    "posted_at": "2026-12-13T02:14:36+00:00"
   }
 ]

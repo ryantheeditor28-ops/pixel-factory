@@ -193,7 +193,8 @@
     "listicle:huami1314/WCLab+anomalyco/blood+QwinkleTee/fastsh",
     "huami1314/WCLab",
     "anomalyco/blood",
-    "QwinkleTee/fastsh"
+    "QwinkleTee/fastsh",
+    "ACE-Music/ACE-Music-V1-Flash"
   ],
   "videos": [
     {
@@ -761,6 +762,13 @@
       "source": "llm",
       "format": "listicle",
       "title": "Three Free GitHub Tools"
+    },
+    {
+      "stamp": "20261213-0213",
+      "topic": "ACE-Music/ACE-Music-V1-Flash",
+      "source": "llm",
+      "format": "single",
+      "title": "Songs From Text"
     }
   ]
 }
