@@ -199,7 +199,11 @@
     "liebridunin1973/meshmuse",
     "HamRadioDude/NanoVNA-DipStick",
     "erkamyaman/sleepytoken",
-    "51bodila/all-uncensored-ai"
+    "51bodila/all-uncensored-ai",
+    "listicle:weightspacelabs/theta+huami1314/Facet+ShintoKosei/Opusetta",
+    "weightspacelabs/theta",
+    "huami1314/Facet",
+    "ShintoKosei/Opusetta"
   ],
   "videos": [
     {
@@ -788,6 +792,13 @@
       "source": "fallback",
       "format": "single",
       "title": "ALL-UNCENSORED-AI"
+    },
+    {
+      "stamp": "20261213-1926",
+      "topic": "listicle:weightspacelabs/theta+huami1314/Facet+ShintoKosei/Opusetta",
+      "source": "llm",
+      "format": "listicle",
+      "title": "Free GitHub Power"
     }
   ]
 }

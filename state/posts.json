@@ -1,43 +1,5 @@
 [
   {
-    "video": "video-20261204-0404.mp4",
-    "platform": "youtube",
-    "post_id": "vzbjtvtHhSc",
-    "permalink": "https://www.youtube.com/watch?v=vzbjtvtHhSc",
-    "keyword": "REPO",
-    "links": [
-      "https://github.com/DEEIX-AI/cpui",
-      "https://github.com/RParagon/Launcher-do-rafa",
-      "https://github.com/Kenzamn/lily"
-    ],
-    "title": "Three GitHub Finds",
-    "posted_at": "2026-12-04T04:05:47+00:00"
-  },
-  {
-    "video": "video-20261204-0901.mp4",
-    "platform": "facebook",
-    "post_id": "1856643015483851",
-    "permalink": "https://www.facebook.com/reel/1856643015483851",
-    "keyword": "WRANGLE",
-    "links": [
-      "https://github.com/MiniMax-AI/MiniMax-M4"
-    ],
-    "title": "MINIMAX M4",
-    "posted_at": "2026-12-04T09:01:55+00:00"
-  },
-  {
-    "video": "video-20261204-0901.mp4",
-    "platform": "instagram",
-    "post_id": "18121357475095374",
-    "permalink": "https://www.instagram.com/reel/DghVffzzWru/",
-    "keyword": "WRANGLE",
-    "links": [
-      "https://github.com/MiniMax-AI/MiniMax-M4"
-    ],
-    "title": "MINIMAX M4",
-    "posted_at": "2026-12-04T09:02:34+00:00"
-  },
-  {
     "video": "video-20261204-0901.mp4",
     "platform": "youtube",
     "post_id": "Tf8IzcGtOX4",
@@ -1296,5 +1258,47 @@
     ],
     "title": "ALL-UNCENSORED-AI",
     "posted_at": "2026-12-13T16:05:07+00:00"
+  },
+  {
+    "video": "video-20261213-1926.mp4",
+    "platform": "facebook",
+    "post_id": "944981732035032",
+    "permalink": "https://www.facebook.com/reel/944981732035032",
+    "keyword": "REPO",
+    "links": [
+      "https://github.com/weightspacelabs/theta",
+      "https://github.com/huami1314/Facet",
+      "https://github.com/ShintoKosei/Opusetta"
+    ],
+    "title": "Free GitHub Power",
+    "posted_at": "2026-12-13T19:26:18+00:00"
+  },
+  {
+    "video": "video-20261213-1926.mp4",
+    "platform": "instagram",
+    "post_id": "18217911097363606",
+    "permalink": "https://www.instagram.com/reel/Dg5oGaosmoO/",
+    "keyword": "REPO",
+    "links": [
+      "https://github.com/weightspacelabs/theta",
+      "https://github.com/huami1314/Facet",
+      "https://github.com/ShintoKosei/Opusetta"
+    ],
+    "title": "Free GitHub Power",
+    "posted_at": "2026-12-13T19:27:04+00:00"
+  },
+  {
+    "video": "video-20261213-1926.mp4",
+    "platform": "youtube",
+    "post_id": "mi05Ent9x7Y",
+    "permalink": "https://www.youtube.com/watch?v=mi05Ent9x7Y",
+    "keyword": "REPO",
+    "links": [
+      "https://github.com/weightspacelabs/theta",
+      "https://github.com/huami1314/Facet",
+      "https://github.com/ShintoKosei/Opusetta"
+    ],
+    "title": "Free GitHub Power",
+    "posted_at": "2026-12-13T19:27:06+00:00"
   }
 ]
