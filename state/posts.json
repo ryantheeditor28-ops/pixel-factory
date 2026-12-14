@@ -1,47 +1,5 @@
 [
   {
-    "video": "video-20261204-1923.mp4",
-    "platform": "facebook",
-    "post_id": "1357833989714413",
-    "permalink": "https://www.facebook.com/reel/1357833989714413",
-    "keyword": "REPO",
-    "links": [
-      "https://github.com/3kh0/portal-2",
-      "https://github.com/tshadofr/Leila",
-      "https://github.com/Futureppo/fuck_baidunetdisk"
-    ],
-    "title": "Three Free GitHub Finds",
-    "posted_at": "2026-12-04T19:24:15+00:00"
-  },
-  {
-    "video": "video-20261204-1923.mp4",
-    "platform": "instagram",
-    "post_id": "18122231735086144",
-    "permalink": "https://www.instagram.com/reel/Dgic0wRvu90/",
-    "keyword": "REPO",
-    "links": [
-      "https://github.com/3kh0/portal-2",
-      "https://github.com/tshadofr/Leila",
-      "https://github.com/Futureppo/fuck_baidunetdisk"
-    ],
-    "title": "Three Free GitHub Finds",
-    "posted_at": "2026-12-04T19:25:53+00:00"
-  },
-  {
-    "video": "video-20261204-1923.mp4",
-    "platform": "youtube",
-    "post_id": "hBlXPQsjOYg",
-    "permalink": "https://www.youtube.com/watch?v=hBlXPQsjOYg",
-    "keyword": "REPO",
-    "links": [
-      "https://github.com/3kh0/portal-2",
-      "https://github.com/tshadofr/Leila",
-      "https://github.com/Futureppo/fuck_baidunetdisk"
-    ],
-    "title": "Three Free GitHub Finds",
-    "posted_at": "2026-12-04T19:25:55+00:00"
-  },
-  {
     "video": "video-20261205-0346.mp4",
     "platform": "facebook",
     "post_id": "30071332822474619",
@@ -1300,5 +1258,47 @@
     ],
     "title": "Code That Makes Music",
     "posted_at": "2026-12-14T04:12:37+00:00"
+  },
+  {
+    "video": "video-20261214-1008.mp4",
+    "platform": "facebook",
+    "post_id": "1155225147372117",
+    "permalink": "https://www.facebook.com/reel/1155225147372117",
+    "keyword": "REPO",
+    "links": [
+      "https://github.com/51bodila/awesome-chatgpt-trading",
+      "https://github.com/facebookresearch/universal-brain",
+      "https://github.com/lostfnm/hotd0g"
+    ],
+    "title": "3 Open Source Tools",
+    "posted_at": "2026-12-14T10:09:03+00:00"
+  },
+  {
+    "video": "video-20261214-1008.mp4",
+    "platform": "instagram",
+    "post_id": "18045235994837376",
+    "permalink": "https://www.instagram.com/reel/Dg7NH7TSyTQ/",
+    "keyword": "REPO",
+    "links": [
+      "https://github.com/51bodila/awesome-chatgpt-trading",
+      "https://github.com/facebookresearch/universal-brain",
+      "https://github.com/lostfnm/hotd0g"
+    ],
+    "title": "3 Open Source Tools",
+    "posted_at": "2026-12-14T10:09:42+00:00"
+  },
+  {
+    "video": "video-20261214-1008.mp4",
+    "platform": "youtube",
+    "post_id": "oFYx9W5DW9k",
+    "permalink": "https://www.youtube.com/watch?v=oFYx9W5DW9k",
+    "keyword": "REPO",
+    "links": [
+      "https://github.com/51bodila/awesome-chatgpt-trading",
+      "https://github.com/facebookresearch/universal-brain",
+      "https://github.com/lostfnm/hotd0g"
+    ],
+    "title": "3 Open Source Tools",
+    "posted_at": "2026-12-14T10:09:44+00:00"
   }
 ]

@@ -204,7 +204,11 @@
     "weightspacelabs/theta",
     "huami1314/Facet",
     "ShintoKosei/Opusetta",
-    "DominikScholz/walzer"
+    "DominikScholz/walzer",
+    "listicle:51bodila/awesome-chatgpt-trading+facebookresearch/universal-brain+lostfnm/hotd0g",
+    "51bodila/awesome-chatgpt-trading",
+    "facebookresearch/universal-brain",
+    "lostfnm/hotd0g"
   ],
   "videos": [
     {
@@ -807,6 +811,13 @@
       "source": "llm",
       "format": "single",
       "title": "Code That Makes Music"
+    },
+    {
+      "stamp": "20261214-1008",
+      "topic": "listicle:51bodila/awesome-chatgpt-trading+facebookresearch/universal-brain+lostfnm/hotd0g",
+      "source": "llm",
+      "format": "listicle",
+      "title": "3 Open Source Tools"
     }
   ]
 }
