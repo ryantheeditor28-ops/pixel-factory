@@ -208,7 +208,8 @@
     "listicle:51bodila/awesome-chatgpt-trading+facebookresearch/universal-brain+lostfnm/hotd0g",
     "51bodila/awesome-chatgpt-trading",
     "facebookresearch/universal-brain",
-    "lostfnm/hotd0g"
+    "lostfnm/hotd0g",
+    "petergpt/cpp-3d-styles"
   ],
   "videos": [
     {
@@ -818,6 +819,13 @@
       "source": "llm",
       "format": "listicle",
       "title": "3 Open Source Tools"
+    },
+    {
+      "stamp": "20261214-1607",
+      "topic": "petergpt/cpp-3d-styles",
+      "source": "llm",
+      "format": "single",
+      "title": "630 3D Styles"
     }
   ]
 }
