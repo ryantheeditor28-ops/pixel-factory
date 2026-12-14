@@ -1,17 +1,5 @@
 [
   {
-    "video": "video-20261204-0901.mp4",
-    "platform": "youtube",
-    "post_id": "Tf8IzcGtOX4",
-    "permalink": "https://www.youtube.com/watch?v=Tf8IzcGtOX4",
-    "keyword": "WRANGLE",
-    "links": [
-      "https://github.com/MiniMax-AI/MiniMax-M4"
-    ],
-    "title": "MINIMAX M4",
-    "posted_at": "2026-12-04T09:02:36+00:00"
-  },
-  {
     "video": "video-20261204-1923.mp4",
     "platform": "facebook",
     "post_id": "1357833989714413",
@@ -1300,5 +1288,17 @@
     ],
     "title": "Free GitHub Power",
     "posted_at": "2026-12-13T19:27:06+00:00"
+  },
+  {
+    "video": "video-20261214-0403.mp4",
+    "platform": "youtube",
+    "post_id": "w8nUb8j5WiI",
+    "permalink": "https://www.youtube.com/watch?v=w8nUb8j5WiI",
+    "keyword": "DECODE",
+    "links": [
+      "https://github.com/DominikScholz/walzer"
+    ],
+    "title": "Code That Makes Music",
+    "posted_at": "2026-12-14T04:12:37+00:00"
   }
 ]

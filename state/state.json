@@ -203,7 +203,8 @@
     "listicle:weightspacelabs/theta+huami1314/Facet+ShintoKosei/Opusetta",
     "weightspacelabs/theta",
     "huami1314/Facet",
-    "ShintoKosei/Opusetta"
+    "ShintoKosei/Opusetta",
+    "DominikScholz/walzer"
   ],
   "videos": [
     {
@@ -799,6 +800,13 @@
       "source": "llm",
       "format": "listicle",
       "title": "Free GitHub Power"
+    },
+    {
+      "stamp": "20261214-0403",
+      "topic": "DominikScholz/walzer",
+      "source": "llm",
+      "format": "single",
+      "title": "Code That Makes Music"
     }
   ]
 }
