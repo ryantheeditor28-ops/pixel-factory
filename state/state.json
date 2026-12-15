@@ -209,7 +209,11 @@
     "51bodila/awesome-chatgpt-trading",
     "facebookresearch/universal-brain",
     "lostfnm/hotd0g",
-    "petergpt/cpp-3d-styles"
+    "petergpt/cpp-3d-styles",
+    "listicle:larpcity/larpcity-neo+mikutyan4/P-Accept+Jaksenc/icon-design",
+    "larpcity/larpcity-neo",
+    "mikutyan4/P-Accept",
+    "Jaksenc/icon-design"
   ],
   "videos": [
     {
@@ -826,6 +830,13 @@
       "source": "llm",
       "format": "single",
       "title": "630 3D Styles"
+    },
+    {
+      "stamp": "20261215-0405",
+      "topic": "listicle:larpcity/larpcity-neo+mikutyan4/P-Accept+Jaksenc/icon-design",
+      "source": "fallback",
+      "format": "listicle",
+      "title": "3 FREE TOOLS"
     }
   ]
 }
