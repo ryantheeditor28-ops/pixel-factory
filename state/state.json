@@ -214,7 +214,11 @@
     "larpcity/larpcity-neo",
     "mikutyan4/P-Accept",
     "Jaksenc/icon-design",
-    "anshpay/simbox"
+    "anshpay/simbox",
+    "listicle:erick-hj010/vpngate-auto-sub+future-agi/omega+hejingzhouai/geminidock",
+    "erick-hj010/vpngate-auto-sub",
+    "future-agi/omega",
+    "hejingzhouai/geminidock"
   ],
   "videos": [
     {
@@ -845,6 +849,13 @@
       "source": "fallback",
       "format": "single",
       "title": "SIMBOX"
+    },
+    {
+      "stamp": "20261215-1605",
+      "topic": "listicle:erick-hj010/vpngate-auto-sub+future-agi/omega+hejingzhouai/geminidock",
+      "source": "fallback",
+      "format": "listicle",
+      "title": "3 FREE TOOLS"
     }
   ]
 }
