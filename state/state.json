@@ -224,7 +224,11 @@
     "anomalyco/tear",
     "walidboulanouar/freefall",
     "ActivistHide/BorderlessGaming-Enhanced",
-    "cayden970207/nb3-pixel-character-craft"
+    "cayden970207/nb3-pixel-character-craft",
+    "listicle:Exploit-Garbage/Plumb+Intelfy-Co/virality-skills+saadkamal/opensky",
+    "Exploit-Garbage/Plumb",
+    "Intelfy-Co/virality-skills",
+    "saadkamal/opensky"
   ],
   "videos": [
     {
@@ -883,6 +887,13 @@
       "source": "fallback",
       "format": "single",
       "title": "NB3-PIXEL-CHARACTER-CRAFT"
+    },
+    {
+      "stamp": "20261216-2004",
+      "topic": "listicle:Exploit-Garbage/Plumb+Intelfy-Co/virality-skills+saadkamal/opensky",
+      "source": "fallback",
+      "format": "listicle",
+      "title": "3 FREE TOOLS"
     }
   ]
 }
