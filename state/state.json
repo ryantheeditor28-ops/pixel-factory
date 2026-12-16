@@ -218,7 +218,8 @@
     "listicle:erick-hj010/vpngate-auto-sub+future-agi/omega+hejingzhouai/geminidock",
     "erick-hj010/vpngate-auto-sub",
     "future-agi/omega",
-    "hejingzhouai/geminidock"
+    "hejingzhouai/geminidock",
+    "warpdotdev/open-factory-spec"
   ],
   "videos": [
     {
@@ -856,6 +857,13 @@
       "source": "fallback",
       "format": "listicle",
       "title": "3 FREE TOOLS"
+    },
+    {
+      "stamp": "20261216-0404",
+      "topic": "warpdotdev/open-factory-spec",
+      "source": "fallback",
+      "format": "single",
+      "title": "OPEN-FACTORY-SPEC"
     }
   ]
 }
