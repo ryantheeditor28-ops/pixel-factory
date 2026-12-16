@@ -219,7 +219,11 @@
     "erick-hj010/vpngate-auto-sub",
     "future-agi/omega",
     "hejingzhouai/geminidock",
-    "warpdotdev/open-factory-spec"
+    "warpdotdev/open-factory-spec",
+    "listicle:anomalyco/tear+walidboulanouar/freefall+ActivistHide/BorderlessGaming-Enhanced",
+    "anomalyco/tear",
+    "walidboulanouar/freefall",
+    "ActivistHide/BorderlessGaming-Enhanced"
   ],
   "videos": [
     {
@@ -864,6 +868,13 @@
       "source": "fallback",
       "format": "single",
       "title": "OPEN-FACTORY-SPEC"
+    },
+    {
+      "stamp": "20261216-0454",
+      "topic": "listicle:anomalyco/tear+walidboulanouar/freefall+ActivistHide/BorderlessGaming-Enhanced",
+      "source": "fallback",
+      "format": "listicle",
+      "title": "3 FREE TOOLS"
     }
   ]
 }
