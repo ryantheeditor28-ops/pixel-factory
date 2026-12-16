@@ -223,7 +223,8 @@
     "listicle:anomalyco/tear+walidboulanouar/freefall+ActivistHide/BorderlessGaming-Enhanced",
     "anomalyco/tear",
     "walidboulanouar/freefall",
-    "ActivistHide/BorderlessGaming-Enhanced"
+    "ActivistHide/BorderlessGaming-Enhanced",
+    "cayden970207/nb3-pixel-character-craft"
   ],
   "videos": [
     {
@@ -875,6 +876,13 @@
       "source": "fallback",
       "format": "listicle",
       "title": "3 FREE TOOLS"
+    },
+    {
+      "stamp": "20261216-1604",
+      "topic": "cayden970207/nb3-pixel-character-craft",
+      "source": "fallback",
+      "format": "single",
+      "title": "NB3-PIXEL-CHARACTER-CRAFT"
     }
   ]
 }
