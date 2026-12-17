@@ -1,47 +1,5 @@
 [
   {
-    "video": "video-20261208-0404.mp4",
-    "platform": "facebook",
-    "post_id": "1426306695949812",
-    "permalink": "https://www.facebook.com/reel/1426306695949812",
-    "keyword": "REPO",
-    "links": [
-      "https://github.com/RX-003/g1-multiline-research",
-      "https://github.com/wrong-nebula/sculta",
-      "https://github.com/TelegramMessenger/Dictator"
-    ],
-    "title": "Three GitHub Power Tools",
-    "posted_at": "2026-12-08T04:04:57+00:00"
-  },
-  {
-    "video": "video-20261208-0404.mp4",
-    "platform": "instagram",
-    "post_id": "18141089434644287",
-    "permalink": "https://www.instagram.com/reel/DgrGryGhDaJ/",
-    "keyword": "REPO",
-    "links": [
-      "https://github.com/RX-003/g1-multiline-research",
-      "https://github.com/wrong-nebula/sculta",
-      "https://github.com/TelegramMessenger/Dictator"
-    ],
-    "title": "Three GitHub Power Tools",
-    "posted_at": "2026-12-08T04:05:36+00:00"
-  },
-  {
-    "video": "video-20261208-0404.mp4",
-    "platform": "youtube",
-    "post_id": "sTajBR0K6_Q",
-    "permalink": "https://www.youtube.com/watch?v=sTajBR0K6_Q",
-    "keyword": "REPO",
-    "links": [
-      "https://github.com/RX-003/g1-multiline-research",
-      "https://github.com/wrong-nebula/sculta",
-      "https://github.com/TelegramMessenger/Dictator"
-    ],
-    "title": "Three GitHub Power Tools",
-    "posted_at": "2026-12-08T04:05:37+00:00"
-  },
-  {
     "video": "video-20261208-0520.mp4",
     "platform": "facebook",
     "post_id": "1515954130426770",
@@ -1300,5 +1258,41 @@
     ],
     "title": "GPT-CODE-VIDEO-SKILLS",
     "posted_at": "2026-12-17T11:15:28+00:00"
+  },
+  {
+    "video": "video-20261217-2044.mp4",
+    "platform": "facebook",
+    "post_id": "1733910741862552",
+    "permalink": "https://www.facebook.com/reel/1733910741862552",
+    "keyword": "SHIP",
+    "links": [
+      "https://github.com/O2eg/prompt-and-agent-engineering"
+    ],
+    "title": "PROMPT-AND-AGENT-ENGINEERING",
+    "posted_at": "2026-12-17T20:44:24+00:00"
+  },
+  {
+    "video": "video-20261217-2044.mp4",
+    "platform": "instagram",
+    "post_id": "18157151020527059",
+    "permalink": "https://www.instagram.com/reel/DhEETSJMN0y/",
+    "keyword": "SHIP",
+    "links": [
+      "https://github.com/O2eg/prompt-and-agent-engineering"
+    ],
+    "title": "PROMPT-AND-AGENT-ENGINEERING",
+    "posted_at": "2026-12-17T20:45:48+00:00"
+  },
+  {
+    "video": "video-20261217-2044.mp4",
+    "platform": "youtube",
+    "post_id": "JgV7i5hKGH4",
+    "permalink": "https://www.youtube.com/watch?v=JgV7i5hKGH4",
+    "keyword": "SHIP",
+    "links": [
+      "https://github.com/O2eg/prompt-and-agent-engineering"
+    ],
+    "title": "PROMPT-AND-AGENT-ENGINEERING",
+    "posted_at": "2026-12-17T20:45:51+00:00"
   }
 ]

@@ -238,7 +238,8 @@
     "listicle:xzx34/PaperDraw+icodehq/icode-dive+SirilLM/siri-llm",
     "xzx34/PaperDraw",
     "icodehq/icode-dive",
-    "SirilLM/siri-llm"
+    "SirilLM/siri-llm",
+    "O2eg/prompt-and-agent-engineering"
   ],
   "videos": [
     {
@@ -932,6 +933,13 @@
       "source": "fallback",
       "format": "listicle",
       "title": "3 FREE TOOLS"
+    },
+    {
+      "stamp": "20261217-2044",
+      "topic": "O2eg/prompt-and-agent-engineering",
+      "source": "fallback",
+      "format": "single",
+      "title": "PROMPT-AND-AGENT-ENGINEERING"
     }
   ]
 }
