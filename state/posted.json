@@ -1492,5 +1492,23 @@
     "platform": "youtube",
     "url": "https://www.youtube.com/watch?v=vvpA1PanaVA",
     "posted_at": "2026-12-17T02:43:27+00:00"
+  },
+  {
+    "video": "video-20261217-0405.mp4",
+    "platform": "facebook",
+    "url": "https://www.facebook.com/reel/1105885378570027",
+    "posted_at": "2026-12-17T04:05:24+00:00"
+  },
+  {
+    "video": "video-20261217-0405.mp4",
+    "platform": "instagram",
+    "url": "https://www.instagram.com/reel/DhCR41BBRUS/",
+    "posted_at": "2026-12-17T04:06:01+00:00"
+  },
+  {
+    "video": "video-20261217-0405.mp4",
+    "platform": "youtube",
+    "url": "https://www.youtube.com/watch?v=a7dqVIQzwVo",
+    "posted_at": "2026-12-17T04:06:03+00:00"
   }
 ]
