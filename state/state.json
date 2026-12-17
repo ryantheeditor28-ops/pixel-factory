@@ -233,7 +233,8 @@
     "listicle:lovisdotio/cloud-lab+seek0999v2/Polaris+lmdk321321/AI-API-Gateway-Rankings",
     "lovisdotio/cloud-lab",
     "seek0999v2/Polaris",
-    "lmdk321321/AI-API-Gateway-Rankings"
+    "lmdk321321/AI-API-Gateway-Rankings",
+    "zhenbai123/GPT-code-video-skills"
   ],
   "videos": [
     {
@@ -913,6 +914,13 @@
       "source": "fallback",
       "format": "listicle",
       "title": "3 FREE TOOLS"
+    },
+    {
+      "stamp": "20261217-1114",
+      "topic": "zhenbai123/GPT-code-video-skills",
+      "source": "fallback",
+      "format": "single",
+      "title": "GPT-CODE-VIDEO-SKILLS"
     }
   ]
 }
