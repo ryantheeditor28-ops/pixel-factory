@@ -228,7 +228,8 @@
     "listicle:Exploit-Garbage/Plumb+Intelfy-Co/virality-skills+saadkamal/opensky",
     "Exploit-Garbage/Plumb",
     "Intelfy-Co/virality-skills",
-    "saadkamal/opensky"
+    "saadkamal/opensky",
+    "azakhary/humanoit"
   ],
   "videos": [
     {
@@ -894,6 +895,13 @@
       "source": "fallback",
       "format": "listicle",
       "title": "3 FREE TOOLS"
+    },
+    {
+      "stamp": "20261217-0242",
+      "topic": "azakhary/humanoit",
+      "source": "fallback",
+      "format": "single",
+      "title": "HUMANOIT"
     }
   ]
 }
