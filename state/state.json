@@ -234,7 +234,11 @@
     "lovisdotio/cloud-lab",
     "seek0999v2/Polaris",
     "lmdk321321/AI-API-Gateway-Rankings",
-    "zhenbai123/GPT-code-video-skills"
+    "zhenbai123/GPT-code-video-skills",
+    "listicle:xzx34/PaperDraw+icodehq/icode-dive+SirilLM/siri-llm",
+    "xzx34/PaperDraw",
+    "icodehq/icode-dive",
+    "SirilLM/siri-llm"
   ],
   "videos": [
     {
@@ -921,6 +925,13 @@
       "source": "fallback",
       "format": "single",
       "title": "GPT-CODE-VIDEO-SKILLS"
+    },
+    {
+      "stamp": "20261217-1605",
+      "topic": "listicle:xzx34/PaperDraw+icodehq/icode-dive+SirilLM/siri-llm",
+      "source": "fallback",
+      "format": "listicle",
+      "title": "3 FREE TOOLS"
     }
   ]
 }
