@@ -1,47 +1,5 @@
 [
   {
-    "video": "video-20261209-0404.mp4",
-    "platform": "facebook",
-    "post_id": "1138135045732802",
-    "permalink": "https://www.facebook.com/reel/1138135045732802",
-    "keyword": "REPO",
-    "links": [
-      "https://github.com/viante-ai/free-face-recognition",
-      "https://github.com/datawhalechina/how-agentic",
-      "https://github.com/RitOnchain/awesome-claude-trading"
-    ],
-    "title": "3 Free AI Tools",
-    "posted_at": "2026-12-09T04:04:29+00:00"
-  },
-  {
-    "video": "video-20261209-0404.mp4",
-    "platform": "instagram",
-    "post_id": "18122028443109177",
-    "permalink": "https://www.instagram.com/reel/DgtrbIYMZNg/",
-    "keyword": "REPO",
-    "links": [
-      "https://github.com/viante-ai/free-face-recognition",
-      "https://github.com/datawhalechina/how-agentic",
-      "https://github.com/RitOnchain/awesome-claude-trading"
-    ],
-    "title": "3 Free AI Tools",
-    "posted_at": "2026-12-09T04:05:10+00:00"
-  },
-  {
-    "video": "video-20261209-0404.mp4",
-    "platform": "youtube",
-    "post_id": "RGRhulUrGWw",
-    "permalink": "https://www.youtube.com/watch?v=RGRhulUrGWw",
-    "keyword": "REPO",
-    "links": [
-      "https://github.com/viante-ai/free-face-recognition",
-      "https://github.com/datawhalechina/how-agentic",
-      "https://github.com/RitOnchain/awesome-claude-trading"
-    ],
-    "title": "3 Free AI Tools",
-    "posted_at": "2026-12-09T04:05:13+00:00"
-  },
-  {
     "video": "video-20261209-0659.mp4",
     "platform": "facebook",
     "post_id": "1020095864472483",
@@ -1300,5 +1258,41 @@
     ],
     "title": "3 FREE TOOLS",
     "posted_at": "2026-12-18T10:49:46+00:00"
+  },
+  {
+    "video": "video-20261218-1604.mp4",
+    "platform": "facebook",
+    "post_id": "1535443981843513",
+    "permalink": "https://www.facebook.com/reel/1535443981843513",
+    "keyword": "CLONE",
+    "links": [
+      "https://github.com/11charts/11charts-app"
+    ],
+    "title": "11CHARTS-APP",
+    "posted_at": "2026-12-18T16:04:40+00:00"
+  },
+  {
+    "video": "video-20261218-1604.mp4",
+    "platform": "instagram",
+    "post_id": "18125401702943270",
+    "permalink": "https://www.instagram.com/reel/DhGJAWpBiCG/",
+    "keyword": "CLONE",
+    "links": [
+      "https://github.com/11charts/11charts-app"
+    ],
+    "title": "11CHARTS-APP",
+    "posted_at": "2026-12-18T16:05:42+00:00"
+  },
+  {
+    "video": "video-20261218-1604.mp4",
+    "platform": "youtube",
+    "post_id": "XSnLbiqDyYk",
+    "permalink": "https://www.youtube.com/watch?v=XSnLbiqDyYk",
+    "keyword": "CLONE",
+    "links": [
+      "https://github.com/11charts/11charts-app"
+    ],
+    "title": "11CHARTS-APP",
+    "posted_at": "2026-12-18T16:05:44+00:00"
   }
 ]

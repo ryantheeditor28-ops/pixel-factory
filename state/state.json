@@ -248,7 +248,8 @@
     "listicle:huizhi-ai/AI-IAM+IdentityCop/car-negotiation-skill+VGLALALA/vodka-rdna",
     "huizhi-ai/AI-IAM",
     "IdentityCop/car-negotiation-skill",
-    "VGLALALA/vodka-rdna"
+    "VGLALALA/vodka-rdna",
+    "11charts/11charts-app"
   ],
   "videos": [
     {
@@ -970,6 +971,13 @@
       "source": "fallback",
       "format": "listicle",
       "title": "3 FREE TOOLS"
+    },
+    {
+      "stamp": "20261218-1604",
+      "topic": "11charts/11charts-app",
+      "source": "fallback",
+      "format": "single",
+      "title": "11CHARTS-APP"
     }
   ]
 }
