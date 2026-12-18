@@ -244,7 +244,11 @@
     "naklecha/caramel-2",
     "yushu-ing/MacOverseas",
     "flowith-ai/awesome-gpt-6.3-astra",
-    "nexu-io/opentv"
+    "nexu-io/opentv",
+    "listicle:huizhi-ai/AI-IAM+IdentityCop/car-negotiation-skill+VGLALALA/vodka-rdna",
+    "huizhi-ai/AI-IAM",
+    "IdentityCop/car-negotiation-skill",
+    "VGLALALA/vodka-rdna"
   ],
   "videos": [
     {
@@ -959,6 +963,13 @@
       "source": "fallback",
       "format": "single",
       "title": "OPENTV"
+    },
+    {
+      "stamp": "20261218-1047",
+      "topic": "listicle:huizhi-ai/AI-IAM+IdentityCop/car-negotiation-skill+VGLALALA/vodka-rdna",
+      "source": "fallback",
+      "format": "listicle",
+      "title": "3 FREE TOOLS"
     }
   ]
 }
