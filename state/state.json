@@ -249,7 +249,11 @@
     "huizhi-ai/AI-IAM",
     "IdentityCop/car-negotiation-skill",
     "VGLALALA/vodka-rdna",
-    "11charts/11charts-app"
+    "11charts/11charts-app",
+    "listicle:lymvista/DeskDive+TiElixir/blender-anything+DeepCybo-PhysAI/360-JEPA",
+    "lymvista/DeskDive",
+    "TiElixir/blender-anything",
+    "DeepCybo-PhysAI/360-JEPA"
   ],
   "videos": [
     {
@@ -978,6 +982,13 @@
       "source": "fallback",
       "format": "single",
       "title": "11CHARTS-APP"
+    },
+    {
+      "stamp": "20261218-2046",
+      "topic": "listicle:lymvista/DeskDive+TiElixir/blender-anything+DeepCybo-PhysAI/360-JEPA",
+      "source": "fallback",
+      "format": "listicle",
+      "title": "3 FREE TOOLS"
     }
   ]
 }

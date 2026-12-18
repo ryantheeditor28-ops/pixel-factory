@@ -1,41 +1,5 @@
 [
   {
-    "video": "video-20261209-0659.mp4",
-    "platform": "facebook",
-    "post_id": "1020095864472483",
-    "permalink": "https://www.facebook.com/reel/1020095864472483",
-    "keyword": "PIXEL",
-    "links": [
-      "https://github.com/EL4CTEO/rust-blender-mcp"
-    ],
-    "title": "Blender On Turbo",
-    "posted_at": "2026-12-09T06:59:52+00:00"
-  },
-  {
-    "video": "video-20261209-0659.mp4",
-    "platform": "instagram",
-    "post_id": "18111894389126666",
-    "permalink": "https://www.instagram.com/reel/Dgt_fpXh1mf/",
-    "keyword": "PIXEL",
-    "links": [
-      "https://github.com/EL4CTEO/rust-blender-mcp"
-    ],
-    "title": "Blender On Turbo",
-    "posted_at": "2026-12-09T07:00:31+00:00"
-  },
-  {
-    "video": "video-20261209-0659.mp4",
-    "platform": "youtube",
-    "post_id": "MNW06z90nX4",
-    "permalink": "https://www.youtube.com/watch?v=MNW06z90nX4",
-    "keyword": "PIXEL",
-    "links": [
-      "https://github.com/EL4CTEO/rust-blender-mcp"
-    ],
-    "title": "Blender On Turbo",
-    "posted_at": "2026-12-09T07:00:33+00:00"
-  },
-  {
     "video": "video-20261209-1605.mp4",
     "platform": "facebook",
     "post_id": "2090169624971219",
@@ -1294,5 +1258,47 @@
     ],
     "title": "11CHARTS-APP",
     "posted_at": "2026-12-18T16:05:44+00:00"
+  },
+  {
+    "video": "video-20261218-2046.mp4",
+    "platform": "facebook",
+    "post_id": "2745911402477888",
+    "permalink": "https://www.facebook.com/reel/2745911402477888",
+    "keyword": "REPO",
+    "links": [
+      "https://github.com/lymvista/DeskDive",
+      "https://github.com/TiElixir/blender-anything",
+      "https://github.com/DeepCybo-PhysAI/360-JEPA"
+    ],
+    "title": "3 FREE TOOLS",
+    "posted_at": "2026-12-18T20:47:07+00:00"
+  },
+  {
+    "video": "video-20261218-2046.mp4",
+    "platform": "instagram",
+    "post_id": "18117663532871744",
+    "permalink": "https://www.instagram.com/reel/DhGpZUju6u-/",
+    "keyword": "REPO",
+    "links": [
+      "https://github.com/lymvista/DeskDive",
+      "https://github.com/TiElixir/blender-anything",
+      "https://github.com/DeepCybo-PhysAI/360-JEPA"
+    ],
+    "title": "3 FREE TOOLS",
+    "posted_at": "2026-12-18T20:48:23+00:00"
+  },
+  {
+    "video": "video-20261218-2046.mp4",
+    "platform": "youtube",
+    "post_id": "emZED2hxeaU",
+    "permalink": "https://www.youtube.com/watch?v=emZED2hxeaU",
+    "keyword": "REPO",
+    "links": [
+      "https://github.com/lymvista/DeskDive",
+      "https://github.com/TiElixir/blender-anything",
+      "https://github.com/DeepCybo-PhysAI/360-JEPA"
+    ],
+    "title": "3 FREE TOOLS",
+    "posted_at": "2026-12-18T20:48:25+00:00"
   }
 ]
