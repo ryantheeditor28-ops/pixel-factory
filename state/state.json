@@ -239,7 +239,11 @@
     "xzx34/PaperDraw",
     "icodehq/icode-dive",
     "SirilLM/siri-llm",
-    "O2eg/prompt-and-agent-engineering"
+    "O2eg/prompt-and-agent-engineering",
+    "listicle:naklecha/caramel-2+yushu-ing/MacOverseas+flowith-ai/awesome-gpt-6.3-astra",
+    "naklecha/caramel-2",
+    "yushu-ing/MacOverseas",
+    "flowith-ai/awesome-gpt-6.3-astra"
   ],
   "videos": [
     {
@@ -940,6 +944,13 @@
       "source": "fallback",
       "format": "single",
       "title": "PROMPT-AND-AGENT-ENGINEERING"
+    },
+    {
+      "stamp": "20261218-0143",
+      "topic": "listicle:naklecha/caramel-2+yushu-ing/MacOverseas+flowith-ai/awesome-gpt-6.3-astra",
+      "source": "fallback",
+      "format": "listicle",
+      "title": "3 FREE TOOLS"
     }
   ]
 }

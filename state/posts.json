@@ -1,41 +1,5 @@
 [
   {
-    "video": "video-20261208-0520.mp4",
-    "platform": "facebook",
-    "post_id": "1515954130426770",
-    "permalink": "https://www.facebook.com/reel/1515954130426770",
-    "keyword": "PIXEL",
-    "links": [
-      "https://github.com/MiniMax-AI/MFlashKV"
-    ],
-    "title": "KV Cache, Faster",
-    "posted_at": "2026-12-08T05:21:00+00:00"
-  },
-  {
-    "video": "video-20261208-0520.mp4",
-    "platform": "instagram",
-    "post_id": "18105169292545768",
-    "permalink": "https://www.instagram.com/reel/DgrPY39RYw2/",
-    "keyword": "PIXEL",
-    "links": [
-      "https://github.com/MiniMax-AI/MFlashKV"
-    ],
-    "title": "KV Cache, Faster",
-    "posted_at": "2026-12-08T05:21:48+00:00"
-  },
-  {
-    "video": "video-20261208-0520.mp4",
-    "platform": "youtube",
-    "post_id": "MBhfFVR03nM",
-    "permalink": "https://www.youtube.com/watch?v=MBhfFVR03nM",
-    "keyword": "PIXEL",
-    "links": [
-      "https://github.com/MiniMax-AI/MFlashKV"
-    ],
-    "title": "KV Cache, Faster",
-    "posted_at": "2026-12-08T05:21:50+00:00"
-  },
-  {
     "video": "video-20261208-1605.mp4",
     "platform": "facebook",
     "post_id": "1176721835333162",
@@ -1294,5 +1258,47 @@
     ],
     "title": "PROMPT-AND-AGENT-ENGINEERING",
     "posted_at": "2026-12-17T20:45:51+00:00"
+  },
+  {
+    "video": "video-20261218-0143.mp4",
+    "platform": "facebook",
+    "post_id": "4617313218542951",
+    "permalink": "https://www.facebook.com/reel/4617313218542951",
+    "keyword": "REPO",
+    "links": [
+      "https://github.com/naklecha/caramel-2",
+      "https://github.com/yushu-ing/MacOverseas",
+      "https://github.com/flowith-ai/awesome-gpt-6.3-astra"
+    ],
+    "title": "3 FREE TOOLS",
+    "posted_at": "2026-12-18T01:43:20+00:00"
+  },
+  {
+    "video": "video-20261218-0143.mp4",
+    "platform": "instagram",
+    "post_id": "17880603768584060",
+    "permalink": "https://www.instagram.com/reel/DhEmbWAO892/",
+    "keyword": "REPO",
+    "links": [
+      "https://github.com/naklecha/caramel-2",
+      "https://github.com/yushu-ing/MacOverseas",
+      "https://github.com/flowith-ai/awesome-gpt-6.3-astra"
+    ],
+    "title": "3 FREE TOOLS",
+    "posted_at": "2026-12-18T01:44:16+00:00"
+  },
+  {
+    "video": "video-20261218-0143.mp4",
+    "platform": "youtube",
+    "post_id": "XCMcrVt231s",
+    "permalink": "https://www.youtube.com/watch?v=XCMcrVt231s",
+    "keyword": "REPO",
+    "links": [
+      "https://github.com/naklecha/caramel-2",
+      "https://github.com/yushu-ing/MacOverseas",
+      "https://github.com/flowith-ai/awesome-gpt-6.3-astra"
+    ],
+    "title": "3 FREE TOOLS",
+    "posted_at": "2026-12-18T01:44:18+00:00"
   }
 ]
