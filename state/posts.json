@@ -1,47 +1,5 @@
 [
   {
-    "video": "video-20261208-1605.mp4",
-    "platform": "facebook",
-    "post_id": "1176721835333162",
-    "permalink": "https://www.facebook.com/reel/1176721835333162",
-    "keyword": "REPO",
-    "links": [
-      "https://github.com/sai2fast/zword",
-      "https://github.com/shengshu-ai/Vidu-S3",
-      "https://github.com/HKUDS/Game-Anything"
-    ],
-    "title": "Three Free AI Tools",
-    "posted_at": "2026-12-08T16:05:22+00:00"
-  },
-  {
-    "video": "video-20261208-1605.mp4",
-    "platform": "instagram",
-    "post_id": "18132741238926608",
-    "permalink": "https://www.instagram.com/reel/DgsZMWDzVVi/",
-    "keyword": "REPO",
-    "links": [
-      "https://github.com/sai2fast/zword",
-      "https://github.com/shengshu-ai/Vidu-S3",
-      "https://github.com/HKUDS/Game-Anything"
-    ],
-    "title": "Three Free AI Tools",
-    "posted_at": "2026-12-08T16:06:37+00:00"
-  },
-  {
-    "video": "video-20261208-1605.mp4",
-    "platform": "youtube",
-    "post_id": "XT6Rs6_CMgE",
-    "permalink": "https://www.youtube.com/watch?v=XT6Rs6_CMgE",
-    "keyword": "REPO",
-    "links": [
-      "https://github.com/sai2fast/zword",
-      "https://github.com/shengshu-ai/Vidu-S3",
-      "https://github.com/HKUDS/Game-Anything"
-    ],
-    "title": "Three Free AI Tools",
-    "posted_at": "2026-12-08T16:06:43+00:00"
-  },
-  {
     "video": "video-20261208-2203.mp4",
     "platform": "facebook",
     "post_id": "1471349727925229",
@@ -1300,5 +1258,41 @@
     ],
     "title": "3 FREE TOOLS",
     "posted_at": "2026-12-18T01:44:18+00:00"
+  },
+  {
+    "video": "video-20261218-0405.mp4",
+    "platform": "facebook",
+    "post_id": "4588855881374129",
+    "permalink": "https://www.facebook.com/reel/4588855881374129",
+    "keyword": "SHIP",
+    "links": [
+      "https://github.com/nexu-io/opentv"
+    ],
+    "title": "OPENTV",
+    "posted_at": "2026-12-18T04:05:28+00:00"
+  },
+  {
+    "video": "video-20261218-0405.mp4",
+    "platform": "instagram",
+    "post_id": "17922442572498039",
+    "permalink": "https://www.instagram.com/reel/DhE2sQ3BkRj/",
+    "keyword": "SHIP",
+    "links": [
+      "https://github.com/nexu-io/opentv"
+    ],
+    "title": "OPENTV",
+    "posted_at": "2026-12-18T04:06:37+00:00"
+  },
+  {
+    "video": "video-20261218-0405.mp4",
+    "platform": "youtube",
+    "post_id": "4hj9I6c0vNo",
+    "permalink": "https://www.youtube.com/watch?v=4hj9I6c0vNo",
+    "keyword": "SHIP",
+    "links": [
+      "https://github.com/nexu-io/opentv"
+    ],
+    "title": "OPENTV",
+    "posted_at": "2026-12-18T04:06:40+00:00"
   }
 ]

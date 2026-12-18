@@ -243,7 +243,8 @@
     "listicle:naklecha/caramel-2+yushu-ing/MacOverseas+flowith-ai/awesome-gpt-6.3-astra",
     "naklecha/caramel-2",
     "yushu-ing/MacOverseas",
-    "flowith-ai/awesome-gpt-6.3-astra"
+    "flowith-ai/awesome-gpt-6.3-astra",
+    "nexu-io/opentv"
   ],
   "videos": [
     {
@@ -951,6 +952,13 @@
       "source": "fallback",
       "format": "listicle",
       "title": "3 FREE TOOLS"
+    },
+    {
+      "stamp": "20261218-0405",
+      "topic": "nexu-io/opentv",
+      "source": "fallback",
+      "format": "single",
+      "title": "OPENTV"
     }
   ]
 }
