@@ -264,7 +264,11 @@
     "ds-kimi/keytremor",
     "jd-opensource/AnyDive",
     "xuliang2024/lowb",
-    "anthropics/rattle"
+    "anthropics/rattle",
+    "listicle:emberian/swarmholler+fundotinc/joyride+stefaniaeth2/uncensored-ai-photo-video-generator",
+    "emberian/swarmholler",
+    "fundotinc/joyride",
+    "stefaniaeth2/uncensored-ai-photo-video-generator"
   ],
   "videos": [
     {
@@ -1035,6 +1039,13 @@
       "source": "fallback",
       "format": "single",
       "title": "RATTLE"
+    },
+    {
+      "stamp": "20261219-1959",
+      "topic": "listicle:emberian/swarmholler+fundotinc/joyride+stefaniaeth2/uncensored-ai-photo-video-generator",
+      "source": "fallback",
+      "format": "listicle",
+      "title": "3 FREE TOOLS"
     }
   ]
 }
