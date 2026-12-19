@@ -254,7 +254,11 @@
     "lymvista/DeskDive",
     "TiElixir/blender-anything",
     "DeepCybo-PhysAI/360-JEPA",
-    "MURAD135/AgeBloom"
+    "MURAD135/AgeBloom",
+    "listicle:os6/nocamera+web-casa/divemakeup+A7s-AI/a7s-builder",
+    "os6/nocamera",
+    "web-casa/divemakeup",
+    "A7s-AI/a7s-builder"
   ],
   "videos": [
     {
@@ -997,6 +1001,13 @@
       "source": "fallback",
       "format": "single",
       "title": "AGEBLOOM"
+    },
+    {
+      "stamp": "20261219-0405",
+      "topic": "listicle:os6/nocamera+web-casa/divemakeup+A7s-AI/a7s-builder",
+      "source": "fallback",
+      "format": "listicle",
+      "title": "3 FREE TOOLS"
     }
   ]
 }
