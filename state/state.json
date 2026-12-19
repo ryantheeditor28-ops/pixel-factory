@@ -258,7 +258,8 @@
     "listicle:os6/nocamera+web-casa/divemakeup+A7s-AI/a7s-builder",
     "os6/nocamera",
     "web-casa/divemakeup",
-    "A7s-AI/a7s-builder"
+    "A7s-AI/a7s-builder",
+    "51bodila/101-percent-of-astra-6.3"
   ],
   "videos": [
     {
@@ -1008,6 +1009,13 @@
       "source": "fallback",
       "format": "listicle",
       "title": "3 FREE TOOLS"
+    },
+    {
+      "stamp": "20261219-1018",
+      "topic": "51bodila/101-percent-of-astra-6.3",
+      "source": "fallback",
+      "format": "single",
+      "title": "101-PERCENT-OF-ASTRA-6.3"
     }
   ]
 }
