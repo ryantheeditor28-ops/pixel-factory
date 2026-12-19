@@ -263,7 +263,8 @@
     "listicle:ds-kimi/keytremor+jd-opensource/AnyDive+xuliang2024/lowb",
     "ds-kimi/keytremor",
     "jd-opensource/AnyDive",
-    "xuliang2024/lowb"
+    "xuliang2024/lowb",
+    "anthropics/rattle"
   ],
   "videos": [
     {
@@ -1027,6 +1028,13 @@
       "source": "fallback",
       "format": "listicle",
       "title": "3 FREE TOOLS"
+    },
+    {
+      "stamp": "20261219-1604",
+      "topic": "anthropics/rattle",
+      "source": "fallback",
+      "format": "single",
+      "title": "RATTLE"
     }
   ]
 }

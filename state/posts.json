@@ -1,47 +1,5 @@
 [
   {
-    "video": "video-20261210-2002.mp4",
-    "platform": "facebook",
-    "post_id": "2714106795769231",
-    "permalink": "https://www.facebook.com/reel/2714106795769231",
-    "keyword": "REPO",
-    "links": [
-      "https://github.com/xikhar/pixelcore",
-      "https://github.com/51bodila/quant-trading-math",
-      "https://github.com/BilibiliSponsorBlock/plugin"
-    ],
-    "title": "Three Free GitHub Tools",
-    "posted_at": "2026-12-10T20:03:00+00:00"
-  },
-  {
-    "video": "video-20261210-2002.mp4",
-    "platform": "instagram",
-    "post_id": "18120225641324524",
-    "permalink": "https://www.instagram.com/reel/Dgx-A4kSmth/",
-    "keyword": "REPO",
-    "links": [
-      "https://github.com/xikhar/pixelcore",
-      "https://github.com/51bodila/quant-trading-math",
-      "https://github.com/BilibiliSponsorBlock/plugin"
-    ],
-    "title": "Three Free GitHub Tools",
-    "posted_at": "2026-12-10T20:04:33+00:00"
-  },
-  {
-    "video": "video-20261210-2002.mp4",
-    "platform": "youtube",
-    "post_id": "lQUgvF0t-VU",
-    "permalink": "https://www.youtube.com/watch?v=lQUgvF0t-VU",
-    "keyword": "REPO",
-    "links": [
-      "https://github.com/xikhar/pixelcore",
-      "https://github.com/51bodila/quant-trading-math",
-      "https://github.com/BilibiliSponsorBlock/plugin"
-    ],
-    "title": "Three Free GitHub Tools",
-    "posted_at": "2026-12-10T20:04:35+00:00"
-  },
-  {
     "video": "video-20261211-0404.mp4",
     "platform": "facebook",
     "post_id": "1180357664549296",
@@ -1300,5 +1258,41 @@
     ],
     "title": "3 FREE TOOLS",
     "posted_at": "2026-12-19T15:39:11+00:00"
+  },
+  {
+    "video": "video-20261219-1604.mp4",
+    "platform": "facebook",
+    "post_id": "29365688599720992",
+    "permalink": "https://www.facebook.com/reel/29365688599720992",
+    "keyword": "REBUILD",
+    "links": [
+      "https://github.com/anthropics/rattle"
+    ],
+    "title": "RATTLE",
+    "posted_at": "2026-12-19T16:04:36+00:00"
+  },
+  {
+    "video": "video-20261219-1604.mp4",
+    "platform": "instagram",
+    "post_id": "18007441245002645",
+    "permalink": "https://www.instagram.com/reel/DhItyiSBjiT/",
+    "keyword": "REBUILD",
+    "links": [
+      "https://github.com/anthropics/rattle"
+    ],
+    "title": "RATTLE",
+    "posted_at": "2026-12-19T16:05:19+00:00"
+  },
+  {
+    "video": "video-20261219-1604.mp4",
+    "platform": "youtube",
+    "post_id": "JzdT_ofdwf8",
+    "permalink": "https://www.youtube.com/watch?v=JzdT_ofdwf8",
+    "keyword": "REBUILD",
+    "links": [
+      "https://github.com/anthropics/rattle"
+    ],
+    "title": "RATTLE",
+    "posted_at": "2026-12-19T16:05:21+00:00"
   }
 ]
