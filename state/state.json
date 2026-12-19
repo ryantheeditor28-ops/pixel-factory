@@ -253,7 +253,8 @@
     "listicle:lymvista/DeskDive+TiElixir/blender-anything+DeepCybo-PhysAI/360-JEPA",
     "lymvista/DeskDive",
     "TiElixir/blender-anything",
-    "DeepCybo-PhysAI/360-JEPA"
+    "DeepCybo-PhysAI/360-JEPA",
+    "MURAD135/AgeBloom"
   ],
   "videos": [
     {
@@ -989,6 +990,13 @@
       "source": "fallback",
       "format": "listicle",
       "title": "3 FREE TOOLS"
+    },
+    {
+      "stamp": "20261219-0133",
+      "topic": "MURAD135/AgeBloom",
+      "source": "fallback",
+      "format": "single",
+      "title": "AGEBLOOM"
     }
   ]
 }
