@@ -279,7 +279,11 @@
     "TestingSpecialist999/Global-AI-API-Gateway-Rankings",
     "facebookincubator/origami-oss",
     "khanhduytran0/3uFPSync",
-    "the-shop/mitnc"
+    "the-shop/mitnc",
+    "listicle:crispens/fanqiecli+soci-art/3uFPSync-iOS+bharinosha/portfolio-analysis",
+    "crispens/fanqiecli",
+    "soci-art/3uFPSync-iOS",
+    "bharinosha/portfolio-analysis"
   ],
   "videos": [
     {
@@ -1092,6 +1096,13 @@
       "source": "fallback",
       "format": "single",
       "title": "MITNC"
+    },
+    {
+      "stamp": "20261220-2018",
+      "topic": "listicle:crispens/fanqiecli+soci-art/3uFPSync-iOS+bharinosha/portfolio-analysis",
+      "source": "fallback",
+      "format": "listicle",
+      "title": "3 FREE TOOLS"
     }
   ]
 }
