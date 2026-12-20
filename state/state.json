@@ -268,7 +268,8 @@
     "listicle:emberian/swarmholler+fundotinc/joyride+stefaniaeth2/uncensored-ai-photo-video-generator",
     "emberian/swarmholler",
     "fundotinc/joyride",
-    "stefaniaeth2/uncensored-ai-photo-video-generator"
+    "stefaniaeth2/uncensored-ai-photo-video-generator",
+    "IA-pour-adultes/ai-best-video-tool"
   ],
   "videos": [
     {
@@ -1046,6 +1047,13 @@
       "source": "fallback",
       "format": "listicle",
       "title": "3 FREE TOOLS"
+    },
+    {
+      "stamp": "20261220-0119",
+      "topic": "IA-pour-adultes/ai-best-video-tool",
+      "source": "fallback",
+      "format": "single",
+      "title": "AI-BEST-VIDEO-TOOL"
     }
   ]
 }
