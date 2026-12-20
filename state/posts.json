@@ -1,41 +1,5 @@
 [
   {
-    "video": "video-20261212-0823.mp4",
-    "platform": "facebook",
-    "post_id": "1502513898654928",
-    "permalink": "https://www.facebook.com/reel/1502513898654928",
-    "keyword": "CLONE",
-    "links": [
-      "https://github.com/RitOnchain/awesome-free-ai-apis"
-    ],
-    "title": "Free AI API Factory",
-    "posted_at": "2026-12-12T08:24:12+00:00"
-  },
-  {
-    "video": "video-20261212-0823.mp4",
-    "platform": "instagram",
-    "post_id": "17918019528608051",
-    "permalink": "https://www.instagram.com/reel/Dg13iSkpPXa/",
-    "keyword": "CLONE",
-    "links": [
-      "https://github.com/RitOnchain/awesome-free-ai-apis"
-    ],
-    "title": "Free AI API Factory",
-    "posted_at": "2026-12-12T08:24:55+00:00"
-  },
-  {
-    "video": "video-20261212-0823.mp4",
-    "platform": "youtube",
-    "post_id": "9Mh9DGDWFQE",
-    "permalink": "https://www.youtube.com/watch?v=9Mh9DGDWFQE",
-    "keyword": "CLONE",
-    "links": [
-      "https://github.com/RitOnchain/awesome-free-ai-apis"
-    ],
-    "title": "Free AI API Factory",
-    "posted_at": "2026-12-12T08:24:57+00:00"
-  },
-  {
     "video": "video-20261212-1605.mp4",
     "platform": "facebook",
     "post_id": "1644017117472089",
@@ -1294,5 +1258,47 @@
     ],
     "title": "OPEN_SOLVED_JEPA",
     "posted_at": "2026-12-20T10:22:22+00:00"
+  },
+  {
+    "video": "video-20261220-1550.mp4",
+    "platform": "facebook",
+    "post_id": "1877881613557963",
+    "permalink": "https://www.facebook.com/reel/1877881613557963",
+    "keyword": "REPO",
+    "links": [
+      "https://github.com/TestingSpecialist999/Global-AI-API-Gateway-Rankings",
+      "https://github.com/facebookincubator/origami-oss",
+      "https://github.com/khanhduytran0/3uFPSync"
+    ],
+    "title": "3 FREE TOOLS",
+    "posted_at": "2026-12-20T15:50:49+00:00"
+  },
+  {
+    "video": "video-20261220-1550.mp4",
+    "platform": "instagram",
+    "post_id": "18580642636075435",
+    "permalink": "https://www.instagram.com/reel/DhLRAYYukYM/",
+    "keyword": "REPO",
+    "links": [
+      "https://github.com/TestingSpecialist999/Global-AI-API-Gateway-Rankings",
+      "https://github.com/facebookincubator/origami-oss",
+      "https://github.com/khanhduytran0/3uFPSync"
+    ],
+    "title": "3 FREE TOOLS",
+    "posted_at": "2026-12-20T15:52:05+00:00"
+  },
+  {
+    "video": "video-20261220-1550.mp4",
+    "platform": "youtube",
+    "post_id": "imZg1Anhuhc",
+    "permalink": "https://www.youtube.com/watch?v=imZg1Anhuhc",
+    "keyword": "REPO",
+    "links": [
+      "https://github.com/TestingSpecialist999/Global-AI-API-Gateway-Rankings",
+      "https://github.com/facebookincubator/origami-oss",
+      "https://github.com/khanhduytran0/3uFPSync"
+    ],
+    "title": "3 FREE TOOLS",
+    "posted_at": "2026-12-20T15:52:07+00:00"
   }
 ]
