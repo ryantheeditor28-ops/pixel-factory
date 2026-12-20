@@ -273,7 +273,8 @@
     "listicle:Bndrwe/bob+rustyardorg/rustyard+voyager-so/physika",
     "Bndrwe/bob",
     "rustyardorg/rustyard",
-    "voyager-so/physika"
+    "voyager-so/physika",
+    "vanwayplus/open_solved_jepa"
   ],
   "videos": [
     {
@@ -1065,6 +1066,13 @@
       "source": "fallback",
       "format": "listicle",
       "title": "3 FREE TOOLS"
+    },
+    {
+      "stamp": "20261220-1021",
+      "topic": "vanwayplus/open_solved_jepa",
+      "source": "fallback",
+      "format": "single",
+      "title": "OPEN_SOLVED_JEPA"
     }
   ]
 }

@@ -1,47 +1,5 @@
 [
   {
-    "video": "video-20261212-0406.mp4",
-    "platform": "facebook",
-    "post_id": "1715418366598490",
-    "permalink": "https://www.facebook.com/reel/1715418366598490",
-    "keyword": "REPO",
-    "links": [
-      "https://github.com/PIE-xu/WCDuoGlass",
-      "https://github.com/Covex-Code/covex-neuron",
-      "https://github.com/maobao-ai/banana3-25d-parallax"
-    ],
-    "title": "Three Free GitHub Tools",
-    "posted_at": "2026-12-12T04:06:39+00:00"
-  },
-  {
-    "video": "video-20261212-0406.mp4",
-    "platform": "instagram",
-    "post_id": "18086695373355544",
-    "permalink": "https://www.instagram.com/reel/Dg1aGs8t4Kg/",
-    "keyword": "REPO",
-    "links": [
-      "https://github.com/PIE-xu/WCDuoGlass",
-      "https://github.com/Covex-Code/covex-neuron",
-      "https://github.com/maobao-ai/banana3-25d-parallax"
-    ],
-    "title": "Three Free GitHub Tools",
-    "posted_at": "2026-12-12T04:07:59+00:00"
-  },
-  {
-    "video": "video-20261212-0406.mp4",
-    "platform": "youtube",
-    "post_id": "4Rm5lZHxXks",
-    "permalink": "https://www.youtube.com/watch?v=4Rm5lZHxXks",
-    "keyword": "REPO",
-    "links": [
-      "https://github.com/PIE-xu/WCDuoGlass",
-      "https://github.com/Covex-Code/covex-neuron",
-      "https://github.com/maobao-ai/banana3-25d-parallax"
-    ],
-    "title": "Three Free GitHub Tools",
-    "posted_at": "2026-12-12T04:08:01+00:00"
-  },
-  {
     "video": "video-20261212-0823.mp4",
     "platform": "facebook",
     "post_id": "1502513898654928",
@@ -1300,5 +1258,41 @@
     ],
     "title": "3 FREE TOOLS",
     "posted_at": "2026-12-20T04:05:22+00:00"
+  },
+  {
+    "video": "video-20261220-1021.mp4",
+    "platform": "facebook",
+    "post_id": "29543075925353087",
+    "permalink": "https://www.facebook.com/reel/29543075925353087",
+    "keyword": "PIXEL",
+    "links": [
+      "https://github.com/vanwayplus/open_solved_jepa"
+    ],
+    "title": "OPEN_SOLVED_JEPA",
+    "posted_at": "2026-12-20T10:21:39+00:00"
+  },
+  {
+    "video": "video-20261220-1021.mp4",
+    "platform": "instagram",
+    "post_id": "18164946034504909",
+    "permalink": "https://www.instagram.com/reel/DhKrVJ4B_xs/",
+    "keyword": "PIXEL",
+    "links": [
+      "https://github.com/vanwayplus/open_solved_jepa"
+    ],
+    "title": "OPEN_SOLVED_JEPA",
+    "posted_at": "2026-12-20T10:22:20+00:00"
+  },
+  {
+    "video": "video-20261220-1021.mp4",
+    "platform": "youtube",
+    "post_id": "UEZLhTtcSqU",
+    "permalink": "https://www.youtube.com/watch?v=UEZLhTtcSqU",
+    "keyword": "PIXEL",
+    "links": [
+      "https://github.com/vanwayplus/open_solved_jepa"
+    ],
+    "title": "OPEN_SOLVED_JEPA",
+    "posted_at": "2026-12-20T10:22:22+00:00"
   }
 ]
