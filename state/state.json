@@ -269,7 +269,11 @@
     "emberian/swarmholler",
     "fundotinc/joyride",
     "stefaniaeth2/uncensored-ai-photo-video-generator",
-    "IA-pour-adultes/ai-best-video-tool"
+    "IA-pour-adultes/ai-best-video-tool",
+    "listicle:Bndrwe/bob+rustyardorg/rustyard+voyager-so/physika",
+    "Bndrwe/bob",
+    "rustyardorg/rustyard",
+    "voyager-so/physika"
   ],
   "videos": [
     {
@@ -1054,6 +1058,13 @@
       "source": "fallback",
       "format": "single",
       "title": "AI-BEST-VIDEO-TOOL"
+    },
+    {
+      "stamp": "20261220-0404",
+      "topic": "listicle:Bndrwe/bob+rustyardorg/rustyard+voyager-so/physika",
+      "source": "fallback",
+      "format": "listicle",
+      "title": "3 FREE TOOLS"
     }
   ]
 }
