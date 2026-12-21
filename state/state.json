@@ -289,7 +289,11 @@
     "DanielOu1208/stardive",
     "Sudhendra/pretrain-index",
     "LEXUGE/robotic",
-    "jasersandi/AI-Girlfriend-Photo-Video-Generator"
+    "jasersandi/AI-Girlfriend-Photo-Video-Generator",
+    "listicle:GuangYiDing/OPPO-Pad-Mini-macOS-Release+kesnsandi/Uncensored-AI-Image-Video-Generator+RitOnchain/opentick",
+    "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+    "kesnsandi/Uncensored-AI-Image-Video-Generator",
+    "RitOnchain/opentick"
   ],
   "videos": [
     {
@@ -1130,6 +1134,13 @@
       "source": "fallback",
       "format": "single",
       "title": "AI-GIRLFRIEND-PHOTO-VIDEO-GE"
+    },
+    {
+      "stamp": "20261221-1606",
+      "topic": "listicle:GuangYiDing/OPPO-Pad-Mini-macOS-Release+kesnsandi/Uncensored-AI-Image-Video-Generator+RitOnchain/opentick",
+      "source": "fallback",
+      "format": "listicle",
+      "title": "3 FREE TOOLS"
     }
   ]
 }
