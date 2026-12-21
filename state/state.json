@@ -284,7 +284,11 @@
     "crispens/fanqiecli",
     "soci-art/3uFPSync-iOS",
     "bharinosha/portfolio-analysis",
-    "ChipBeeRegister/Lossless-Scaling-2026"
+    "ChipBeeRegister/Lossless-Scaling-2026",
+    "listicle:DanielOu1208/stardive+Sudhendra/pretrain-index+LEXUGE/robotic",
+    "DanielOu1208/stardive",
+    "Sudhendra/pretrain-index",
+    "LEXUGE/robotic"
   ],
   "videos": [
     {
@@ -1111,6 +1115,13 @@
       "source": "fallback",
       "format": "single",
       "title": "LOSSLESS-SCALING-2026"
+    },
+    {
+      "stamp": "20261221-0404",
+      "topic": "listicle:DanielOu1208/stardive+Sudhendra/pretrain-index+LEXUGE/robotic",
+      "source": "fallback",
+      "format": "listicle",
+      "title": "3 FREE TOOLS"
     }
   ]
 }
