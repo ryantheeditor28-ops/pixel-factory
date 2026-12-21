@@ -1,43 +1,5 @@
 [
   {
-    "video": "video-20261214-1008.mp4",
-    "platform": "youtube",
-    "post_id": "oFYx9W5DW9k",
-    "permalink": "https://www.youtube.com/watch?v=oFYx9W5DW9k",
-    "keyword": "REPO",
-    "links": [
-      "https://github.com/51bodila/awesome-chatgpt-trading",
-      "https://github.com/facebookresearch/universal-brain",
-      "https://github.com/lostfnm/hotd0g"
-    ],
-    "title": "3 Open Source Tools",
-    "posted_at": "2026-12-14T10:09:44+00:00"
-  },
-  {
-    "video": "video-20261214-1607.mp4",
-    "platform": "facebook",
-    "post_id": "1886871542658561",
-    "permalink": "https://www.facebook.com/reel/1886871542658561",
-    "keyword": "SHIP",
-    "links": [
-      "https://github.com/petergpt/cpp-3d-styles"
-    ],
-    "title": "630 3D Styles",
-    "posted_at": "2026-12-14T16:07:45+00:00"
-  },
-  {
-    "video": "video-20261214-1607.mp4",
-    "platform": "instagram",
-    "post_id": "18474531364189527",
-    "permalink": "https://www.instagram.com/reel/Dg72RuWgsbk/",
-    "keyword": "SHIP",
-    "links": [
-      "https://github.com/petergpt/cpp-3d-styles"
-    ],
-    "title": "630 3D Styles",
-    "posted_at": "2026-12-14T16:09:19+00:00"
-  },
-  {
     "video": "video-20261214-1607.mp4",
     "platform": "youtube",
     "post_id": "plu-6ODc7bQ",
@@ -1296,5 +1258,41 @@
     ],
     "title": "3 FREE TOOLS",
     "posted_at": "2026-12-21T16:07:43+00:00"
+  },
+  {
+    "video": "video-20261221-2315.mp4",
+    "platform": "facebook",
+    "post_id": "2650311172083493",
+    "permalink": "https://www.facebook.com/reel/2650311172083493",
+    "keyword": "CLONE",
+    "links": [
+      "https://github.com/erlansandi76/AI-Futa-Manhwa-Generator"
+    ],
+    "title": "AI-FUTA-MANHWA-GENERATOR",
+    "posted_at": "2026-12-21T23:15:21+00:00"
+  },
+  {
+    "video": "video-20261221-2315.mp4",
+    "platform": "instagram",
+    "post_id": "18137429059749196",
+    "permalink": "https://www.instagram.com/reel/DhOowW-hiIk/",
+    "keyword": "CLONE",
+    "links": [
+      "https://github.com/erlansandi76/AI-Futa-Manhwa-Generator"
+    ],
+    "title": "AI-FUTA-MANHWA-GENERATOR",
+    "posted_at": "2026-12-21T23:16:43+00:00"
+  },
+  {
+    "video": "video-20261221-2315.mp4",
+    "platform": "youtube",
+    "post_id": "oIYlOaD4D7g",
+    "permalink": "https://www.youtube.com/watch?v=oIYlOaD4D7g",
+    "keyword": "CLONE",
+    "links": [
+      "https://github.com/erlansandi76/AI-Futa-Manhwa-Generator"
+    ],
+    "title": "AI-FUTA-MANHWA-GENERATOR",
+    "posted_at": "2026-12-21T23:16:45+00:00"
   }
 ]
