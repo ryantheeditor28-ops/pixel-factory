@@ -288,7 +288,8 @@
     "listicle:DanielOu1208/stardive+Sudhendra/pretrain-index+LEXUGE/robotic",
     "DanielOu1208/stardive",
     "Sudhendra/pretrain-index",
-    "LEXUGE/robotic"
+    "LEXUGE/robotic",
+    "jasersandi/AI-Girlfriend-Photo-Video-Generator"
   ],
   "videos": [
     {
@@ -1122,6 +1123,13 @@
       "source": "fallback",
       "format": "listicle",
       "title": "3 FREE TOOLS"
+    },
+    {
+      "stamp": "20261221-1212",
+      "topic": "jasersandi/AI-Girlfriend-Photo-Video-Generator",
+      "source": "fallback",
+      "format": "single",
+      "title": "AI-GIRLFRIEND-PHOTO-VIDEO-GE"
     }
   ]
 }
