@@ -283,7 +283,8 @@
     "listicle:crispens/fanqiecli+soci-art/3uFPSync-iOS+bharinosha/portfolio-analysis",
     "crispens/fanqiecli",
     "soci-art/3uFPSync-iOS",
-    "bharinosha/portfolio-analysis"
+    "bharinosha/portfolio-analysis",
+    "ChipBeeRegister/Lossless-Scaling-2026"
   ],
   "videos": [
     {
@@ -1103,6 +1104,13 @@
       "source": "fallback",
       "format": "listicle",
       "title": "3 FREE TOOLS"
+    },
+    {
+      "stamp": "20261221-0131",
+      "topic": "ChipBeeRegister/Lossless-Scaling-2026",
+      "source": "fallback",
+      "format": "single",
+      "title": "LOSSLESS-SCALING-2026"
     }
   ]
 }
