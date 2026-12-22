@@ -294,7 +294,11 @@
     "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
     "kesnsandi/Uncensored-AI-Image-Video-Generator",
     "RitOnchain/opentick",
-    "erlansandi76/AI-Futa-Manhwa-Generator"
+    "erlansandi76/AI-Futa-Manhwa-Generator",
+    "listicle:arkanapatrick/AI-Waifu-Generator+facebookresearch/DeFormer+jonathanmuller/NoModem",
+    "arkanapatrick/AI-Waifu-Generator",
+    "facebookresearch/DeFormer",
+    "jonathanmuller/NoModem"
   ],
   "videos": [
     {
@@ -1149,6 +1153,13 @@
       "source": "fallback",
       "format": "single",
       "title": "AI-FUTA-MANHWA-GENERATOR"
+    },
+    {
+      "stamp": "20261222-0405",
+      "topic": "listicle:arkanapatrick/AI-Waifu-Generator+facebookresearch/DeFormer+jonathanmuller/NoModem",
+      "source": "fallback",
+      "format": "listicle",
+      "title": "3 FREE TOOLS"
     }
   ]
 }
