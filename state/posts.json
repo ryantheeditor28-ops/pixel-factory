@@ -1,43 +1,5 @@
 [
   {
-    "video": "video-20261215-1605.mp4",
-    "platform": "youtube",
-    "post_id": "V7uO2zk3aio",
-    "permalink": "https://www.youtube.com/watch?v=V7uO2zk3aio",
-    "keyword": "REPO",
-    "links": [
-      "https://github.com/erick-hj010/vpngate-auto-sub",
-      "https://github.com/future-agi/omega",
-      "https://github.com/hejingzhouai/geminidock"
-    ],
-    "title": "3 FREE TOOLS",
-    "posted_at": "2026-12-15T16:06:15+00:00"
-  },
-  {
-    "video": "video-20261216-0404.mp4",
-    "platform": "facebook",
-    "post_id": "1156872410323406",
-    "permalink": "https://www.facebook.com/reel/1156872410323406",
-    "keyword": "DECODE",
-    "links": [
-      "https://github.com/warpdotdev/open-factory-spec"
-    ],
-    "title": "OPEN-FACTORY-SPEC",
-    "posted_at": "2026-12-16T04:04:32+00:00"
-  },
-  {
-    "video": "video-20261216-0404.mp4",
-    "platform": "instagram",
-    "post_id": "18664449466032914",
-    "permalink": "https://www.instagram.com/reel/Dg_s_1DhJYk/",
-    "keyword": "DECODE",
-    "links": [
-      "https://github.com/warpdotdev/open-factory-spec"
-    ],
-    "title": "OPEN-FACTORY-SPEC",
-    "posted_at": "2026-12-16T04:05:11+00:00"
-  },
-  {
     "video": "video-20261216-0404.mp4",
     "platform": "youtube",
     "post_id": "pnKQcZgwu9w",
@@ -1296,5 +1258,41 @@
     ],
     "title": "3 FREE TOOLS",
     "posted_at": "2026-12-22T16:06:43+00:00"
+  },
+  {
+    "video": "video-20261222-2139.mp4",
+    "platform": "facebook",
+    "post_id": "1705516940928982",
+    "permalink": "https://www.facebook.com/reel/1705516940928982",
+    "keyword": "WRANGLE",
+    "links": [
+      "https://github.com/daily-drops"
+    ],
+    "title": "3 FREE AI TOOLS",
+    "posted_at": "2026-12-22T21:40:02+00:00"
+  },
+  {
+    "video": "video-20261222-2139.mp4",
+    "platform": "instagram",
+    "post_id": "18110420561356009",
+    "permalink": "https://www.instagram.com/reel/DhRCjwygCk9/",
+    "keyword": "WRANGLE",
+    "links": [
+      "https://github.com/daily-drops"
+    ],
+    "title": "3 FREE AI TOOLS",
+    "posted_at": "2026-12-22T21:40:39+00:00"
+  },
+  {
+    "video": "video-20261222-2139.mp4",
+    "platform": "youtube",
+    "post_id": "urtGfiGMuEo",
+    "permalink": "https://www.youtube.com/watch?v=urtGfiGMuEo",
+    "keyword": "WRANGLE",
+    "links": [
+      "https://github.com/daily-drops"
+    ],
+    "title": "3 FREE AI TOOLS",
+    "posted_at": "2026-12-22T21:40:40+00:00"
   }
 ]
