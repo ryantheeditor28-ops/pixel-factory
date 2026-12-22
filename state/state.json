@@ -299,7 +299,11 @@
     "arkanapatrick/AI-Waifu-Generator",
     "facebookresearch/DeFormer",
     "jonathanmuller/NoModem",
-    "21ar/open-ui"
+    "21ar/open-ui",
+    "listicle:whstudio123/ChipCell+julianpatrick73/Anime-AI-Image-Video-Generator+qybaihe/skyphone",
+    "whstudio123/ChipCell",
+    "julianpatrick73/Anime-AI-Image-Video-Generator",
+    "qybaihe/skyphone"
   ],
   "videos": [
     {
@@ -1168,6 +1172,13 @@
       "source": "fallback",
       "format": "single",
       "title": "OPEN-UI"
+    },
+    {
+      "stamp": "20261222-1605",
+      "topic": "listicle:whstudio123/ChipCell+julianpatrick73/Anime-AI-Image-Video-Generator+qybaihe/skyphone",
+      "source": "fallback",
+      "format": "listicle",
+      "title": "3 FREE TOOLS"
     }
   ]
 }
