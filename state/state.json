@@ -298,7 +298,8 @@
     "listicle:arkanapatrick/AI-Waifu-Generator+facebookresearch/DeFormer+jonathanmuller/NoModem",
     "arkanapatrick/AI-Waifu-Generator",
     "facebookresearch/DeFormer",
-    "jonathanmuller/NoModem"
+    "jonathanmuller/NoModem",
+    "21ar/open-ui"
   ],
   "videos": [
     {
@@ -1160,6 +1161,13 @@
       "source": "fallback",
       "format": "listicle",
       "title": "3 FREE TOOLS"
+    },
+    {
+      "stamp": "20261222-1158",
+      "topic": "21ar/open-ui",
+      "source": "fallback",
+      "format": "single",
+      "title": "OPEN-UI"
     }
   ]
 }
