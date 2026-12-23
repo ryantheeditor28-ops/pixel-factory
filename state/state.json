@@ -307,7 +307,11 @@
     "listicle:alesha-pro/weird-silicon+nyomisellers/WinRAR-Archive-Fix-Helper-v2.0.1+JoasASantos/artex-arsenal-kit",
     "alesha-pro/weird-silicon",
     "nyomisellers/WinRAR-Archive-Fix-Helper-v2.0.1",
-    "JoasASantos/artex-arsenal-kit"
+    "JoasASantos/artex-arsenal-kit",
+    "listicle:Taichu-AI/ZDTaichu5.1-4B+MiG-NJU/MiniSkydive+openai/jillclimb",
+    "Taichu-AI/ZDTaichu5.1-4B",
+    "MiG-NJU/MiniSkydive",
+    "openai/jillclimb"
   ],
   "videos": [
     {
@@ -1204,6 +1208,13 @@
       "source": "fallback",
       "format": "single",
       "title": "3 FREE AI TOOLS"
+    },
+    {
+      "stamp": "20261223-1146",
+      "topic": "listicle:Taichu-AI/ZDTaichu5.1-4B+MiG-NJU/MiniSkydive+openai/jillclimb",
+      "source": "llm",
+      "format": "listicle",
+      "title": "3 Free AI Tools"
     }
   ]
 }

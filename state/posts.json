@@ -1,43 +1,5 @@
 [
   {
-    "video": "video-20261218-1047.mp4",
-    "platform": "youtube",
-    "post_id": "wVL5yvwSpu4",
-    "permalink": "https://www.youtube.com/watch?v=wVL5yvwSpu4",
-    "keyword": "REPO",
-    "links": [
-      "https://github.com/huizhi-ai/AI-IAM",
-      "https://github.com/IdentityCop/car-negotiation-skill",
-      "https://github.com/VGLALALA/vodka-rdna"
-    ],
-    "title": "3 FREE TOOLS",
-    "posted_at": "2026-12-18T10:49:46+00:00"
-  },
-  {
-    "video": "video-20261218-1604.mp4",
-    "platform": "facebook",
-    "post_id": "1535443981843513",
-    "permalink": "https://www.facebook.com/reel/1535443981843513",
-    "keyword": "CLONE",
-    "links": [
-      "https://github.com/11charts/11charts-app"
-    ],
-    "title": "11CHARTS-APP",
-    "posted_at": "2026-12-18T16:04:40+00:00"
-  },
-  {
-    "video": "video-20261218-1604.mp4",
-    "platform": "instagram",
-    "post_id": "18125401702943270",
-    "permalink": "https://www.instagram.com/reel/DhGJAWpBiCG/",
-    "keyword": "CLONE",
-    "links": [
-      "https://github.com/11charts/11charts-app"
-    ],
-    "title": "11CHARTS-APP",
-    "posted_at": "2026-12-18T16:05:42+00:00"
-  },
-  {
     "video": "video-20261218-1604.mp4",
     "platform": "youtube",
     "post_id": "XSnLbiqDyYk",
@@ -1290,5 +1252,47 @@
     ],
     "title": "PROMPT-AND-AGENT-ENGINEERING",
     "posted_at": "2026-12-17T20:45:51+00:00"
+  },
+  {
+    "video": "video-20261223-1146.mp4",
+    "platform": "facebook",
+    "post_id": "1538512084292886",
+    "permalink": "https://www.facebook.com/reel/1538512084292886",
+    "keyword": "REPO",
+    "links": [
+      "https://github.com/Taichu-AI/ZDTaichu5.1-4B",
+      "https://github.com/MiG-NJU/MiniSkydive",
+      "https://github.com/openai/jillclimb"
+    ],
+    "title": "3 Free AI Tools",
+    "posted_at": "2026-12-23T11:46:58+00:00"
+  },
+  {
+    "video": "video-20261223-1146.mp4",
+    "platform": "instagram",
+    "post_id": "18168578116496375",
+    "permalink": "https://www.instagram.com/reel/DhSje6lPjSG/",
+    "keyword": "REPO",
+    "links": [
+      "https://github.com/Taichu-AI/ZDTaichu5.1-4B",
+      "https://github.com/MiG-NJU/MiniSkydive",
+      "https://github.com/openai/jillclimb"
+    ],
+    "title": "3 Free AI Tools",
+    "posted_at": "2026-12-23T11:47:39+00:00"
+  },
+  {
+    "video": "video-20261223-1146.mp4",
+    "platform": "youtube",
+    "post_id": "Rg8HhEwMuwo",
+    "permalink": "https://www.youtube.com/watch?v=Rg8HhEwMuwo",
+    "keyword": "REPO",
+    "links": [
+      "https://github.com/Taichu-AI/ZDTaichu5.1-4B",
+      "https://github.com/MiG-NJU/MiniSkydive",
+      "https://github.com/openai/jillclimb"
+    ],
+    "title": "3 Free AI Tools",
+    "posted_at": "2026-12-23T11:47:41+00:00"
   }
 ]
