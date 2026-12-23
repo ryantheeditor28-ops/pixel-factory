@@ -311,7 +311,8 @@
     "listicle:Taichu-AI/ZDTaichu5.1-4B+MiG-NJU/MiniSkydive+openai/jillclimb",
     "Taichu-AI/ZDTaichu5.1-4B",
     "MiG-NJU/MiniSkydive",
-    "openai/jillclimb"
+    "openai/jillclimb",
+    "PycKamil/skyfall"
   ],
   "videos": [
     {
@@ -1215,6 +1216,13 @@
       "source": "llm",
       "format": "listicle",
       "title": "3 Free AI Tools"
+    },
+    {
+      "stamp": "20261223-2131",
+      "topic": "PycKamil/skyfall",
+      "source": "llm",
+      "format": "single",
+      "title": "REPO BLOWUP"
     }
   ]
 }
