@@ -38,10 +38,10 @@
   },
   "18118482494271528": {
     "status": "failed",
-    "error": "HTTP 403: {\"error\":{\"message\":\"(#200) Please check if access token has enough IG permissions granular scopes for IG private reply. Or verify if the comment id is valid\",\"type\":\"OAuthException\",\"code\":200,\"error_subcode\":2534066,\"fbtrace_id\":\"AjVoFWUROKscmEdwdoGzSpL\"}}",
-    "attempts": 2,
+    "error": "HTTP 403: {\"error\":{\"message\":\"(#200) Please check if access token has enough IG permissions granular scopes for IG private reply. Or verify if the comment id is valid\",\"type\":\"OAuthException\",\"code\":200,\"error_subcode\":2534066,\"fbtrace_id\":\"Auk13c-d7dnWJ2CZu1xTL60\"}}",
+    "attempts": 3,
     "video": "video-20261222-2139.mp4",
     "platform": "instagram",
-    "at": "2026-12-23T10:31:38+00:00"
+    "at": "2026-12-23T16:02:16+00:00"
   }
 }
