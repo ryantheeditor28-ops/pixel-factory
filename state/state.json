@@ -303,7 +303,11 @@
     "listicle:whstudio123/ChipCell+julianpatrick73/Anime-AI-Image-Video-Generator+qybaihe/skyphone",
     "whstudio123/ChipCell",
     "julianpatrick73/Anime-AI-Image-Video-Generator",
-    "qybaihe/skyphone"
+    "qybaihe/skyphone",
+    "listicle:alesha-pro/weird-silicon+nyomisellers/WinRAR-Archive-Fix-Helper-v2.0.1+JoasASantos/artex-arsenal-kit",
+    "alesha-pro/weird-silicon",
+    "nyomisellers/WinRAR-Archive-Fix-Helper-v2.0.1",
+    "JoasASantos/artex-arsenal-kit"
   ],
   "videos": [
     {
@@ -1186,6 +1190,13 @@
       "source": "fallback",
       "format": "single",
       "title": "3 FREE AI TOOLS"
+    },
+    {
+      "stamp": "20261223-0245",
+      "topic": "listicle:alesha-pro/weird-silicon+nyomisellers/WinRAR-Archive-Fix-Helper-v2.0.1+JoasASantos/artex-arsenal-kit",
+      "source": "fallback",
+      "format": "listicle",
+      "title": "3 FREE TOOLS"
     }
   ]
 }
