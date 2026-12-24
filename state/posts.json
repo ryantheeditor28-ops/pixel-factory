@@ -1,41 +1,5 @@
 [
   {
-    "video": "video-20261217-1114.mp4",
-    "platform": "youtube",
-    "post_id": "Xn2GA93YE9w",
-    "permalink": "https://www.youtube.com/watch?v=Xn2GA93YE9w",
-    "keyword": null,
-    "links": [
-      "https://github.com/zhenbai123/GPT-code-video-skills"
-    ],
-    "title": "GPT-CODE-VIDEO-SKILLS",
-    "posted_at": "2026-12-17T11:15:28+00:00"
-  },
-  {
-    "video": "video-20261217-2044.mp4",
-    "platform": "facebook",
-    "post_id": "1733910741862552",
-    "permalink": "https://www.facebook.com/reel/1733910741862552",
-    "keyword": null,
-    "links": [
-      "https://github.com/O2eg/prompt-and-agent-engineering"
-    ],
-    "title": "PROMPT-AND-AGENT-ENGINEERING",
-    "posted_at": "2026-12-17T20:44:24+00:00"
-  },
-  {
-    "video": "video-20261217-2044.mp4",
-    "platform": "instagram",
-    "post_id": "18157151020527059",
-    "permalink": "https://www.instagram.com/reel/DhEETSJMN0y",
-    "keyword": null,
-    "links": [
-      "https://github.com/O2eg/prompt-and-agent-engineering"
-    ],
-    "title": "PROMPT-AND-AGENT-ENGINEERING",
-    "posted_at": "2026-12-17T20:45:48+00:00"
-  },
-  {
     "video": "video-20261217-2044.mp4",
     "platform": "youtube",
     "post_id": "JgV7i5hKGH4",
@@ -1282,5 +1246,47 @@
     "links": [],
     "title": "3 FREE AI TOOLS",
     "posted_at": "2026-12-23T04:03:21+00:00"
+  },
+  {
+    "video": "video-20261224-1151.mp4",
+    "platform": "facebook",
+    "post_id": "1220019707259924",
+    "permalink": "https://www.facebook.com/reel/1220019707259924",
+    "keyword": "REPO",
+    "links": [
+      "https://github.com/houlong-xiong/Harmonic-Reasoning",
+      "https://github.com/khang99kl/ai-pentest",
+      "https://github.com/RealCodeGutter/Lossless-Scaling-Desktop"
+    ],
+    "title": "Free Tech Stack",
+    "posted_at": "2026-12-24T11:51:23+00:00"
+  },
+  {
+    "video": "video-20261224-1151.mp4",
+    "platform": "instagram",
+    "post_id": "18125339786066086",
+    "permalink": "https://www.instagram.com/reel/DhVIyKOiKZ0/",
+    "keyword": "REPO",
+    "links": [
+      "https://github.com/houlong-xiong/Harmonic-Reasoning",
+      "https://github.com/khang99kl/ai-pentest",
+      "https://github.com/RealCodeGutter/Lossless-Scaling-Desktop"
+    ],
+    "title": "Free Tech Stack",
+    "posted_at": "2026-12-24T11:52:07+00:00"
+  },
+  {
+    "video": "video-20261224-1151.mp4",
+    "platform": "youtube",
+    "post_id": "VHPc8fgHFZ8",
+    "permalink": "https://www.youtube.com/watch?v=VHPc8fgHFZ8",
+    "keyword": "REPO",
+    "links": [
+      "https://github.com/houlong-xiong/Harmonic-Reasoning",
+      "https://github.com/khang99kl/ai-pentest",
+      "https://github.com/RealCodeGutter/Lossless-Scaling-Desktop"
+    ],
+    "title": "Free Tech Stack",
+    "posted_at": "2026-12-24T11:52:09+00:00"
   }
 ]
