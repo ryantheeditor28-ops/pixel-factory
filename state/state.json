@@ -322,7 +322,11 @@
     "houlong-xiong/Harmonic-Reasoning",
     "khang99kl/ai-pentest",
     "RealCodeGutter/Lossless-Scaling-Desktop",
-    "cvhris144/uncensored-ai-photo-video-generators"
+    "cvhris144/uncensored-ai-photo-video-generators",
+    "listicle:adaptyteam/paywall-expert+yetone/alma+xingrui7878-crypto/LokoSpace-AI-Desktop",
+    "adaptyteam/paywall-expert",
+    "yetone/alma",
+    "xingrui7878-crypto/LokoSpace-AI-Desktop"
   ],
   "videos": [
     {
@@ -1261,6 +1265,13 @@
       "source": "llm",
       "format": "single",
       "title": "UNCENSORED AI"
+    },
+    {
+      "stamp": "20261224-2128",
+      "topic": "listicle:adaptyteam/paywall-expert+yetone/alma+xingrui7878-crypto/LokoSpace-AI-Desktop",
+      "source": "llm",
+      "format": "listicle",
+      "title": "Dev Tools"
     }
   ]
 }
