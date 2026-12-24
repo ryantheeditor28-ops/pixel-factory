@@ -316,7 +316,8 @@
     "listicle:zeeekh35k/skills+shellus/phonelink+binkljinokef/rea",
     "zeeekh35k/skills",
     "shellus/phonelink",
-    "binkljinokef/rea"
+    "binkljinokef/rea",
+    "southforemancrack/Lossless-Scaling-Desktop"
   ],
   "videos": [
     {
@@ -1234,6 +1235,13 @@
       "source": "llm",
       "format": "listicle",
       "title": "Free Developer Tools"
+    },
+    {
+      "stamp": "20261224-0404",
+      "topic": "southforemancrack/Lossless-Scaling-Desktop",
+      "source": "fallback",
+      "format": "single",
+      "title": "LOSSLESS-SCALING-DESKTOP"
     }
   ]
 }
