@@ -312,7 +312,11 @@
     "Taichu-AI/ZDTaichu5.1-4B",
     "MiG-NJU/MiniSkydive",
     "openai/jillclimb",
-    "PycKamil/skyfall"
+    "PycKamil/skyfall",
+    "listicle:zeeekh35k/skills+shellus/phonelink+binkljinokef/rea",
+    "zeeekh35k/skills",
+    "shellus/phonelink",
+    "binkljinokef/rea"
   ],
   "videos": [
     {
@@ -1223,6 +1227,13 @@
       "source": "llm",
       "format": "single",
       "title": "REPO BLOWUP"
+    },
+    {
+      "stamp": "20261224-0254",
+      "topic": "listicle:zeeekh35k/skills+shellus/phonelink+binkljinokef/rea",
+      "source": "llm",
+      "format": "listicle",
+      "title": "Free Developer Tools"
     }
   ]
 }
