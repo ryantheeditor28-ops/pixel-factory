@@ -321,7 +321,8 @@
     "listicle:houlong-xiong/Harmonic-Reasoning+khang99kl/ai-pentest+RealCodeGutter/Lossless-Scaling-Desktop",
     "houlong-xiong/Harmonic-Reasoning",
     "khang99kl/ai-pentest",
-    "RealCodeGutter/Lossless-Scaling-Desktop"
+    "RealCodeGutter/Lossless-Scaling-Desktop",
+    "cvhris144/uncensored-ai-photo-video-generators"
   ],
   "videos": [
     {
@@ -1253,6 +1254,13 @@
       "source": "llm",
       "format": "listicle",
       "title": "Free Tech Stack"
+    },
+    {
+      "stamp": "20261224-1604",
+      "topic": "cvhris144/uncensored-ai-photo-video-generators",
+      "source": "llm",
+      "format": "single",
+      "title": "UNCENSORED AI"
     }
   ]
 }
