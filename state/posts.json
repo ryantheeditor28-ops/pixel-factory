@@ -1,35 +1,5 @@
 [
   {
-    "video": "video-20261223-0402.mp4",
-    "platform": "facebook",
-    "post_id": "1766323611526173",
-    "permalink": "https://www.facebook.com/reel/1766323611526173",
-    "keyword": null,
-    "links": [],
-    "title": "3 FREE AI TOOLS",
-    "posted_at": "2026-12-23T04:02:39+00:00"
-  },
-  {
-    "video": "video-20261223-0402.mp4",
-    "platform": "instagram",
-    "post_id": "18008969364033886",
-    "permalink": "https://www.instagram.com/reel/DhRuV_LlMi1",
-    "keyword": null,
-    "links": [],
-    "title": "3 FREE AI TOOLS",
-    "posted_at": "2026-12-23T04:03:19+00:00"
-  },
-  {
-    "video": "video-20261223-0402.mp4",
-    "platform": "youtube",
-    "post_id": "k9n6odO5KIo",
-    "permalink": "https://www.youtube.com/watch?v=k9n6odO5KIo",
-    "keyword": null,
-    "links": [],
-    "title": "3 FREE AI TOOLS",
-    "posted_at": "2026-12-23T04:03:21+00:00"
-  },
-  {
     "video": "video-20261224-1151.mp4",
     "platform": "facebook",
     "post_id": "1220019707259924",
@@ -1290,5 +1260,47 @@
     ],
     "title": "Free Developer Tools",
     "posted_at": "2026-12-24T02:55:28+00:00"
+  },
+  {
+    "video": "video-20261225-1602.mp4",
+    "platform": "facebook",
+    "post_id": "1169144032752319",
+    "permalink": "https://www.facebook.com/reel/1169144032752319",
+    "keyword": "REPO",
+    "links": [
+      "https://github.com/BreadJS/elnino",
+      "https://github.com/taehnkim/webxtract",
+      "https://github.com/ichioda/captain"
+    ],
+    "title": "GIT HACKS UNLOCKED",
+    "posted_at": "2026-12-25T16:03:12+00:00"
+  },
+  {
+    "video": "video-20261225-1602.mp4",
+    "platform": "instagram",
+    "post_id": "18261111220308515",
+    "permalink": "https://www.instagram.com/reel/DhYKZKrR4Yd/",
+    "keyword": "REPO",
+    "links": [
+      "https://github.com/BreadJS/elnino",
+      "https://github.com/taehnkim/webxtract",
+      "https://github.com/ichioda/captain"
+    ],
+    "title": "GIT HACKS UNLOCKED",
+    "posted_at": "2026-12-25T16:03:51+00:00"
+  },
+  {
+    "video": "video-20261225-1602.mp4",
+    "platform": "youtube",
+    "post_id": "1QOB8yf3ESA",
+    "permalink": "https://www.youtube.com/watch?v=1QOB8yf3ESA",
+    "keyword": "REPO",
+    "links": [
+      "https://github.com/BreadJS/elnino",
+      "https://github.com/taehnkim/webxtract",
+      "https://github.com/ichioda/captain"
+    ],
+    "title": "GIT HACKS UNLOCKED",
+    "posted_at": "2026-12-25T16:03:53+00:00"
   }
 ]

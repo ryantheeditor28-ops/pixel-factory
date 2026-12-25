@@ -332,7 +332,11 @@
     "vunokfertoas/codex-jailbreak",
     "farmerjiang/Cyber-Museum-Zihan-Meng",
     "zeeekh35k/deepseek-pojia",
-    "erfanzar/inferrax"
+    "erfanzar/inferrax",
+    "listicle:BreadJS/elnino+taehnkim/webxtract+ichioda/captain",
+    "BreadJS/elnino",
+    "taehnkim/webxtract",
+    "ichioda/captain"
   ],
   "videos": [
     {
@@ -1299,6 +1303,13 @@
       "source": "llm",
       "format": "single",
       "title": "RRAM INFERRAX"
+    },
+    {
+      "stamp": "20261225-1602",
+      "topic": "listicle:BreadJS/elnino+taehnkim/webxtract+ichioda/captain",
+      "source": "llm",
+      "format": "listicle",
+      "title": "GIT HACKS UNLOCKED"
     }
   ]
 }
