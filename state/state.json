@@ -336,7 +336,8 @@
     "listicle:BreadJS/elnino+taehnkim/webxtract+ichioda/captain",
     "BreadJS/elnino",
     "taehnkim/webxtract",
-    "ichioda/captain"
+    "ichioda/captain",
+    "binkljinokef/dsh-purge"
   ],
   "videos": [
     {
@@ -1310,6 +1311,13 @@
       "source": "llm",
       "format": "listicle",
       "title": "GIT HACKS UNLOCKED"
+    },
+    {
+      "stamp": "20261225-2129",
+      "topic": "binkljinokef/dsh-purge",
+      "source": "fallback",
+      "format": "single",
+      "title": "DSH-PURGE"
     }
   ]
 }
