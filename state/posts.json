@@ -1,43 +1,5 @@
 [
   {
-    "video": "video-20261221-2315.mp4",
-    "platform": "instagram",
-    "post_id": "18137429059749196",
-    "permalink": "https://www.instagram.com/reel/DhOowW-hiIk",
-    "keyword": null,
-    "links": [
-      "https://github.com/erlansandi76/AI-Futa-Manhwa-Generator"
-    ],
-    "title": "AI-FUTA-MANHWA-GENERATOR",
-    "posted_at": "2026-12-21T23:16:43+00:00"
-  },
-  {
-    "video": "video-20261221-2315.mp4",
-    "platform": "youtube",
-    "post_id": "oIYlOaD4D7g",
-    "permalink": "https://www.youtube.com/watch?v=oIYlOaD4D7g",
-    "keyword": null,
-    "links": [
-      "https://github.com/erlansandi76/AI-Futa-Manhwa-Generator"
-    ],
-    "title": "AI-FUTA-MANHWA-GENERATOR",
-    "posted_at": "2026-12-21T23:16:45+00:00"
-  },
-  {
-    "video": "video-20261222-0405.mp4",
-    "platform": "facebook",
-    "post_id": "2335704757221165",
-    "permalink": "https://www.facebook.com/reel/2335704757221165",
-    "keyword": null,
-    "links": [
-      "https://github.com/arkanapatrick/AI-Waifu-Generator",
-      "https://github.com/facebookresearch/DeFormer",
-      "https://github.com/jonathanmuller/NoModem"
-    ],
-    "title": "3 FREE TOOLS",
-    "posted_at": "2026-12-22T04:05:15+00:00"
-  },
-  {
     "video": "video-20261222-0405.mp4",
     "platform": "instagram",
     "post_id": "18012866031007154",
@@ -1282,5 +1244,41 @@
     ],
     "title": "LOSSLESS-SCALING-2026",
     "posted_at": "2026-12-21T01:32:09+00:00"
+  },
+  {
+    "video": "video-20261225-1144.mp4",
+    "platform": "facebook",
+    "post_id": "1178093264579090",
+    "permalink": "https://www.facebook.com/reel/1178093264579090",
+    "keyword": "REPO",
+    "links": [
+      "https://github.com/erfanzar/inferrax"
+    ],
+    "title": "RRAM INFERRAX",
+    "posted_at": "2026-12-25T11:44:32+00:00"
+  },
+  {
+    "video": "video-20261225-1144.mp4",
+    "platform": "instagram",
+    "post_id": "17971312016981305",
+    "permalink": "https://www.instagram.com/reel/DhXsylTzLGs/",
+    "keyword": "REPO",
+    "links": [
+      "https://github.com/erfanzar/inferrax"
+    ],
+    "title": "RRAM INFERRAX",
+    "posted_at": "2026-12-25T11:45:06+00:00"
+  },
+  {
+    "video": "video-20261225-1144.mp4",
+    "platform": "youtube",
+    "post_id": "kCjWD5twruU",
+    "permalink": "https://www.youtube.com/watch?v=kCjWD5twruU",
+    "keyword": "REPO",
+    "links": [
+      "https://github.com/erfanzar/inferrax"
+    ],
+    "title": "RRAM INFERRAX",
+    "posted_at": "2026-12-25T11:45:09+00:00"
   }
 ]

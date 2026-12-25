@@ -331,7 +331,8 @@
     "listicle:vunokfertoas/codex-jailbreak+farmerjiang/Cyber-Museum-Zihan-Meng+zeeekh35k/deepseek-pojia",
     "vunokfertoas/codex-jailbreak",
     "farmerjiang/Cyber-Museum-Zihan-Meng",
-    "zeeekh35k/deepseek-pojia"
+    "zeeekh35k/deepseek-pojia",
+    "erfanzar/inferrax"
   ],
   "videos": [
     {
@@ -1291,6 +1292,13 @@
       "source": "fallback",
       "format": "listicle",
       "title": "3 FREE TOOLS"
+    },
+    {
+      "stamp": "20261225-1144",
+      "topic": "erfanzar/inferrax",
+      "source": "llm",
+      "format": "single",
+      "title": "RRAM INFERRAX"
     }
   ]
 }
