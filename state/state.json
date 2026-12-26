@@ -346,7 +346,8 @@
     "listicle:madriztra/Madify+fursonek/smooth+Reukix/Reloc2",
     "madriztra/Madify",
     "fursonek/smooth",
-    "Reukix/Reloc2"
+    "Reukix/Reloc2",
+    "context-dot-dev/blood-browser"
   ],
   "videos": [
     {
@@ -1348,6 +1349,13 @@
       "source": "llm",
       "format": "listicle",
       "title": "Free Tech Treasures"
+    },
+    {
+      "stamp": "20261226-1605",
+      "topic": "context-dot-dev/blood-browser",
+      "source": "llm",
+      "format": "single",
+      "title": "VIRAL REPO REVEAL"
     }
   ]
 }
