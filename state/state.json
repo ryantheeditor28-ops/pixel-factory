@@ -341,7 +341,8 @@
     "listicle:ehmo/imsg+context-dot-dev/slopsans+zidhuship/silvex",
     "ehmo/imsg",
     "context-dot-dev/slopsans",
-    "zidhuship/silvex"
+    "zidhuship/silvex",
+    "Sujalx77/Rustyrar"
   ],
   "videos": [
     {
@@ -1329,6 +1330,13 @@
       "source": "llm",
       "format": "listicle",
       "title": "GITHUB SECRETS"
+    },
+    {
+      "stamp": "20261226-0403",
+      "topic": "Sujalx77/Rustyrar",
+      "source": "llm",
+      "format": "single",
+      "title": "Rustyrar"
     }
   ]
 }
