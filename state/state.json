@@ -347,7 +347,11 @@
     "madriztra/Madify",
     "fursonek/smooth",
     "Reukix/Reloc2",
-    "context-dot-dev/blood-browser"
+    "context-dot-dev/blood-browser",
+    "listicle:pingdotgg/t3os+arezoumarita2-spec/ai-image-video-generators-no-filter+cihataykas/talktofit-3d-exercises",
+    "pingdotgg/t3os",
+    "arezoumarita2-spec/ai-image-video-generators-no-filter",
+    "cihataykas/talktofit-3d-exercises"
   ],
   "videos": [
     {
@@ -1356,6 +1360,13 @@
       "source": "llm",
       "format": "single",
       "title": "VIRAL REPO REVEAL"
+    },
+    {
+      "stamp": "20261226-2019",
+      "topic": "listicle:pingdotgg/t3os+arezoumarita2-spec/ai-image-video-generators-no-filter+cihataykas/talktofit-3d-exercises",
+      "source": "llm",
+      "format": "listicle",
+      "title": "3 FREE TOOLS"
     }
   ]
 }
