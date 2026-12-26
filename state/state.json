@@ -337,7 +337,11 @@
     "BreadJS/elnino",
     "taehnkim/webxtract",
     "ichioda/captain",
-    "binkljinokef/dsh-purge"
+    "binkljinokef/dsh-purge",
+    "listicle:ehmo/imsg+context-dot-dev/slopsans+zidhuship/silvex",
+    "ehmo/imsg",
+    "context-dot-dev/slopsans",
+    "zidhuship/silvex"
   ],
   "videos": [
     {
@@ -1318,6 +1322,13 @@
       "source": "fallback",
       "format": "single",
       "title": "DSH-PURGE"
+    },
+    {
+      "stamp": "20261226-0234",
+      "topic": "listicle:ehmo/imsg+context-dot-dev/slopsans+zidhuship/silvex",
+      "source": "llm",
+      "format": "listicle",
+      "title": "GITHUB SECRETS"
     }
   ]
 }
