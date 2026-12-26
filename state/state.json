@@ -342,7 +342,11 @@
     "ehmo/imsg",
     "context-dot-dev/slopsans",
     "zidhuship/silvex",
-    "Sujalx77/Rustyrar"
+    "Sujalx77/Rustyrar",
+    "listicle:madriztra/Madify+fursonek/smooth+Reukix/Reloc2",
+    "madriztra/Madify",
+    "fursonek/smooth",
+    "Reukix/Reloc2"
   ],
   "videos": [
     {
@@ -1337,6 +1341,13 @@
       "source": "llm",
       "format": "single",
       "title": "Rustyrar"
+    },
+    {
+      "stamp": "20261226-1114",
+      "topic": "listicle:madriztra/Madify+fursonek/smooth+Reukix/Reloc2",
+      "source": "llm",
+      "format": "listicle",
+      "title": "Free Tech Treasures"
     }
   ]
 }
