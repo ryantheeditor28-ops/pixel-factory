@@ -352,7 +352,11 @@
     "pingdotgg/t3os",
     "arezoumarita2-spec/ai-image-video-generators-no-filter",
     "cihataykas/talktofit-3d-exercises",
-    "jualatikah/rob"
+    "jualatikah/rob",
+    "listicle:User-fpj/-NSFW-AI-Image-Video-Generator+rysana-os/ftlc+everettjf/PocketNT",
+    "User-fpj/-NSFW-AI-Image-Video-Generator",
+    "rysana-os/ftlc",
+    "everettjf/PocketNT"
   ],
   "videos": [
     {
@@ -1375,6 +1379,13 @@
       "source": "llm",
       "format": "single",
       "title": "ROB REVEALED"
+    },
+    {
+      "stamp": "20261227-0404",
+      "topic": "listicle:User-fpj/-NSFW-AI-Image-Video-Generator+rysana-os/ftlc+everettjf/PocketNT",
+      "source": "llm",
+      "format": "listicle",
+      "title": "$48 SAVINGS"
     }
   ]
 }
