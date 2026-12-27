@@ -351,7 +351,8 @@
     "listicle:pingdotgg/t3os+arezoumarita2-spec/ai-image-video-generators-no-filter+cihataykas/talktofit-3d-exercises",
     "pingdotgg/t3os",
     "arezoumarita2-spec/ai-image-video-generators-no-filter",
-    "cihataykas/talktofit-3d-exercises"
+    "cihataykas/talktofit-3d-exercises",
+    "jualatikah/rob"
   ],
   "videos": [
     {
@@ -1367,6 +1368,13 @@
       "source": "llm",
       "format": "listicle",
       "title": "3 FREE TOOLS"
+    },
+    {
+      "stamp": "20261227-0148",
+      "topic": "jualatikah/rob",
+      "source": "llm",
+      "format": "single",
+      "title": "ROB REVEALED"
     }
   ]
 }
