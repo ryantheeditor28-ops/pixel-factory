@@ -357,7 +357,11 @@
     "User-fpj/-NSFW-AI-Image-Video-Generator",
     "rysana-os/ftlc",
     "everettjf/PocketNT",
-    "ThornMinister31/Lossless-Scaling-Desktop"
+    "ThornMinister31/Lossless-Scaling-Desktop",
+    "listicle:perfree/deskglaze+imetn/homelab-os+OnlyTerp/TerpPilot",
+    "perfree/deskglaze",
+    "imetn/homelab-os",
+    "OnlyTerp/TerpPilot"
   ],
   "videos": [
     {
@@ -1394,6 +1398,13 @@
       "source": "llm",
       "format": "single",
       "title": "LOSSLESS SCALING"
+    },
+    {
+      "stamp": "20261227-1604",
+      "topic": "listicle:perfree/deskglaze+imetn/homelab-os+OnlyTerp/TerpPilot",
+      "source": "llm",
+      "format": "listicle",
+      "title": "3 FREE TOOLS"
     }
   ]
 }
