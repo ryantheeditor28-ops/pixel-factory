@@ -361,7 +361,8 @@
     "listicle:perfree/deskglaze+imetn/homelab-os+OnlyTerp/TerpPilot",
     "perfree/deskglaze",
     "imetn/homelab-os",
-    "OnlyTerp/TerpPilot"
+    "OnlyTerp/TerpPilot",
+    "superdesk-one/superdesk"
   ],
   "videos": [
     {
@@ -1405,6 +1406,13 @@
       "source": "llm",
       "format": "listicle",
       "title": "3 FREE TOOLS"
+    },
+    {
+      "stamp": "20261227-2057",
+      "topic": "superdesk-one/superdesk",
+      "source": "llm",
+      "format": "single",
+      "title": "SUPERDESK AI TERMINAL"
     }
   ]
 }

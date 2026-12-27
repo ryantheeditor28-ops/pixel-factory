@@ -1,43 +1,5 @@
 [
   {
-    "video": "video-20261225-1602.mp4",
-    "platform": "facebook",
-    "post_id": "1169144032752319",
-    "permalink": "https://www.facebook.com/reel/1169144032752319",
-    "keyword": null,
-    "links": [
-      "https://github.com/BreadJS/elnino",
-      "https://github.com/taehnkim/webxtract",
-      "https://github.com/ichioda/captain"
-    ],
-    "title": "GIT HACKS UNLOCKED",
-    "posted_at": "2026-12-25T16:03:12+00:00"
-  },
-  {
-    "video": "video-20261226-1605.mp4",
-    "platform": "facebook",
-    "post_id": "2282639049263694",
-    "permalink": "https://www.facebook.com/reel/2282639049263694",
-    "keyword": "PIXEL",
-    "links": [
-      "https://github.com/context-dot-dev/blood-browser"
-    ],
-    "title": "VIRAL REPO REVEAL",
-    "posted_at": "2026-12-26T16:06:08+00:00"
-  },
-  {
-    "video": "video-20261226-1605.mp4",
-    "platform": "instagram",
-    "post_id": "18185407309432142",
-    "permalink": "https://www.instagram.com/reel/DhavlU3zjoL/",
-    "keyword": "PIXEL",
-    "links": [
-      "https://github.com/context-dot-dev/blood-browser"
-    ],
-    "title": "VIRAL REPO REVEAL",
-    "posted_at": "2026-12-26T16:07:18+00:00"
-  },
-  {
     "video": "video-20261226-1605.mp4",
     "platform": "youtube",
     "post_id": "tX6c7cTnh08",
@@ -1284,5 +1246,41 @@
     ],
     "title": "RRAM INFERRAX",
     "posted_at": "2026-12-25T11:45:09+00:00"
+  },
+  {
+    "video": "video-20261227-2057.mp4",
+    "platform": "facebook",
+    "post_id": "1139296552479088",
+    "permalink": "https://www.facebook.com/reel/1139296552479088",
+    "keyword": "PIXEL",
+    "links": [
+      "https://github.com/superdesk-one/superdesk"
+    ],
+    "title": "SUPERDESK AI TERMINAL",
+    "posted_at": "2026-12-27T20:58:24+00:00"
+  },
+  {
+    "video": "video-20261227-2057.mp4",
+    "platform": "instagram",
+    "post_id": "18039255194911874",
+    "permalink": "https://www.instagram.com/reel/Dhd12bRzdSy/",
+    "keyword": "PIXEL",
+    "links": [
+      "https://github.com/superdesk-one/superdesk"
+    ],
+    "title": "SUPERDESK AI TERMINAL",
+    "posted_at": "2026-12-27T21:00:04+00:00"
+  },
+  {
+    "video": "video-20261227-2057.mp4",
+    "platform": "youtube",
+    "post_id": "ndTpI_6RQ2s",
+    "permalink": "https://www.youtube.com/watch?v=ndTpI_6RQ2s",
+    "keyword": "PIXEL",
+    "links": [
+      "https://github.com/superdesk-one/superdesk"
+    ],
+    "title": "SUPERDESK AI TERMINAL",
+    "posted_at": "2026-12-27T21:00:06+00:00"
   }
 ]
