@@ -1,29 +1,5 @@
 [
   {
-    "video": "video-20261220-1021.mp4",
-    "platform": "instagram",
-    "post_id": "18164946034504909",
-    "permalink": "https://www.instagram.com/reel/DhKrVJ4B_xs",
-    "keyword": null,
-    "links": [
-      "https://github.com/vanwayplus/open_solved_jepa"
-    ],
-    "title": "OPEN_SOLVED_JEPA",
-    "posted_at": "2026-12-20T10:22:20+00:00"
-  },
-  {
-    "video": "video-20261220-1021.mp4",
-    "platform": "youtube",
-    "post_id": "UEZLhTtcSqU",
-    "permalink": "https://www.youtube.com/watch?v=UEZLhTtcSqU",
-    "keyword": null,
-    "links": [
-      "https://github.com/vanwayplus/open_solved_jepa"
-    ],
-    "title": "OPEN_SOLVED_JEPA",
-    "posted_at": "2026-12-20T10:22:22+00:00"
-  },
-  {
     "video": "video-20261220-1550.mp4",
     "platform": "facebook",
     "post_id": "1877881613557963",
@@ -1286,5 +1262,31 @@
     ],
     "title": "$48 SAVINGS",
     "posted_at": "2026-12-27T04:05:12+00:00"
+  },
+  {
+    "video": "video-20261220-1021.mp4",
+    "platform": "facebook",
+    "post_id": "29543075925353087",
+    "permalink": "https://www.facebook.com/reel/29543075925353087",
+    "keyword": null,
+    "links": [
+      "https://github.com/vanwayplus/open_solved_jepa"
+    ],
+    "title": "OPEN_SOLVED_JEPA",
+    "posted_at": "2026-12-20T10:21:39+00:00"
+  },
+  {
+    "video": "video-20261225-0405.mp4",
+    "platform": "youtube",
+    "post_id": "198kT5XWowM",
+    "permalink": "https://www.youtube.com/watch?v=198kT5XWowM",
+    "keyword": null,
+    "links": [
+      "https://github.com/vunokfertoas/codex-jailbreak",
+      "https://github.com/farmerjiang/Cyber-Museum-Zihan-Meng",
+      "https://github.com/zeeekh35k/deepseek-pojia"
+    ],
+    "title": "3 FREE TOOLS",
+    "posted_at": "2026-12-25T04:06:39+00:00"
   }
 ]
