@@ -1,34 +1,6 @@
 [
   {
     "video": "video-20261220-1550.mp4",
-    "platform": "facebook",
-    "post_id": "1877881613557963",
-    "permalink": "https://www.facebook.com/reel/1877881613557963",
-    "keyword": null,
-    "links": [
-      "https://github.com/TestingSpecialist999/Global-AI-API-Gateway-Rankings",
-      "https://github.com/facebookincubator/origami-oss",
-      "https://github.com/khanhduytran0/3uFPSync"
-    ],
-    "title": "3 FREE TOOLS",
-    "posted_at": "2026-12-20T15:50:49+00:00"
-  },
-  {
-    "video": "video-20261220-1550.mp4",
-    "platform": "instagram",
-    "post_id": "18580642636075435",
-    "permalink": "https://www.instagram.com/reel/DhLRAYYukYM",
-    "keyword": null,
-    "links": [
-      "https://github.com/TestingSpecialist999/Global-AI-API-Gateway-Rankings",
-      "https://github.com/facebookincubator/origami-oss",
-      "https://github.com/khanhduytran0/3uFPSync"
-    ],
-    "title": "3 FREE TOOLS",
-    "posted_at": "2026-12-20T15:52:05+00:00"
-  },
-  {
-    "video": "video-20261220-1550.mp4",
     "platform": "youtube",
     "post_id": "imZg1Anhuhc",
     "permalink": "https://www.youtube.com/watch?v=imZg1Anhuhc",
@@ -1288,5 +1260,29 @@
     ],
     "title": "3 FREE TOOLS",
     "posted_at": "2026-12-25T04:06:39+00:00"
+  },
+  {
+    "video": "video-20261220-1021.mp4",
+    "platform": "instagram",
+    "post_id": "18164946034504909",
+    "permalink": "https://www.instagram.com/reel/DhKrVJ4B_xs",
+    "keyword": null,
+    "links": [
+      "https://github.com/vanwayplus/open_solved_jepa"
+    ],
+    "title": "OPEN_SOLVED_JEPA",
+    "posted_at": "2026-12-20T10:22:20+00:00"
+  },
+  {
+    "video": "video-20261220-1021.mp4",
+    "platform": "youtube",
+    "post_id": "UEZLhTtcSqU",
+    "permalink": "https://www.youtube.com/watch?v=UEZLhTtcSqU",
+    "keyword": null,
+    "links": [
+      "https://github.com/vanwayplus/open_solved_jepa"
+    ],
+    "title": "OPEN_SOLVED_JEPA",
+    "posted_at": "2026-12-20T10:22:22+00:00"
   }
 ]
