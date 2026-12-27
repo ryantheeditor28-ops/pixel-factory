@@ -356,7 +356,8 @@
     "listicle:User-fpj/-NSFW-AI-Image-Video-Generator+rysana-os/ftlc+everettjf/PocketNT",
     "User-fpj/-NSFW-AI-Image-Video-Generator",
     "rysana-os/ftlc",
-    "everettjf/PocketNT"
+    "everettjf/PocketNT",
+    "ThornMinister31/Lossless-Scaling-Desktop"
   ],
   "videos": [
     {
@@ -1386,6 +1387,13 @@
       "source": "llm",
       "format": "listicle",
       "title": "$48 SAVINGS"
+    },
+    {
+      "stamp": "20261227-1123",
+      "topic": "ThornMinister31/Lossless-Scaling-Desktop",
+      "source": "llm",
+      "format": "single",
+      "title": "LOSSLESS SCALING"
     }
   ]
 }
