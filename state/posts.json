@@ -1,43 +1,5 @@
 [
   {
-    "video": "video-20261223-0402.mp4",
-    "platform": "youtube",
-    "post_id": "k9n6odO5KIo",
-    "permalink": "https://www.youtube.com/watch?v=k9n6odO5KIo",
-    "keyword": null,
-    "links": [],
-    "title": "3 FREE AI TOOLS",
-    "posted_at": "2026-12-23T04:03:21+00:00"
-  },
-  {
-    "video": "video-20261223-1146.mp4",
-    "platform": "facebook",
-    "post_id": "1538512084292886",
-    "permalink": "https://www.facebook.com/reel/1538512084292886",
-    "keyword": null,
-    "links": [
-      "https://github.com/Taichu-AI/ZDTaichu5.1-4B",
-      "https://github.com/MiG-NJU/MiniSkydive",
-      "https://github.com/openai/jillclimb"
-    ],
-    "title": "3 Free AI Tools",
-    "posted_at": "2026-12-23T11:46:58+00:00"
-  },
-  {
-    "video": "video-20261223-1146.mp4",
-    "platform": "instagram",
-    "post_id": "18168578116496375",
-    "permalink": "https://www.instagram.com/reel/DhSje6lPjSG",
-    "keyword": null,
-    "links": [
-      "https://github.com/Taichu-AI/ZDTaichu5.1-4B",
-      "https://github.com/MiG-NJU/MiniSkydive",
-      "https://github.com/openai/jillclimb"
-    ],
-    "title": "3 Free AI Tools",
-    "posted_at": "2026-12-23T11:47:39+00:00"
-  },
-  {
     "video": "video-20261223-1146.mp4",
     "platform": "youtube",
     "post_id": "Rg8HhEwMuwo",
@@ -1284,5 +1246,47 @@
     ],
     "title": "VIRAL REPO REVEAL",
     "posted_at": "2026-12-26T16:07:20+00:00"
+  },
+  {
+    "video": "video-20261228-0219.mp4",
+    "platform": "facebook",
+    "post_id": "1514483550824882",
+    "permalink": "https://www.facebook.com/reel/1514483550824882",
+    "keyword": "REPO",
+    "links": [
+      "https://github.com/Revealer-team/Terminus",
+      "https://github.com/anomalyco/bloodshot",
+      "https://github.com/gwevans/skills"
+    ],
+    "title": "$148 Monthly Savings",
+    "posted_at": "2026-12-28T02:19:57+00:00"
+  },
+  {
+    "video": "video-20261228-0219.mp4",
+    "platform": "instagram",
+    "post_id": "18106323530388351",
+    "permalink": "https://www.instagram.com/reel/DheakOOT1qP/",
+    "keyword": "REPO",
+    "links": [
+      "https://github.com/Revealer-team/Terminus",
+      "https://github.com/anomalyco/bloodshot",
+      "https://github.com/gwevans/skills"
+    ],
+    "title": "$148 Monthly Savings",
+    "posted_at": "2026-12-28T02:20:38+00:00"
+  },
+  {
+    "video": "video-20261228-0219.mp4",
+    "platform": "youtube",
+    "post_id": "ABjqwv_CEuE",
+    "permalink": "https://www.youtube.com/watch?v=ABjqwv_CEuE",
+    "keyword": "REPO",
+    "links": [
+      "https://github.com/Revealer-team/Terminus",
+      "https://github.com/anomalyco/bloodshot",
+      "https://github.com/gwevans/skills"
+    ],
+    "title": "$148 Monthly Savings",
+    "posted_at": "2026-12-28T02:20:39+00:00"
   }
 ]

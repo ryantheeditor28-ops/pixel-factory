@@ -362,7 +362,11 @@
     "perfree/deskglaze",
     "imetn/homelab-os",
     "OnlyTerp/TerpPilot",
-    "superdesk-one/superdesk"
+    "superdesk-one/superdesk",
+    "listicle:Revealer-team/Terminus+anomalyco/bloodshot+gwevans/skills",
+    "Revealer-team/Terminus",
+    "anomalyco/bloodshot",
+    "gwevans/skills"
   ],
   "videos": [
     {
@@ -1413,6 +1417,13 @@
       "source": "llm",
       "format": "single",
       "title": "SUPERDESK AI TERMINAL"
+    },
+    {
+      "stamp": "20261228-0219",
+      "topic": "listicle:Revealer-team/Terminus+anomalyco/bloodshot+gwevans/skills",
+      "source": "llm",
+      "format": "listicle",
+      "title": "$148 Monthly Savings"
     }
   ]
 }
