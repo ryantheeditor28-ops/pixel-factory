@@ -366,7 +366,8 @@
     "listicle:Revealer-team/Terminus+anomalyco/bloodshot+gwevans/skills",
     "Revealer-team/Terminus",
     "anomalyco/bloodshot",
-    "gwevans/skills"
+    "gwevans/skills",
+    "LiteLoaderCC/LiteloaderCC"
   ],
   "videos": [
     {
@@ -1424,6 +1425,13 @@
       "source": "llm",
       "format": "listicle",
       "title": "$148 Monthly Savings"
+    },
+    {
+      "stamp": "20261228-0404",
+      "topic": "LiteLoaderCC/LiteloaderCC",
+      "source": "llm",
+      "format": "single",
+      "title": "LITELOADER UNVEILED"
     }
   ]
 }
