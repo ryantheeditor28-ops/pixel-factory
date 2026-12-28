@@ -367,7 +367,11 @@
     "Revealer-team/Terminus",
     "anomalyco/bloodshot",
     "gwevans/skills",
-    "LiteLoaderCC/LiteloaderCC"
+    "LiteLoaderCC/LiteloaderCC",
+    "listicle:Het-Bhavsar/loop0+geliatikah/robrun+andrewtdiz/anime-pilot",
+    "Het-Bhavsar/loop0",
+    "geliatikah/robrun",
+    "andrewtdiz/anime-pilot"
   ],
   "videos": [
     {
@@ -1432,6 +1436,13 @@
       "source": "llm",
       "format": "single",
       "title": "LITELOADER UNVEILED"
+    },
+    {
+      "stamp": "20261228-1336",
+      "topic": "listicle:Het-Bhavsar/loop0+geliatikah/robrun+andrewtdiz/anime-pilot",
+      "source": "llm",
+      "format": "listicle",
+      "title": "Free Dev Tools"
     }
   ]
 }
