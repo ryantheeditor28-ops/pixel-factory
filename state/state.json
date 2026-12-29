@@ -371,7 +371,8 @@
     "listicle:Het-Bhavsar/loop0+geliatikah/robrun+andrewtdiz/anime-pilot",
     "Het-Bhavsar/loop0",
     "geliatikah/robrun",
-    "andrewtdiz/anime-pilot"
+    "andrewtdiz/anime-pilot",
+    "Lavenderbytreat/Lossless-Scaling-Desktop"
   ],
   "videos": [
     {
@@ -1443,6 +1444,13 @@
       "source": "llm",
       "format": "listicle",
       "title": "Free Dev Tools"
+    },
+    {
+      "stamp": "20261229-0402",
+      "topic": "Lavenderbytreat/Lossless-Scaling-Desktop",
+      "source": "llm",
+      "format": "single",
+      "title": "SCALE BIG"
     }
   ]
 }
