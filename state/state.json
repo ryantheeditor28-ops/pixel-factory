@@ -372,7 +372,11 @@
     "Het-Bhavsar/loop0",
     "geliatikah/robrun",
     "andrewtdiz/anime-pilot",
-    "Lavenderbytreat/Lossless-Scaling-Desktop"
+    "Lavenderbytreat/Lossless-Scaling-Desktop",
+    "listicle:constantterm/gln+AgentlyLabs/OpenFactory+FogTsuchikage/Lossless-Scaling-Desktop",
+    "constantterm/gln",
+    "AgentlyLabs/OpenFactory",
+    "FogTsuchikage/Lossless-Scaling-Desktop"
   ],
   "videos": [
     {
@@ -1451,6 +1455,13 @@
       "source": "llm",
       "format": "single",
       "title": "SCALE BIG"
+    },
+    {
+      "stamp": "20261229-2222",
+      "topic": "listicle:constantterm/gln+AgentlyLabs/OpenFactory+FogTsuchikage/Lossless-Scaling-Desktop",
+      "source": "fallback",
+      "format": "listicle",
+      "title": "3 FREE TOOLS"
     }
   ]
 }
