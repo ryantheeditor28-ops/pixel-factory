@@ -1,43 +1,5 @@
 [
   {
-    "video": "video-20261225-1602.mp4",
-    "platform": "facebook",
-    "post_id": "1169144032752319",
-    "permalink": "https://www.facebook.com/reel/1169144032752319",
-    "keyword": null,
-    "links": [
-      "https://github.com/BreadJS/elnino",
-      "https://github.com/taehnkim/webxtract",
-      "https://github.com/ichioda/captain"
-    ],
-    "title": "GIT HACKS UNLOCKED",
-    "posted_at": "2026-12-25T16:03:12+00:00"
-  },
-  {
-    "video": "video-20261226-1605.mp4",
-    "platform": "facebook",
-    "post_id": "2282639049263694",
-    "permalink": "https://www.facebook.com/reel/2282639049263694",
-    "keyword": null,
-    "links": [
-      "https://github.com/context-dot-dev/blood-browser"
-    ],
-    "title": "VIRAL REPO REVEAL",
-    "posted_at": "2026-12-26T16:06:08+00:00"
-  },
-  {
-    "video": "video-20261226-1605.mp4",
-    "platform": "instagram",
-    "post_id": "18185407309432142",
-    "permalink": "https://www.instagram.com/reel/DhavlU3zjoL",
-    "keyword": null,
-    "links": [
-      "https://github.com/context-dot-dev/blood-browser"
-    ],
-    "title": "VIRAL REPO REVEAL",
-    "posted_at": "2026-12-26T16:07:18+00:00"
-  },
-  {
     "video": "video-20261222-0405.mp4",
     "platform": "instagram",
     "post_id": "18012866031007154",
@@ -1284,5 +1246,47 @@
     ],
     "title": "Free Developer Tools",
     "posted_at": "2026-12-24T02:55:26+00:00"
+  },
+  {
+    "video": "video-20261230-1209.mp4",
+    "platform": "facebook",
+    "post_id": "1976030260052188",
+    "permalink": "https://www.facebook.com/reel/1976030260052188",
+    "keyword": "REPO",
+    "links": [
+      "https://github.com/kklemon/gpucc",
+      "https://github.com/andrew-babo/gflow4ai",
+      "https://github.com/EddizEge/nobody"
+    ],
+    "title": "Free GPU Power",
+    "posted_at": "2026-12-30T12:09:41+00:00"
+  },
+  {
+    "video": "video-20261230-1209.mp4",
+    "platform": "instagram",
+    "post_id": "18402737092161058",
+    "permalink": "https://www.instagram.com/reel/Dhknsi0s9S4/",
+    "keyword": "REPO",
+    "links": [
+      "https://github.com/kklemon/gpucc",
+      "https://github.com/andrew-babo/gflow4ai",
+      "https://github.com/EddizEge/nobody"
+    ],
+    "title": "Free GPU Power",
+    "posted_at": "2026-12-30T12:10:43+00:00"
+  },
+  {
+    "video": "video-20261230-1209.mp4",
+    "platform": "youtube",
+    "post_id": "eMIuOVZ1PJc",
+    "permalink": "https://www.youtube.com/watch?v=eMIuOVZ1PJc",
+    "keyword": "REPO",
+    "links": [
+      "https://github.com/kklemon/gpucc",
+      "https://github.com/andrew-babo/gflow4ai",
+      "https://github.com/EddizEge/nobody"
+    ],
+    "title": "Free GPU Power",
+    "posted_at": "2026-12-30T12:10:45+00:00"
   }
 ]

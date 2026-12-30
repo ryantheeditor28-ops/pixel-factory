@@ -377,7 +377,11 @@
     "constantterm/gln",
     "AgentlyLabs/OpenFactory",
     "FogTsuchikage/Lossless-Scaling-Desktop",
-    "devzeroo/PacketTriage"
+    "devzeroo/PacketTriage",
+    "listicle:kklemon/gpucc+andrew-babo/gflow4ai+EddizEge/nobody",
+    "kklemon/gpucc",
+    "andrew-babo/gflow4ai",
+    "EddizEge/nobody"
   ],
   "videos": [
     {
@@ -1470,6 +1474,13 @@
       "source": "llm",
       "format": "single",
       "title": "TRIAGE ANY PCAP"
+    },
+    {
+      "stamp": "20261230-1209",
+      "topic": "listicle:kklemon/gpucc+andrew-babo/gflow4ai+EddizEge/nobody",
+      "source": "llm",
+      "format": "listicle",
+      "title": "Free GPU Power"
     }
   ]
 }
