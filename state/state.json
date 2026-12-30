@@ -376,7 +376,8 @@
     "listicle:constantterm/gln+AgentlyLabs/OpenFactory+FogTsuchikage/Lossless-Scaling-Desktop",
     "constantterm/gln",
     "AgentlyLabs/OpenFactory",
-    "FogTsuchikage/Lossless-Scaling-Desktop"
+    "FogTsuchikage/Lossless-Scaling-Desktop",
+    "devzeroo/PacketTriage"
   ],
   "videos": [
     {
@@ -1462,6 +1463,13 @@
       "source": "fallback",
       "format": "listicle",
       "title": "3 FREE TOOLS"
+    },
+    {
+      "stamp": "20261230-0403",
+      "topic": "devzeroo/PacketTriage",
+      "source": "llm",
+      "format": "single",
+      "title": "TRIAGE ANY PCAP"
     }
   ]
 }
