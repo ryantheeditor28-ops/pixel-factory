@@ -382,7 +382,11 @@
     "kklemon/gpucc",
     "andrew-babo/gflow4ai",
     "EddizEge/nobody",
-    "zhinea/tinydroid"
+    "zhinea/tinydroid",
+    "listicle:anomalyco/switchblade+samyin999/busy-clawd+Symbolia-Assurance/hybrid-cls-v2",
+    "anomalyco/switchblade",
+    "samyin999/busy-clawd",
+    "Symbolia-Assurance/hybrid-cls-v2"
   ],
   "videos": [
     {
@@ -1489,6 +1493,13 @@
       "source": "llm",
       "format": "single",
       "title": "50MB EMOJI"
+    },
+    {
+      "stamp": "20261230-2220",
+      "topic": "listicle:anomalyco/switchblade+samyin999/busy-clawd+Symbolia-Assurance/hybrid-cls-v2",
+      "source": "fallback",
+      "format": "listicle",
+      "title": "3 FREE TOOLS"
     }
   ]
 }
