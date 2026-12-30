@@ -381,7 +381,8 @@
     "listicle:kklemon/gpucc+andrew-babo/gflow4ai+EddizEge/nobody",
     "kklemon/gpucc",
     "andrew-babo/gflow4ai",
-    "EddizEge/nobody"
+    "EddizEge/nobody",
+    "zhinea/tinydroid"
   ],
   "videos": [
     {
@@ -1481,6 +1482,13 @@
       "source": "llm",
       "format": "listicle",
       "title": "Free GPU Power"
+    },
+    {
+      "stamp": "20261230-1603",
+      "topic": "zhinea/tinydroid",
+      "source": "llm",
+      "format": "single",
+      "title": "50MB EMOJI"
     }
   ]
 }
