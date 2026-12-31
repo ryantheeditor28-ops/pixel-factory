@@ -392,7 +392,11 @@
     "Ping-2o/lara-f2",
     "farrashaykar/not-just-x",
     "DeadInternetStudios/wet-pixels",
-    "colombo-77/Trapman"
+    "colombo-77/Trapman",
+    "listicle:AliSharjeell/BUADive+Keven-Crick/esp32-space-observatory+AffPapa/Kaban",
+    "AliSharjeell/BUADive",
+    "Keven-Crick/esp32-space-observatory",
+    "AffPapa/Kaban"
   ],
   "videos": [
     {
@@ -1527,6 +1531,13 @@
       "source": "fallback",
       "format": "single",
       "title": "TRAPMAN"
+    },
+    {
+      "stamp": "20261231-1604",
+      "topic": "listicle:AliSharjeell/BUADive+Keven-Crick/esp32-space-observatory+AffPapa/Kaban",
+      "source": "llm",
+      "format": "listicle",
+      "title": "FREE Tech Hacks"
     }
   ]
 }
