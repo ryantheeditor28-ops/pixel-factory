@@ -387,7 +387,11 @@
     "anomalyco/switchblade",
     "samyin999/busy-clawd",
     "Symbolia-Assurance/hybrid-cls-v2",
-    "canaone-ca/canada-one"
+    "canaone-ca/canada-one",
+    "listicle:Ping-2o/lara-f2+farrashaykar/not-just-x+DeadInternetStudios/wet-pixels",
+    "Ping-2o/lara-f2",
+    "farrashaykar/not-just-x",
+    "DeadInternetStudios/wet-pixels"
   ],
   "videos": [
     {
@@ -1508,6 +1512,13 @@
       "source": "fallback",
       "format": "single",
       "title": "CANADA-ONE"
+    },
+    {
+      "stamp": "20261231-0403",
+      "topic": "listicle:Ping-2o/lara-f2+farrashaykar/not-just-x+DeadInternetStudios/wet-pixels",
+      "source": "llm",
+      "format": "listicle",
+      "title": "Free Tech Power"
     }
   ]
 }
