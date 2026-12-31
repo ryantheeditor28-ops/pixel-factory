@@ -396,7 +396,8 @@
     "listicle:AliSharjeell/BUADive+Keven-Crick/esp32-space-observatory+AffPapa/Kaban",
     "AliSharjeell/BUADive",
     "Keven-Crick/esp32-space-observatory",
-    "AffPapa/Kaban"
+    "AffPapa/Kaban",
+    "NarYuki/Droidmony"
   ],
   "videos": [
     {
@@ -1538,6 +1539,13 @@
       "source": "llm",
       "format": "listicle",
       "title": "FREE Tech Hacks"
+    },
+    {
+      "stamp": "20261231-2214",
+      "topic": "NarYuki/Droidmony",
+      "source": "llm",
+      "format": "single",
+      "title": "HARMONY ON ANDROID"
     }
   ]
 }
