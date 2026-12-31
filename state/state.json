@@ -386,7 +386,8 @@
     "listicle:anomalyco/switchblade+samyin999/busy-clawd+Symbolia-Assurance/hybrid-cls-v2",
     "anomalyco/switchblade",
     "samyin999/busy-clawd",
-    "Symbolia-Assurance/hybrid-cls-v2"
+    "Symbolia-Assurance/hybrid-cls-v2",
+    "canaone-ca/canada-one"
   ],
   "videos": [
     {
@@ -1500,6 +1501,13 @@
       "source": "fallback",
       "format": "listicle",
       "title": "3 FREE TOOLS"
+    },
+    {
+      "stamp": "20261231-0256",
+      "topic": "canaone-ca/canada-one",
+      "source": "fallback",
+      "format": "single",
+      "title": "CANADA-ONE"
     }
   ]
 }
