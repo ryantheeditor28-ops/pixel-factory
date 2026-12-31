@@ -391,7 +391,8 @@
     "listicle:Ping-2o/lara-f2+farrashaykar/not-just-x+DeadInternetStudios/wet-pixels",
     "Ping-2o/lara-f2",
     "farrashaykar/not-just-x",
-    "DeadInternetStudios/wet-pixels"
+    "DeadInternetStudios/wet-pixels",
+    "colombo-77/Trapman"
   ],
   "videos": [
     {
@@ -1519,6 +1520,13 @@
       "source": "llm",
       "format": "listicle",
       "title": "Free Tech Power"
+    },
+    {
+      "stamp": "20261231-1239",
+      "topic": "colombo-77/Trapman",
+      "source": "fallback",
+      "format": "single",
+      "title": "TRAPMAN"
     }
   ]
 }
