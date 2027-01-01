@@ -397,7 +397,11 @@
     "AliSharjeell/BUADive",
     "Keven-Crick/esp32-space-observatory",
     "AffPapa/Kaban",
-    "NarYuki/Droidmony"
+    "NarYuki/Droidmony",
+    "listicle:SenmuuuuW/dsh-Grind+xraymemory/shrooms.md+saieno/FF6-HD2D",
+    "SenmuuuuW/dsh-Grind",
+    "xraymemory/shrooms.md",
+    "saieno/FF6-HD2D"
   ],
   "videos": [
     {
@@ -1546,6 +1550,13 @@
       "source": "llm",
       "format": "single",
       "title": "HARMONY ON ANDROID"
+    },
+    {
+      "stamp": "20270101-0303",
+      "topic": "listicle:SenmuuuuW/dsh-Grind+xraymemory/shrooms.md+saieno/FF6-HD2D",
+      "source": "llm",
+      "format": "listicle",
+      "title": "3 FREE REPLACEMENTS"
     }
   ]
 }
