@@ -406,7 +406,8 @@
     "listicle:WindySha/WinDroid+thumanggors/cancut+SandAI-org/MAGI-2",
     "WindySha/WinDroid",
     "thumanggors/cancut",
-    "SandAI-org/MAGI-2"
+    "SandAI-org/MAGI-2",
+    "anomalyco/bleed"
   ],
   "videos": [
     {
@@ -1576,6 +1577,13 @@
       "source": "fallback",
       "format": "listicle",
       "title": "3 FREE TOOLS"
+    },
+    {
+      "stamp": "20270101-1603",
+      "topic": "anomalyco/bleed",
+      "source": "llm",
+      "format": "single",
+      "title": "BLEED: THE ONE TOOL"
     }
   ]
 }
