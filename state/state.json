@@ -401,7 +401,8 @@
     "listicle:SenmuuuuW/dsh-Grind+xraymemory/shrooms.md+saieno/FF6-HD2D",
     "SenmuuuuW/dsh-Grind",
     "xraymemory/shrooms.md",
-    "saieno/FF6-HD2D"
+    "saieno/FF6-HD2D",
+    "brocketdesign/cat-cursor"
   ],
   "videos": [
     {
@@ -1557,6 +1558,13 @@
       "source": "llm",
       "format": "listicle",
       "title": "3 FREE REPLACEMENTS"
+    },
+    {
+      "stamp": "20270101-0402",
+      "topic": "brocketdesign/cat-cursor",
+      "source": "llm",
+      "format": "single",
+      "title": "MAKE YOUR CURSOR PLAY"
     }
   ]
 }
