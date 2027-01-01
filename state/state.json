@@ -402,7 +402,11 @@
     "SenmuuuuW/dsh-Grind",
     "xraymemory/shrooms.md",
     "saieno/FF6-HD2D",
-    "brocketdesign/cat-cursor"
+    "brocketdesign/cat-cursor",
+    "listicle:WindySha/WinDroid+thumanggors/cancut+SandAI-org/MAGI-2",
+    "WindySha/WinDroid",
+    "thumanggors/cancut",
+    "SandAI-org/MAGI-2"
   ],
   "videos": [
     {
@@ -1565,6 +1569,13 @@
       "source": "llm",
       "format": "single",
       "title": "MAKE YOUR CURSOR PLAY"
+    },
+    {
+      "stamp": "20270101-1307",
+      "topic": "listicle:WindySha/WinDroid+thumanggors/cancut+SandAI-org/MAGI-2",
+      "source": "fallback",
+      "format": "listicle",
+      "title": "3 FREE TOOLS"
     }
   ]
 }
