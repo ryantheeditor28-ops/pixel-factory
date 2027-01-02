@@ -411,7 +411,8 @@
     "listicle:kolbicz/Cyanide-terminus+traefik49/rustcht+ashhart/HKV",
     "kolbicz/Cyanide-terminus",
     "traefik49/rustcht",
-    "ashhart/HKV"
+    "ashhart/HKV",
+    "34306/jinsb"
   ],
   "videos": [
     {
@@ -1595,6 +1596,13 @@
       "source": "fallback",
       "format": "listicle",
       "title": "3 FREE TOOLS"
+    },
+    {
+      "stamp": "20270102-0402",
+      "topic": "34306/jinsb",
+      "source": "llm",
+      "format": "single",
+      "title": "JINSB REVEALED"
     }
   ]
 }
