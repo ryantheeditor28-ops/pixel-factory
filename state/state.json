@@ -407,7 +407,11 @@
     "WindySha/WinDroid",
     "thumanggors/cancut",
     "SandAI-org/MAGI-2",
-    "anomalyco/bleed"
+    "anomalyco/bleed",
+    "listicle:kolbicz/Cyanide-terminus+traefik49/rustcht+ashhart/HKV",
+    "kolbicz/Cyanide-terminus",
+    "traefik49/rustcht",
+    "ashhart/HKV"
   ],
   "videos": [
     {
@@ -1584,6 +1588,13 @@
       "source": "llm",
       "format": "single",
       "title": "BLEED: THE ONE TOOL"
+    },
+    {
+      "stamp": "20270102-0251",
+      "topic": "listicle:kolbicz/Cyanide-terminus+traefik49/rustcht+ashhart/HKV",
+      "source": "fallback",
+      "format": "listicle",
+      "title": "3 FREE TOOLS"
     }
   ]
 }
